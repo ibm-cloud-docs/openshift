@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-11-30"
 
 
 keywords: openshift, openshift data foundation, openshift container storage, ocs
@@ -278,6 +278,18 @@ Worker nodes
 
 Number of OSD disks required
 :   Enter the number of OSD disks (app storage) to provision on each worker node.
+
+Resource profile
+:   Select a resource profile based on the available resources in your cluster and the workload requirements. The default resource profile is `balanced`.
+    - `lean`: Requires 24 CPUs and 72 GiB memory.
+    - `balanced`: Requires 30 CPUs and 72 GiB memory.
+    - `performance`: Requires 45 CPUs and 96 GiB memory.
+    - `high-capacity`: Requires 48 CPUs and 96 GiB memory. This profile is available starting with ODF 4.22. It configures ODF for high-capacity workloads, with OSD resource requests of 2 CPUs and 24 GiB memory per OSD. This profile also enables the Ceph block pool bulk option by default.
+
+Advanced
+:   Use the settings in the **Advanced** section to configure additional ODF features.
+    - **Enable PG Bulk**: Enable this option to configure the Ceph block pool bulk parameter. When enabled, the Ceph Placement Group (PG) autoscaler can increase the number of placement groups as needed to support pools that are expected to handle large data volumes and heavy workloads. The default value for `pgBulk` is `false`.
+    - **Enable Host Networking**: Enable or disable host networking for ODF. When enabled, ODF uses the host network for its components. Changing this setting on a running cluster triggers the operator to automatically fail over all Ceph monitors (MONs) to apply the updated network settings. The default value for `hostNetwork` is `false`.
 
 Enable cluster encryption
 :   Select this option if you want to encrypt the OSD volumes (cluster wide encryption) used by the ODF system pods.
@@ -697,6 +709,55 @@ You can scale your ODF configuration by increasing the `numOfOsd` setting. When 
     ```
     {: pre}
 
+### Changing the resource profile after installation
+{: #odf-vpc-change-resource-profile}
+
+You can change the ODF resource profile by updating the `resourceProfile` parameter in the `OcsCluster` custom resource. For descriptions of the available profiles, see the [parameter reference](/docs/openshift?topic=openshift-openshift_storage_parameters).
+{: shortdesc}
+
+To apply the `high-capacity` resource profile, your cluster must have at least 48 CPU cores and 96 GiB memory. Actual resource requirements depend on your cluster configuration and workload. Make sure that sufficient resources are available before you select this profile. If the cluster does not meet the requirements, the profile is not applied until sufficient resources become available.
+{: important}
+
+[Access your {{site.data.keyword.redhat_openshift_notm}} cluster](/docs/openshift?topic=openshift-access_cluster).
+
+1. Get the name of your `OcsCluster` custom resource.
+
+    ```sh
+    oc get ocscluster
+    ```
+    {: pre}
+
+1. Save your `OcsCluster` custom resource YAML file to your local machine as `ocscluster.yaml`.
+
+    ```sh
+    oc get ocscluster ocscluster-vpc -o yaml > ocscluster.yaml
+    ```
+    {: pre}
+
+1. In `ocscluster.yaml`, update the `spec.resourceProfile` value. For example, to select the `high-capacity` profile, set the following value.
+
+    ```yaml
+    spec:
+      resourceProfile: high-capacity
+    ```
+
+1. Reapply the `ocscluster` CRD to your cluster.
+
+    ```sh
+    oc apply -f ocscluster.yaml
+    ```
+    {: pre}
+
+1. Verify the configuration. In the output, confirm that the `resourceProfile` value in the `OcsCluster` custom resource is the profile that you selected.
+
+    ```sh
+    oc get ocscluster -o yaml
+    oc get storagecluster -n openshift-storage -o yaml
+    ```
+    {: pre}
+
+When you select the `high-capacity` profile, the ODF add-on maps it to the `performance` profile in the `StorageCluster` resource. This mapping is expected. To verify the profile that you selected, check the `OcsCluster` custom resource. Also, `pgBulk` is automatically enabled and can't be disabled.
+{: note}
 
 
 ### Expanding ODF by adding worker nodes to your VPC cluster

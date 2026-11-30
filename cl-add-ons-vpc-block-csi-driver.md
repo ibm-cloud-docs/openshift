@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-30"
 
 
 keywords: change log, version history, VPC Block CSI Driver
@@ -621,40 +621,3 @@ Review the version history for VPC Block CSI Driver.
 
 - Resolves [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446){: external}, [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817){: external}, and [CVE-2023-5678](https://nvd.nist.gov/vuln/detail/cve-2023-5678){: external}.
 - Applies a security fix to use the correct socket path following SElinux policy module changes and CSI recommendations to use `/var/lib/kubelet/plugins/`.
-
-
-### 27 November 2023, Version 5.1.16_446
-{: #5.1.16_446_is_block_relnote}
-
-- Updates Golang to `1.20.11`.
-- Updates the UBI image to `8.9.1029`.
-- Updates `armada-storage-secret` to `v1.2.29`.
-- Resolves the following CVEs: [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, [CVE-2007-4559](https://access.redhat.com/security/cve/cve-2007-4559){: external}, [CVE-2023-40217](https://nvd.nist.gov/vuln/detail/cve-2023-40217){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-
-
-### 13 November 2023, Version 5.1.15_419
-{: #5.1.15_419_is_block_relnote}
-
-- Updates Golang `1.20.10`. 
-- Updates the `storage-secret-sidecar` image to `1.2.28`.
-- The add-on tries reaching the IAM endpoint/token exchange URL for 5 minutes, in case of timeout.
-- Resolves the following CVEs: [CVE-2023-44487](https://nvd.nist.gov/vuln/detail/cve-2023-44487){: external}, [CVE-2023-4911](https://nvd.nist.gov/vuln/detail/cve-2023-4911){: external}, [CVE-2023-4527](https://nvd.nist.gov/vuln/detail/cve-2023-4527){: external}, [CVE-2023-4806](https://nvd.nist.gov/vuln/detail/cve-2023-4806){: external}, [CVE-2023-4813](https://nvd.nist.gov/vuln/detail/cve-2023-4813){: external}, and [CVE-2023-39325](https://nvd.nist.gov/vuln/detail/cve-2023-39325){: external}.
-
-
-
-
-### 27 November 2023, Version 5.0.23_437
-{: #5.0.23_437_is_block_relnote}
-
-- Updates Golang to `1.20.11`.
-- Updates the UBI image to `8.9.1029`.
-- Updates `armada-storage-secret` to `v1.2.29`.
-- Resolves the following CVEs: [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, [CVE-2007-4559](https://access.redhat.com/security/cve/cve-2007-4559){: external}, [CVE-2023-40217](https://nvd.nist.gov/vuln/detail/cve-2023-40217){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-
-
-### 13 November 2023, Version 5.0.21_401
-{: #5.0.21_401_is_block_relnote}
-
-- Updates Golang to `1.20.10`. 
-- Updates the `storage-secret-sidecar` image to `1.2.28`.
-- Resolves the following CVEs: [CVE-2023-44487](https://nvd.nist.gov/vuln/detail/cve-2023-44487){: external}, [CVE-2023-4911](https://nvd.nist.gov/vuln/detail/cve-2023-4911){: external}, [CVE-2023-4527](https://nvd.nist.gov/vuln/detail/cve-2023-4527){: external}, [CVE-2023-4806](https://nvd.nist.gov/vuln/detail/cve-2023-4806){: external}, [CVE-2023-4813](https://nvd.nist.gov/vuln/detail/cve-2023-4813){: external}, and [CVE-2023-39325](https://nvd.nist.gov/vuln/detail/cve-2023-39325){: external}.

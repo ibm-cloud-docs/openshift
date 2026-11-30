@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-04"
+lastupdated: "2026-11-30"
 
 
 keywords: change log, version history, Confidential containers
@@ -23,6 +23,24 @@ subcollection: openshift
 
 Review the version history for Confidential containers.
 {: shortdesc}
+
+
+## Version 20261123-19-hardened
+{: #cl-confidential-containers-20261123-19-hardened}
+
+
+### 24 November 2026, Version 20261123-19-hardened
+{: #cl-confidential-containers-20261123-19-hardened}
+
+- Security update: Migrates base OS from RHEL 9 to RHEL 10 to provide the updated glibc required for modernized PodVM runtime binaries. Enables root filesystem dm-verity integrity protection (documentation forthcoming), significantly expands CIS Level 1 compliance controls, and delivers critical CVE and security remediation across base packages. supersedes hardened 2026112017
+- `rhel9-podvm-hardened-20261123-19.qcow2`
+
+
+### 24 November 2026, Version 20261123-19
+{: #cl-confidential-containers-20261123-19}
+
+- Security update: Migrates base OS from RHEL 9 to RHEL 10 to provide the updated glibc required for modernized PodVM runtime binaries. Enables root filesystem dm-verity integrity protection (documentation forthcoming), significantly expands CIS Level 1 compliance controls, and delivers critical CVE and security remediation across base packages. supersedes standard 2026111817
+- `rhel9-podvm-20261123-19.qcow2`
 
 
 ## Version 20261102-02-hardened
