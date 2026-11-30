@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-30"
 
 
 keywords: change log, version history, Cluster autoscaler
@@ -805,51 +805,6 @@ Beginning in version 1.2.4 the `maxEmptyBulkDelete` option is no longer supporte
 - Image tags: `1.22.0-120-3`, `1.23.0-120-3`, `1.24.0-120-3`, `1.25.0-120-3`, `1.26.4-120-3`, `1.27.3-120-3`, and `1.28.0-120-3`.
 
 
-### 27 November 2023, Version 1.2.0 - 1.2.0_290
-{: #cl-add-ons-cluster-autoscaler-120_290}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updates the storage-secret-sidecar image to v1.3.3. 
-- `1.22.0-120-2`
-- `1.23.0-120-2`
-- `1.24.0-120-2`
-- `1.25.0-120-2`
-- `1.26.4-120-2`
-- `1.27.3-120-2`
-- `1.28.0-120-2`
-
-
-### 27 November 2023, Version patch update 1.2.0_290
-{: #120290_ca}
-
-- Fixes [CVE-2007-4559](https://access.redhat.com/security/cve/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updated the storage-secret-sidecar image to `v1.3.3`.
-- Image tags: `1.22.0-120-2`, `1.23.0-120-2`, `1.24.0-120-2`, `1.25.0-120-2`, `1.26.4-120-2`, `1.27.3-120-2`, and `1.28.0-120-2`.
-
-
-### 15 November 2023, Version 1.2.0 - 1.2.0_228
-{: #cl-add-ons-cluster-autoscaler-120_228}
-
-- No feature changes. Updates dependencies and base images to the latest versions. 
-- Adds support for cluster version 1.28.
-- `1.22.0-120-2`
-- `1.23.0-120-2`
-- `1.24.0-120-2`
-- `1.25.0-120-2`
-- `1.26.4-120-2`
-- `1.27.3-120-2`
-- `1.28.0-120-2`
-
-
-### 15 November 2023, Version patch update 1.2.0_228
-{: #120228_ca}
-
-- Adds support for cluster version 1.28
-- Image tags: `1.22.0-120-2`, `1.23.0-120-2`, `1.24.0-120-2`, `1.25.0-120-2`, `1.26.4-120-2`, `1.27.3-120-2`, and `1.28.0-120-2`.
-
-
-## Version 1.1.0
-{: #cl-add-ons-cluster-autoscaler-1.1.0}
 
 
 ### 16 February 2024, Version 1.1.0 - 1.1.0_362
@@ -929,49 +884,6 @@ Beginning in version 1.2.4 the `maxEmptyBulkDelete` option is no longer supporte
 - Fixes an issue while updating custom variables via add-on.
 
 
-### 27 November 2023, Version 1.0.9 - 1.0.9_290
-{: #cl-add-ons-cluster-autoscaler-109_290}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updates the storage-secret-sidecar image to v1.2.29. 
-- `1.22.0-109-2`
-- `1.23.0-109-2`
-- `1.24.0-109-2`
-- `1.25.0-109-2`
-- `1.26.1-109-2`
-- `1.27.2-109-2`
-
-
-### 27 November 2023, Version patch update 1.0.9_290
-{: #109290_ca}
-
-- Fixes [CVE-2007-4559](https://access.redhat.com/security/cve/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updated the storage-secret-sidecar image to `v1.2.29`.
-- Image tags: `1.22.0-109-2`, `1.23.0-109-2`, `1.24.0-109-2`, `1.25.0-109-2`, `1.26.1-109-2`, `1.27.2-109-2`.
-
-
-### 13 November 2023, Version 1.0.9 - 1.0.9_195
-{: #cl-add-ons-cluster-autoscaler-109_195}
-
-- Updates Go to version `1.20.10`.
-- Updates the storage-secret-sidecar image to v1.2.28. 
-- Updates Golang to 1.20.10. 
-- `1.22.0-109-2`
-- `1.23.0-109-2`
-- `1.24.0-109-2`
-- `1.25.0-109-2`
-- `1.26.1-109-2`
-- `1.27.2-109-2`
-
-
-### 13 November 2023, Version patch update 1.0.9_195
-{: #109195_ca}
-
-- Updates the `storage-secret-sidecar` image to `v1.2.28`.
-- Updates Golang to 1.20.10.
-- Image tags: `1.22.0-109-2`, `1.23.0-109-2`, `1.24.0-109-2`, `1.25.0-109-2`, `1.26.1-109-2`, `1.27.2-109-2`.
-
-
 
 
 ### 01 February 2024, Version 1.0.8 - 1.0.8_346
@@ -985,67 +897,3 @@ Beginning in version 1.2.4 the `maxEmptyBulkDelete` option is no longer supporte
 - `1.24.0 108-5`
 - `1.25.0 108-5`
 - `1.26.0 108-5`
-
-
-### 27 November 2023, Version 1.0.8 - 1.0.8_292
-{: #cl-add-ons-cluster-autoscaler-108_292}
-
-- Resolves the following CVEs: [CVE-2007-4559](https://nvd.nist.gov/vuln/detail/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updates the storage-secret-sidecar image to v1.2.29. 
-- `1.20.0 108-5`
-- `1.21.0 108-5`
-- `1.22.0 108-5`
-- `1.23.0 108-5`
-- `1.24.0 108-5`
-- `1.25.0 108-5`
-- `1.26.0 108-5`
-
-
-### 27 November 2023, Version patch update 1.0.8_292
-{: #108292_ca}
-
-- Fixes [CVE-2007-4559](https://access.redhat.com/security/cve/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updated the storage-secret-sidecar image to `v1.2.29`.
-- Image tags: `1.20.0 108-5`, `1.21.0 108-5`, `1.22.0 108-5`, `1.23.0 108-5`, `1.24.0 108-5`, `1.25.0 108-5`, and `1.26.0 108-5`.
-
-
-### 13 November 2023, Version 1.0.8 - 1.0.8_233
-{: #cl-add-ons-cluster-autoscaler-108_233}
-
-- Updates Go to version `1.20.10`.
-- Updates the storage-secret-sidecar image to v1.2.28. 
-- Updates Golang to 1.20.10. 
-- `1.20.0 108-5`
-- `1.21.0 108-5`
-- `1.22.0 108-5`
-- `1.23.0 108-5`
-- `1.24.0 108-5`
-- `1.25.0 108-5`
-- `1.26.0 108-5`
-
-
-### 13 November 2023, Version patch update 1.0.8_233
-{: #108233_ca}
-
-
-- Updates the `storage-secret-sidecar` image to `v1.2.28`.
-- Updates Golang to 1.20.10.
-- Image tags: `1.20.0 108-5`, `1.21.0 108-5`, `1.22.0 108-5`, `1.23.0 108-5`, `1.24.0 108-5`, `1.25.0 108-5`, and `1.26.0 108-5`.
-
-
-
-
-### 27 November 2023, Version patch update 1.0.7_291
-{: #107291_ca}
-
-- Fixes [CVE-2007-4559](https://access.redhat.com/security/cve/cve-2007-4559){: external}, [CVE-2023-22745](https://nvd.nist.gov/vuln/detail/cve-2023-22745){: external}, and [CVE-2023-4641](https://nvd.nist.gov/vuln/detail/cve-2023-4641){: external}.
-- Updated the storage-secret-sidecar image to `v1.2.29`.
-- Image tags: `1.20.0 107-7`, `1.21.0 107-7`, `1.22.0 107-7`, `1.23.0 107-7`, `1.24.0 107-7`, and `1.25.0 107-7`.
-
-
-### 13 November 2023, Version patch update 1.0.7_185
-{: #107_185_ca}
-
-- Updates the `storage-secret-sidecar` image to `v1.2.28`.
-- Updates Golang to 1.20.10.
-- Image tags: `1.20.0 107-7`, `1.21.0 107-7`, `1.22.0 107-7`, `1.23.0 107-7`, `1.24.0 107-7`, and `1.25.0 107-7`.

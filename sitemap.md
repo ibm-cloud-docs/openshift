@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-30"
 
 
 keywords: openshift
@@ -5163,6 +5163,8 @@ subcollection: openshift
 
 [Storage class reference](/docs/openshift?topic=openshift-storage-file-vpc-sc-ref#storage-file-vpc-sc-ref)
 
+* [Storage classes for OpenShift Virtualization](/docs/openshift?topic=openshift-storage-file-vpc-sc-ref#storage-file-vpc-sc-ocpvirt)
+
 
 ### Object Storage
 {: #sitemap_object_storage}
@@ -5398,6 +5400,8 @@ subcollection: openshift
 * [Scaling ODF](/docs/openshift?topic=openshift-deploy-odf-vpc&interface=cli#odf-scaling)
 
     * [Scaling by increasing the `numOfOsd`](/docs/openshift?topic=openshift-deploy-odf-vpc&interface=cli#odf-vpc-scaling-osd)
+
+    * [Changing the resource profile after installation](/docs/openshift?topic=openshift-deploy-odf-vpc&interface=cli#odf-vpc-change-resource-profile)
 
     * [Expanding ODF by adding worker nodes to your VPC cluster](/docs/openshift?topic=openshift-deploy-odf-vpc&interface=cli#odf-vpc-add-worker-nodes)
 
@@ -8963,16 +8967,6 @@ subcollection: openshift
 
     * [16 January 2024, Version patch update 1.2.0_322](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#120322_ca)
 
-    * [27 November 2023, Version 1.2.0 - 1.2.0_290](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-120_290)
-
-    * [27 November 2023, Version patch update 1.2.0_290](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#120290_ca)
-
-    * [15 November 2023, Version 1.2.0 - 1.2.0_228](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-120_228)
-
-    * [15 November 2023, Version patch update 1.2.0_228](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#120228_ca)
-
-* [Version 1.1.0](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-1.1.0)
-
     * [16 February 2024, Version 1.1.0 - 1.1.0_362](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-110_362)
 
     * [16 February 2024, Version patch update 1.1.0_362](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#110362_ca)
@@ -8989,29 +8983,15 @@ subcollection: openshift
 
     * [16 January 2024, Version patch update 1.0.9_328](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#109328_ca)
 
-    * [27 November 2023, Version 1.0.9 - 1.0.9_290](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-109_290)
-
-    * [27 November 2023, Version patch update 1.0.9_290](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#109290_ca)
-
-    * [13 November 2023, Version 1.0.9 - 1.0.9_195](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-109_195)
-
-    * [13 November 2023, Version patch update 1.0.9_195](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#109195_ca)
-
     * [01 February 2024, Version 1.0.8 - 1.0.8_346](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-108_346)
 
-    * [27 November 2023, Version 1.0.8 - 1.0.8_292](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-108_292)
-
-    * [27 November 2023, Version patch update 1.0.8_292](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#108292_ca)
-
-    * [13 November 2023, Version 1.0.8 - 1.0.8_233](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-108_233)
-
-    * [13 November 2023, Version patch update 1.0.8_233](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#108233_ca)
-
-    * [27 November 2023, Version patch update 1.0.7_291](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#107291_ca)
-
-    * [13 November 2023, Version patch update 1.0.7_185](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#107_185_ca)
-
 [Confidential containers](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers)
+
+* [Version 20261123-19-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-hardened)
+
+    * [24 November 2026, Version 20261123-19-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-hardened)
+
+    * [24 November 2026, Version 20261123-19](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19)
 
 * [Version 20261102-02-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261102-02-hardened)
 
@@ -9673,19 +9653,11 @@ subcollection: openshift
 
     * [02 February 2024, Version 4.12.15](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.12.15)
 
-    * [29 November 2023, Version 4.12.13](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.12.13)
-
     * [04 March 2024, Version 4.11.21](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.11.21)
 
     * [14 February 2024, Version 4.11.20](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.11.20)
 
     * [02 February 2024, Version 4.11.19](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.11.19)
-
-    * [29 November 2023, Version 4.11.18](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.11.18)
-
-    * [29 November 2023, Version 4.10.32](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.10.32)
-
-    * [17 November 2023, Version 4.10.14](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.10.14)
 
 [OpenShift Virtualization add-on version change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization)
 
@@ -9887,14 +9859,6 @@ subcollection: openshift
 
     * [10 January 2024, Version 5.1.19_486](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#5.1.19_486_is_block_relnote)
 
-    * [27 November 2023, Version 5.1.16_446](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#5.1.16_446_is_block_relnote)
-
-    * [13 November 2023, Version 5.1.15_419](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#5.1.15_419_is_block_relnote)
-
-    * [27 November 2023, Version 5.0.23_437](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#5.0.23_437_is_block_relnote)
-
-    * [13 November 2023, Version 5.0.21_401](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#5.0.21_401_is_block_relnote)
-
 [VPC File CSI Driver add-on version change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver)
 
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
@@ -9988,12 +9952,6 @@ subcollection: openshift
     * [08 February 2024, Version 1.2.6_130](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#1.2.6_130_is_file_relnote)
 
     * [10 January 2024, Version 1.2.5_107](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#1.2.5_107_is_file_relnote)
-
-    * [27 November 2023, Version 1.2.3_97](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#1.2.3_97_is_file_relnote)
-
-    * [27 November 2023, Version 1.1.10_93](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#1.1.10_93_is_file_relnote)
-
-    * [13 November 2023, Version 1.1.9_87](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#1.1.9_87_is_file_relnote)
 
 
 ## Service settings

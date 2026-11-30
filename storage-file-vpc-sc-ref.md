@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-07-24"
+lastupdated: "2026-11-30"
 
 
 keywords: openshift, file storage, storage class reference, eni
@@ -59,3 +59,15 @@ For more information about each of the classes view the details from the web con
 oc get sc CLASS
 ```
 {: pre}
+
+
+## Storage classes for OpenShift Virtualization
+{: #storage-file-vpc-sc-ocpvirt}
+
+The following storage classes are supported for {{site.data.keyword.openshiftshort}} Virtualization. For an overview of {{site.data.keyword.openshiftshort}} Virtualization, see [Getting started with {{site.data.keyword.openshiftshort}} Virtualization](https://cloud.ibm.com/docs/openshift?topic=openshift-virt-overview). For details about using {{site.data.keyword.filestorage_vpc_short}} with virtualization, see [File Storage for VPC with virtualization](https://cloud.ibm.com/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
+
+| Name | Description | Generation |
+| --- | --- | --- |
+| ibmc-vpc-file-ocpvirt-1000-iops | 1000 IOPs, `Immediate` binding and `Delete` reclaim policy. Also supported for {{site.data.keyword.openshiftshort}} Virtualization use cases and has round-off capability. | First generation |
+| ibmc-vpc-file-ocpvirt-3000-iops | 3000 IOPs, `Immediate` binding and `Delete` reclaim policy. Also supported for {{site.data.keyword.openshiftshort}} Virtualization use cases and has round-off capability. | First generation |
+{: caption="Storage classes for OpenShift Virtualization" caption-side="bottom"}
