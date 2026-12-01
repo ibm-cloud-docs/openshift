@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-01"
 
 
 keywords: change log, version history, ACM
@@ -41,6 +41,14 @@ Review the version history for ACM.
 
 ## Version 2.17.0
 {: #cl-add-ons-acm-2.17.0}
+
+
+### 01 December 2026, Version 2.17.0 - 2.17.10
+{: #cl-add-ons-acm-21710}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-116591](https://nvd.nist.gov/vuln/detail/cve-2026-116591){: external}, and [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}.
+- Updates Go to version `1.27.4`.
+- VA fixes. Bumped Go to 1.27.4 and builder image to golang-1.27-builder v9.9.4. Bumped golang.org/x/net to v0.63.0, golang.org/x/crypto to v0.59.0 and github.com/klauspost/compress to v1.20.2 (along with golang.org/x/sys, text, sync, term, mod and tools). 
 
 
 ### 27 October 2026, Version 2.17.0 - 2.17.9
@@ -115,6 +123,14 @@ Review the version history for ACM.
 
 ## Version 2.16.0
 {: #cl-add-ons-acm-2.16.0}
+
+
+### 01 December 2026, Version 2.16.0 - 2.16.21
+{: #cl-add-ons-acm-21621}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-116591](https://nvd.nist.gov/vuln/detail/cve-2026-116591){: external}, and [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}.
+- Updates Go to version `1.27.4`.
+- VA fixes. Bumped Go to 1.27.4 and builder image to golang-1.27-builder v9.9.4. Bumped golang.org/x/net to v0.63.0, golang.org/x/crypto to v0.59.0 and github.com/klauspost/compress to v1.20.2 (along with golang.org/x/sys, text, sync, term, mod and tools). 
 
 
 ### 27 October 2026, Version 2.16.0 - 2.16.20

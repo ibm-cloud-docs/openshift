@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-01"
 
-keywords: openshift, classic, vpc, migrate, assess, inventory, metadata, generateVPCMetadata
+keywords: openshift, classic, vpc, migrate, assess, inventory, metadata, cos, cleanup
 
 subcollection: openshift
 
@@ -221,6 +221,59 @@ Run the following commands to generate and inspect the VPC metadata for your Cla
    }
    ```
    {: screen}
+
+## Changing the Cloud Object Storage instance
+{: #vpc-migrate-assess-change-cos}
+
+When you run an assessment, the migration service creates a bucket named `mig-CLUSTER_ID` in your selected {{site.data.keyword.cos_full_notm}} instance to store assessment metadata files.
+
+Because {{site.data.keyword.cos_full_notm}} bucket names are globally unique across all accounts and instances, the `mig-CLUSTER_ID` bucket name is owned by the COS instance where the initial assessment was run. If you want to change the COS instance used for the assessment, you must delete the existing `mig-CLUSTER_ID` bucket from the original instance to release the bucket name before running the assessment with the new COS instance.
+{: note}
+
+### From the console
+{: #vpc-migrate-assess-change-cos-ui}
+{: ui}
+
+1. From the [{{site.data.keyword.cloud_notm}} Resource list](https://cloud.ibm.com/resources){: external}, navigate to **Storage** and click the original {{site.data.keyword.cos_full_notm}} instance.
+2. In the **Buckets** list, click the `mig-CLUSTER_ID` bucket for your Classic cluster.
+3. Select all objects in the bucket and click **Delete objects**.
+4. Return to the **Buckets** list, click the actions icon for `mig-CLUSTER_ID`, and click **Delete bucket**.
+5. Open the migration wizard: go to **Migration hub** > **Clusters** > **Eligible clusters** and click **Open wizard** for your Classic cluster.
+6. On the **Assess** step, select your new **Cloud Object Storage instance** from the dropdown and click **Assess configurations**.
+
+### From the CLI
+{: #vpc-migrate-assess-change-cos-cli}
+{: cli}
+
+1. Configure the {{site.data.keyword.cos_short}} CLI plug-in to target your original COS instance. Replace `ORIGINAL_COS_CRN` with the CRN of the initial COS instance.
+
+   ```sh
+   ibmcloud cos config crn --crn ORIGINAL_COS_CRN
+   ```
+   {: pre}
+
+2. Delete all objects in the migration metadata bucket. Replace `CLUSTER_ID` with your Classic cluster ID and `REGION` with the bucket region.
+
+   ```sh
+   ibmcloud cos objects-delete --bucket mig-CLUSTER_ID --region REGION --force
+   ```
+   {: pre}
+
+3. Delete the migration metadata bucket to release the bucket name.
+
+   ```sh
+   ibmcloud cos bucket-delete --bucket mig-CLUSTER_ID --region REGION --force
+   ```
+   {: pre}
+
+4. Run the assessment again with the new COS instance CRN. Replace `NEW_COS_CRN` with the CRN of your new COS instance.
+
+   ```sh
+   ibmcloud oc replatform cluster assess --cluster-id CLUSTER_ID --cos-instance-crn NEW_COS_CRN
+   ```
+   {: pre}
+
+   The migration service automatically creates the `mig-CLUSTER_ID` bucket in the new COS instance and writes the metadata files.
 
 ## Review add-on compatibility
 {: #vpc-migrate-assess-addons}

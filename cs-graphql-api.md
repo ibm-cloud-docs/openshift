@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-01"
 
 keywords: containers, kubernetes, satellite, graphql, api, reference
 
