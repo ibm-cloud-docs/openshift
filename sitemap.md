@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-01"
 
 
 keywords: openshift
@@ -580,6 +580,12 @@ subcollection: openshift
 
 
 [Release notes](/docs/openshift?topic=openshift-openshift-relnotes#openshift-relnotes)
+
+* [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
+
+    * [1 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0126)
+
+        * ACM cluster add-on patch updates.
 
 * [November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov26)
 
@@ -3067,7 +3073,13 @@ subcollection: openshift
 
     * [From the API](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=api#vpc-migrate-assess-api)
 
-* [Review add-on compatibility](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=api#vpc-migrate-assess-addons)
+* [Changing the Cloud Object Storage instance](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=api#vpc-migrate-assess-change-cos)
+
+    * [From the console](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=ui#vpc-migrate-assess-change-cos-ui)
+
+    * [From the CLI](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=cli#vpc-migrate-assess-change-cos-cli)
+
+* [Review add-on compatibility](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=cli#vpc-migrate-assess-addons)
 
     * [From the console](/docs/openshift?topic=openshift-vpc-migrate-assess&interface=ui#vpc-migrate-assess-addons-ui)
 
@@ -8767,6 +8779,8 @@ subcollection: openshift
 
 * [Version 2.17.0](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2.17.0)
 
+    * [01 December 2026, Version 2.17.0 - 2.17.10](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21710)
+
     * [27 October 2026, Version 2.17.0 - 2.17.9](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2179)
 
     * [13 October 2026, Version 2.17.0 - 2.17.8](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2178)
@@ -8786,6 +8800,8 @@ subcollection: openshift
     * [04 August 2026, Version 2.17.0 - 2.17.2](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2172)
 
 * [Version 2.16.0](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2.16.0)
+
+    * [01 December 2026, Version 2.16.0 - 2.16.21](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21621)
 
     * [27 October 2026, Version 2.16.0 - 2.16.20](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21620)
 
