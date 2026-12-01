@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-01"
 
 keywords: openshift, classic, vpc, migrate, global resources, IAM policies, add-ons, clusterMigrationStatus
 
@@ -39,6 +39,8 @@ The migration service runs the following sub-operations automatically after clus
 | **Add-on migration** | Migrates the `cluster-autoscaler`, `image-key-synchronizer`, and `static-route` add-ons to the VPC cluster. The `vpc-file-csi-driver` add-on is enabled by default on the VPC cluster. |
 | **Global resources migration** | Migrates the NodeLocal DNS Cache ConfigMap, the CoreDNS and DNS Operator configuration, the Kubernetes Metrics Server ConfigMap, the Ingress controller configuration, and MTU settings. |
 {: caption="Automatic migration sub-operations" caption-side="bottom"}
+
+
 
 ## Monitor migration status
 {: #vpc-migrate-global-monitor}
