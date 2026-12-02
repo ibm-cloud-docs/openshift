@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-02"
 
 keywords: openshift, satellite, clusters, access, service url, link endpoint, public network
 
@@ -44,7 +44,7 @@ If your hosts have private network connectivity only, you must connect through V
 
 Use the {{site.data.keyword.satelliteshort}} Link endpoint to connect through the secured Link tunnel server. The endpoint format is `c-02.<region>.link.satellite.cloud.ibm.com:<port>`.
 
-To use the `--endpoint link` option, you must configure a **Source** in your location. For more information, see [Accessing your Red Hat OpenShift API Satellite link endpoints](/docs/satellite?topic=satellite-link-endpoint-secure).
+To use the `--endpoint link` option, you must configure a **Source** in your location. For more information, see [Accessing your Red Hat OpenShift API Satellite link endpoints](/docs/satellite?topic=satellite-link-endpoint-secure). For clusters in locations managed from Chennai (`in-che`), accessing the {{site.data.keyword.redhat_openshift_notm}} API by using `--endpoint link` is supported only for VPCs that have a Virtual Private Endpoint (VPE) gateway created. When you create the VPE gateway, select `satellite-link` from the **Cloud services** list, and then choose the entry that has an **Endpoint type** of `vpe` and an **Endpoint** value that contains the regional endpoint. For the `in-che` region, the endpoint values are `private.in-che.link.satellite.cloud.ibm.com` and `*.private.in-che.link.satellite.cloud.ibm.com`.
 {: note}
 
 ```sh

@@ -120,7 +120,8 @@ toc:
       - topicgroup:
           label: Access clusters
           topics:
-          - openshift_cluster_access.md
+          - topic: openshift_cluster_access.md
+            navtitle: Access overview
           - cluster-access-public.md
           - cluster-access-private-vpc.md
           - cluster-access-vpe.md

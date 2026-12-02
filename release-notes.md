@@ -29,6 +29,17 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 ## December 2026
 {: #openshift-dec26}
 
+
+
+### 2 December 2026
+{: #openshift-dec0226}
+{: release-note}
+
+Red Hat OpenShift clusters in Chennai Satellite locations
+:   You can now create {{site.data.keyword.redhat_openshift_notm}} clusters in Red Hat CoreOS-enabled {{site.data.keyword.satelliteshort}} locations managed from **Chennai** (`che`, `in-che`). Accessing the OpenShift API by using the `--endpoint link` option requires a VPC with a Virtual Private Endpoint (VPE) gateway. KMS is not yet supported in Chennai locations. For more information, see [Accessing clusters on {{site.data.keyword.satelliteshort}}](/docs/openshift?topic=openshift-cluster-access-satellite).
+
+
+
 ### 1 December 2026
 {: #openshift-dec0126}
 {: release-note}

@@ -583,6 +583,10 @@ subcollection: openshift
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
 
+    * [2 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0226)
+
+        * Red Hat OpenShift clusters in Chennai Satellite locations
+
     * [1 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0126)
 
         * ACM cluster add-on patch updates.
@@ -2517,13 +2521,23 @@ subcollection: openshift
 {: #sitemap_access_clusters}
 
 
-[Accessing {{site.data.keyword.redhat_openshift_notm}} clusters](/docs/openshift?topic=openshift-access_cluster#access_cluster)
+[Access overview](/docs/openshift?topic=openshift-access_cluster#access_cluster)
 
 * [Before you begin](/docs/openshift?topic=openshift-access_cluster#access-prereqs)
 
 * [Choosing an access method](/docs/openshift?topic=openshift-access_cluster#access-method-choose)
 
-* [Advanced configuration](/docs/openshift?topic=openshift-access_cluster#access-advanced-config)
+* [Access methods by infrastructure](/docs/openshift?topic=openshift-access_cluster#access-by-infrastructure)
+
+    * [Public network access](/docs/openshift?topic=openshift-access_cluster#access-summary-public)
+
+    * [Private network access](/docs/openshift?topic=openshift-access_cluster#access-summary-private)
+
+    * [Automation and Infrastructure as Code](/docs/openshift?topic=openshift-access_cluster#access-summary-automation)
+
+    * [API governance and admission control](/docs/openshift?topic=openshift-access_cluster#access-summary-admission)
+
+* [Managing web console access and advanced networking](/docs/openshift?topic=openshift-access_cluster#access-advanced-config)
 
 [Accessing clusters through the public cloud service endpoint](/docs/openshift?topic=openshift-cluster-access-public#cluster-access-public)
 
