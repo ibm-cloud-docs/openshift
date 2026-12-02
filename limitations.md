@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 
 keywords: openshift, http2, quota, limitations, caveats, rovs, virtualization, odf, rhacm, app protocol, application protocol
@@ -231,6 +231,7 @@ Review the following limitations for [{{site.data.keyword.openshiftlong_notm}} c
 | Category | Description |
 | -------- | ----------- |
 | Cluster add-ons | Review the [unsupported managed add-ons for {{site.data.keyword.redhat_openshift_notm}} clusters](/docs/openshift?topic=openshift-managed-addons#addons-satellite) in a {{site.data.keyword.satelliteshort}} location. For example, the cluster autoscaler and Istio are not supported on non-allowlisted accounts. |
+| Encryption | For clusters in {{site.data.keyword.satelliteshort}} locations managed from Chennai (`in-che`), enabling a key management service (KMS) provider to encrypt secrets is not supported. |
 | Network |  \n - By default, there is no load balancer controller deployed with {{site.data.keyword.satelliteshort}} clusters and therefore, [Kubernetes LoadBalancer services](https://kubernetes.io/docs/tasks/access-application-cluster/create-external-load-balancer/){: external} are not provision by default. You can integrate your own load balancer solution into clusters, such as [MetalLB](/docs/openshift?topic=openshift-sat-expose-apps#sat-expose-metallb). \n - The hosts that run the worker nodes for your cluster must meet the [host networking](/docs/satellite?topic=satellite-reqs-host-network) and provider-specific requirements, such as for [AWS](/docs/satellite?topic=satellite-aws), [Azure](/docs/satellite?topic=satellite-azure), [GCP](/docs/satellite?topic=satellite-gcp), and [{{site.data.keyword.cloud_notm}}](/docs/satellite?topic=satellite-ibm) (testing and demonstration purposes only). \n - Because VXLAN encapsulation is required for traffic between pods that are on different worker nodes, data transfer speeds between pods on different worker nodes might be slower than the network capability of the hosts. \n - For clusters in {{site.data.keyword.satelliteshort}} locations managed from Chennai (`in-che`), accessing the cluster API through the Link endpoint (`--endpoint link`) requires a VPC with a Virtual Private Endpoint (VPE) gateway. |
 | Storage for worker node hosts | See [Host storage and attached devices](/docs/satellite?topic=satellite-reqs-host-storage). |
 | Storage for apps | No storage provider is installed in your {{site.data.keyword.satelliteshort}} clusters by default. Therefore, no pre-configured Kubernetes storage classes are set up by default in your clusters to store your application data in a Kubernetes persistent volume that is backed by storage device. For options to set up a storage provider, see [Understanding {{site.data.keyword.satelliteshort}} storage templates](/docs/satellite?topic=satellite-storage-template-ov). |
