@@ -9275,6 +9275,8 @@ subcollection: openshift
 
 * [Version 2.2](/docs/openshift?topic=openshift-cl-object-storage-plug-in#cl-object-storage-plug-in-2.2)
 
+    * [01 December 2026, Version 2.2 - 2.2.62](/docs/openshift?topic=openshift-cl-object-storage-plug-in#cl-object-storage-plug-in-2262)
+
     * [02 November 2026, Version 2.2 - 2.2.61](/docs/openshift?topic=openshift-cl-object-storage-plug-in#cl-object-storage-plug-in-2261)
 
     * [28 October 2026, Version 2.2 - 2.2.60](/docs/openshift?topic=openshift-cl-object-storage-plug-in#cl-object-storage-plug-in-2260)
@@ -9734,6 +9736,8 @@ subcollection: openshift
 [Satellite Storage Operator](/docs/openshift?topic=openshift-cl-satellite-storage-operator#cl-satellite-storage-operator)
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-satellite-storage-operator#cl-satellite-storage-operator-1.0)
+
+    * [02 December 2026, Version 1.0 - 1.0.92](/docs/openshift?topic=openshift-cl-satellite-storage-operator#cl-satellite-storage-operator-1092)
 
     * [10 November 2026, Version 1.0 - 1.0.91](/docs/openshift?topic=openshift-cl-satellite-storage-operator#cl-satellite-storage-operator-1091)
 

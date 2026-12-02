@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, Satellite Storage Operator
@@ -29,10 +29,17 @@ Review the version history for Satellite Storage Operator.
 {: #cl-satellite-storage-operator-1.0}
 
 
-### 10 November 2026, Version 1.0 - 1.0.91
-{: #cl-satellite-storage-operator-1091}
+### 02 December 2026, Version 1.0 - 1.0.92
+{: #cl-satellite-storage-operator-1092}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}.
+- Updates Go to version `1.26.11`.
+
+
+### 10 November 2026, Version 1.0 - 1.0.91
+{: #cl-satellite-storage-operator-1091}
 
 - Resolves the following CVEs: [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}.
 - Updates Go to version `1.26.10`.
