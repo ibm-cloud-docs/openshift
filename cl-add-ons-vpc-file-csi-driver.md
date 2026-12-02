@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, VPC File CSI Driver
@@ -57,6 +57,17 @@ Review the version history for VPC File CSI Driver.
 
 ## Version 2.0
 {: #cl-add-ons-vpc-file-csi-driver-2.0}
+
+
+### 01 December 2026, Version 2.0 - v2.0.64_386093580
+{: #cl-add-ons-vpc-file-csi-driver-v2064_386093580}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-8932](https://nvd.nist.gov/vuln/detail/cve-2026-8932){: external}.
+- Added VolumeAttributesClass support for IOPS (dp2) and throughput (rfs) modifications. 
+- `armada-storage-secret:v1.3.75`
+- `stunnel:0.1.0.build-44`
 
 
 ### 09 November 2026, Version 2.0 - v2.0.62_383039676

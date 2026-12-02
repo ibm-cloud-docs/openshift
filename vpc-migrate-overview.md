@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 keywords: openshift, classic, vpc, migrate, migration, overview, replatform, limitations, add-ons, version support, eligible clusters
 
@@ -78,6 +78,7 @@ Classic infrastructure is a legacy compute platform. New Classic cluster creatio
 Complete the following prerequisites before you open the migration wizard. Some of them take time to provision, so do not wait until you are in the middle of the wizard.
 
 - Ensure that you have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for the {{site.data.keyword.containerlong_notm}} service on both the Classic cluster and the VPC cluster. See [Assigning cluster access](/docs/openshift?topic=openshift-iam-platform-access-roles).
+- Ensure that the owner of the {{site.data.keyword.cloud_notm}} IAM API key for your cluster's region and resource group has the access that the migration operations require. The migration runs with the access of the API key owner, not your own access. See [Checking API key permissions for migration](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions).
 - Ensure that your Classic cluster runs a supported version of Kubernetes or {{site.data.keyword.openshiftshort}}. If the version is at end of support, [update it first](/docs/openshift?topic=openshift-update).
 - Install and update the {{site.data.keyword.cloud_notm}} CLI and the {{site.data.keyword.openshiftlong_notm}} plug-in. See [Installing the CLI](/docs/openshift?topic=openshift-cli-install).
 - Provision an {{site.data.keyword.cos_full_notm}} (COS) instance in the same account. The migration service uses COS to store generated metadata and migration plans.
@@ -215,7 +216,7 @@ After you finish the wizard, [delete the Classic cluster](/docs/openshift?topic=
 {: #vpc-migrate-faq-iam}
 {: faq}
 
-IAM credentials, service IDs, and access groups are not cluster-specific, so migration does not affect them. Image pull secrets are migrated automatically during the workload migration step. The Classic infrastructure API key is not reused on VPC, so you must verify the IAM API key for VPC infrastructure separately. See [Assigning cluster access](/docs/openshift?topic=openshift-iam-platform-access-roles).
+IAM credentials, service IDs, and access groups are not cluster-specific, so migration does not affect them. Image pull secrets are migrated automatically during the workload migration step. The Classic infrastructure API key is not reused on VPC, so you must verify the IAM API key for VPC infrastructure separately. To check the API key owner's access, see [Checking API key permissions for migration](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions). For information about user access, see [Assigning cluster access](/docs/openshift?topic=openshift-iam-platform-access-roles).
 
 ## How does BRS copy my data?
 {: #vpc-migrate-faq-brs}

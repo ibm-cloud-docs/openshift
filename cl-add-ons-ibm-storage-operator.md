@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-02"
 
 
 keywords: change log, version history, IBM Storage Operator
@@ -57,6 +57,15 @@ Review the version history for IBM Storage Operator.
 
 ## Version 1.0
 {: #cl-add-ons-ibm-storage-operator-1.0}
+
+
+### 01 December 2026, Version 1.0 - v1.0.71_386093802
+{: #cl-add-ons-ibm-storage-operator-v1071_386093802}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-8932](https://nvd.nist.gov/vuln/detail/cve-2026-8932){: external}.
+- Added VolumeAttributesClass support with default throughput (ibmc-vpc-file-1024-throughput-vac) and IOPS (ibmc-vpc-file-2000-iops-vac) classes for Kubernetes ≥ 1.34 and OpenShift ≥ 4.21.
 
 
 ### 09 November 2026, Version 1.0 - v1.0.69_383028708
