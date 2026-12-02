@@ -205,6 +205,8 @@ toc:
               topics:
               - topic: vpc-migrate-overview.md
                 navtitle: Migration wizard overview
+              - topic: vpc-migrate-api-key-permissions.md
+                navtitle: Checking API key permissions
               - topic: vpc-migrate-assess.md
                 navtitle: Assessing your Classic cluster
               - topic: vpc-migrate-plan.md

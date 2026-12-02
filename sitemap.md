@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-02"
 
 
 keywords: openshift
@@ -586,6 +586,10 @@ subcollection: openshift
     * [1 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0126)
 
         * ACM cluster add-on patch updates.
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
 
 * [November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov26)
 
@@ -3060,6 +3064,22 @@ subcollection: openshift
 * [Does migration affect my pricing or license?](/docs/openshift?topic=openshift-vpc-migrate-overview#vpc-migrate-faq-pricing)
 
 * [Next steps](/docs/openshift?topic=openshift-vpc-migrate-overview#vpc-migrate-overview-next)
+
+[Checking API key permissions](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions#vpc-migrate-api-key-permissions)
+
+* [Step 1: Identify the API key owner](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions#vpc-migrate-api-key-permissions-owner)
+
+* [Step 2: Check the permissions of the owner](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions#vpc-migrate-api-key-permissions-check)
+
+    * [From the console](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions&interface=ui#vpc-migrate-api-key-permissions-check-ui)
+
+    * [From the CLI](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-check-cli)
+
+* [Required permissions](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-required)
+
+    * [Service-to-service authorizations](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-s2s)
+
+* [Next steps](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-next)
 
 [Assessing your Classic cluster](/docs/openshift?topic=openshift-vpc-migrate-assess#vpc-migrate-assess)
 
@@ -9171,6 +9191,8 @@ subcollection: openshift
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
 
+    * [01 December 2026, Version 1.0 - v1.0.71_386093802](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1071_386093802)
+
     * [09 November 2026, Version 1.0 - v1.0.69_383028708](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1069_383028708)
 
     * [05 November 2026, Version 1.0 - v1.0.68_381690929](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1068_381690929)
@@ -9880,6 +9902,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [01 December 2026, Version 2.0 - v2.0.64_386093580](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2064_386093580)
 
     * [09 November 2026, Version 2.0 - v2.0.62_383039676](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2062_383039676)
 
