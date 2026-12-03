@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-03"
 
 keywords: openshift, classic, vpc, migrate, plan, topology, subnets, security groups, overrides
 
@@ -130,8 +130,8 @@ Review the following VPC equivalents and complete the setup independently before
 
 | Classic | VPC equivalent |
 |---------|---------------|
-| Classic VPN | [VPC VPN gateway](/docs/vpc?topic=vpc-vpn-create-gateway) |
-| Direct Link 1.0 | [Direct Link 2.0](/docs/dl?topic=dl-get-started-with-ibm-cloud-dl) |
+| Classic VPN | [VPC VPN gateway](/docs/vpc?topic=vpc-vpn-create-gateway). See also [VPC firewall options](/docs/classic-to-vpc?topic=classic-to-vpc-vpc-firewall-options). |
+| Direct Link 1.0 | [Migrating from Direct Link on Classic (1.0) to Direct Link (2.0)](/docs/classic-to-vpc?topic=classic-to-vpc-migrate-directlink-1-to-2) |
 | Multiple classic clusters on same private VLAN | Multiple VPC clusters in the same VPC (native private connectivity) |
 | Hybrid classic + VPC connectivity | [Transit Gateway](/docs/transit-gateway?topic=transit-gateway-getting-started) |
 {: caption="Classic to VPC private connectivity equivalents" caption-side="bottom"}

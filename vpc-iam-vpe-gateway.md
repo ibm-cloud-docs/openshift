@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-09-03"
+lastupdated: "2026-12-03"
 
 keywords: VPE gateway, IAM, virtual private endpoint, private.iam.cloud.ibm.com, DNS, VPC, gateway, security group, network ACL, Calico
 
@@ -18,7 +18,7 @@ subcollection: openshift
 
 [Virtual Private Cloud]{: tag-vpc}
 
-Starting in November 2026, {{site.data.keyword.openshiftlong_notm}} automatically creates a Virtual Private Endpoint (VPE) Gateway for {{site.data.keyword.iamshort}} (IAM) in every VPC that contains a {{site.data.keyword.openshiftlong_notm}} cluster. After this gateway is created, `private.iam.cloud.ibm.com` resolves to VPE Gateway IP addresses in your cluster worker subnets instead of the IBM Cloud private service endpoint range. Depending on how your environment is configured, this change might break applications that make IAM calls to `private.iam.cloud.ibm.com`.
+On or after December 7, 2026, {{site.data.keyword.openshiftlong_notm}} automatically creates a Virtual Private Endpoint (VPE) Gateway for {{site.data.keyword.iamshort}} (IAM) in every VPC that contains a {{site.data.keyword.openshiftlong_notm}} cluster. After this gateway is created, `private.iam.cloud.ibm.com` resolves to VPE Gateway IP addresses in your cluster worker subnets instead of the IBM Cloud private service endpoint range. Depending on how your environment is configured, this change might break applications that make IAM calls to `private.iam.cloud.ibm.com`.
 {: shortdesc}
 
 ## Why is {{site.data.keyword.openshiftlong_notm}} adding an IAM VPE Gateway?
@@ -88,7 +88,7 @@ Run the script to create the gateway. The script automatically discovers the VPC
 ```
 {: pre}
 
-After the script runs, monitor your environment for connectivity issues. If no problems appear, you can leave the gateway in place. {{site.data.keyword.openshiftlong_notm}} recognizes the gateway and manages it automatically when the rollout runs in November 2026.
+After the script runs, monitor your environment for connectivity issues. If no problems appear, you can leave the gateway in place. {{site.data.keyword.openshiftlong_notm}} recognizes the gateway and manages it automatically when the rollout runs on or after December 7, 2026.
 
 To remove the gateway and revert to the previous behavior, run the following command:
 

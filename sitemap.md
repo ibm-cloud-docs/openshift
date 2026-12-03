@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-03"
 
 
 keywords: openshift
@@ -596,6 +596,10 @@ subcollection: openshift
         * VPC File CSI Driver cluster add-on patch updates.
 
 * [November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov26)
+
+    * [30 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov3026)
+
+        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
 
     * [10 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1026)
 
@@ -6834,6 +6838,8 @@ subcollection: openshift
 
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_422#changelog_overview_422)
 
+* [30 November 2026, Worker node fix pack 4.22.22_1531_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42222_1531_openshift_W)
+
 * [02 November 2026, Worker node fix pack 4.22.20_1529_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42220_1529_openshift_W)
 
 * [29 October 2026, Master fix pack 4.22.16_1526_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms_master-42216_1526_openshift_M)
@@ -6960,6 +6966,8 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_421#changelog_overview_421)
 
 * [Version 4.21](/docs/openshift?topic=openshift-openshift_changelog_421#421_components)
+
+* [30 November 2026, Worker node fix pack 4.21.42_1542_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42142_1542_openshift_W)
 
 * [02 November 2026, Worker node fix pack 4.21.40_1540_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42140_1540_openshift_W)
 
@@ -7115,6 +7123,8 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_420#changelog_overview_420)
 
 * [Version 4.20](/docs/openshift?topic=openshift-openshift_changelog_420#420_components)
+
+* [30 November 2026, Worker node fix pack 4.20.46_1573_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42046_1573_openshift_W)
 
 * [02 November 2026, Worker node fix pack 4.20.44_1571_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42044_1571_openshift_W)
 
@@ -7278,6 +7288,8 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_419#changelog_overview_419)
 
 * [Version 4.19](/docs/openshift?topic=openshift-openshift_changelog_419#419_components)
+
+* [30 November 2026, Worker node fix pack 4.19.55_1604_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41955_1604_openshift_W)
 
 * [02 November 2026, Worker node fix pack 4.19.53_1602_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41953_1602_openshift_W)
 
@@ -7475,6 +7487,8 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_418#changelog_overview_418)
 
 * [Version 4.18](/docs/openshift?topic=openshift-openshift_changelog_418#418_components)
+
+* [30 November 2026, Worker node fix pack 4.18.60_1618_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41860_1618_openshift_W)
 
 * [02 November 2026, Worker node fix pack 4.18.59_1616_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41859_1616_openshift_W)
 
