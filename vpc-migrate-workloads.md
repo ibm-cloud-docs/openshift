@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-03"
 
 keywords: openshift, classic, vpc, migrate, workloads, migration plan, createMigrationPlan, startWorkloadMigration, BRS, storage class
 
@@ -299,7 +299,9 @@ The **Create plan then migrate** side panel has three steps: **Select namespaces
 5. Review how Classic network resources map to VPC equivalents. The table shows two columns: **Namespace** and **Application load balancer quota**.
     - All [VPC quotas](/docs/vpc?topic=vpc-quotas){: external} apply to the resources that the migration creates.
     - If your plan would exceed any quota limit, you must [open a support ticket](https://cloud.ibm.com/unifiedsupport/cases/add){: external} to request a quota increase before migrating, or the affected resources will remain `pending` until the quota is extended.
-6. Optionally, click **Download plan** to save a detailed JSON file listing all recommended actions.
+6. Optionally, click **Download plan** to save a detailed JSON file listing all recommended actions. If any of the following networking resource types appear as empty arrays (`[]`) in the downloaded JSON — `loadBalancers`, `kubernetesNetworkPolicies`, `calicoNetworkPolicies`, `externalNames`, `ingresses`, `routes`, or `nodePorts` — it indicates one of the following:
+   - These resource types are not present in your namespace.
+   - These resource types are present in your namespace, but either no changes are required before applying them to the target VPC cluster or no user actions are required for these resource types after workload migration.
 7. Click **Migrate** to start the workload migration.
 
 ### From the CLI
