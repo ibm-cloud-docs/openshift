@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-04"
 
 
 keywords: change log, version history, Confidential containers
@@ -25,8 +25,22 @@ Review the version history for Confidential containers.
 {: shortdesc}
 
 
-## Version 20261123-19-hardened
-{: #cl-confidential-containers-20261123-19-hardened}
+## Version 20261123-19-rhel10-hardened
+{: #cl-confidential-containers-20261123-19-rhel10-hardened}
+
+
+### 04 December 2026, Version 20261123-19-rhel10-hardened
+{: #cl-confidential-containers-20261123-19-rhel10-hardened}
+
+- New file name for the hardened image published in build 20261123-19. This is the same image as rhel9-podvm-hardened-20261123-19.qcow2, with an identical SHA256, republished as rhel10-podvm-hardened-20261123-19.qcow2 so that the file name reflects its RHEL 10 base. No changes were made to the image contents. Use either file name; new releases of RHEL 10 based images use the rhel10 prefix.
+- `rhel10-podvm-hardened-20261123-19.qcow2`
+
+
+### 04 December 2026, Version 20261123-19-rhel10
+{: #cl-confidential-containers-20261123-19-rhel10}
+
+- New file name for the standard image published in build 20261123-19. This is the same image as rhel9-podvm-20261123-19.qcow2, with an identical SHA256, republished as rhel10-podvm-20261123-19.qcow2 so that the file name reflects its RHEL 10 base. No changes were made to the image contents. Use either file name; new releases of RHEL 10 based images use the rhel10 prefix.
+- `rhel10-podvm-20261123-19.qcow2`
 
 
 ### 24 November 2026, Version 20261123-19-hardened
