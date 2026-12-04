@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-12-04"
 
 keywords: confidential containers
 
@@ -61,7 +61,7 @@ Install the OpenShift Sandboxed Containers Operator to manage the lifecycle of c
 
 1. Search for `OpenShift sandboxed containers Operator` and click the tile.
 
-1. Click **Install** to get the supported and stable version of the OpenShift Sandboxed Containers Operator, version 1.10.3. Refer to Red Hat's [Operator Update Information Checker](https://access.redhat.com/labs/ocpouic/?operator=sandboxed-containers-operator) for supported OpenShift versions.
+1. Click **Install** to get the supported and stable version of the OpenShift Sandboxed Containers Operator. Version 1.10.3 provided the initial support for confidential containers, and later versions remain supported. Install the latest operator version that supports your cluster's OpenShift version. Refer to Red Hat's [Operator Update Information Checker](https://access.redhat.com/labs/ocpouic/?operator=sandboxed-containers-operator) for supported OpenShift versions.
 
 1. In the **Install Operator** window, you can keep the default selections and click **Install**.
 
@@ -137,9 +137,7 @@ All configurations and installed packages in the operating system remain the def
 
 Before you begin:
 
-Validate version compatibility. The image is supported for the following versions.
-- OpenShift Sandboxed Containers Operator version 1.10.3
-- OpenShift versions 4.19, 4.18, 4.17, and 4.16 clusters
+Validate version compatibility. The image is supported with OpenShift Sandboxed Containers Operator version 1.10.3 or later. Version 1.10.3 provided the initial support, so install the latest operator version that supports your cluster's OpenShift version. For the OpenShift versions that each operator release supports, refer to Red Hat's [Operator Update Information Checker](https://access.redhat.com/labs/ocpouic/?operator=sandboxed-containers-operator).
 
 To import the peer pod image:
 
