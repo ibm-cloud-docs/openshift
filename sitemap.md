@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-04"
 
 
 keywords: openshift
@@ -9051,7 +9051,11 @@ subcollection: openshift
 
 [Confidential containers](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers)
 
-* [Version 20261123-19-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-hardened)
+* [Version 20261123-19-rhel10-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10-hardened)
+
+    * [04 December 2026, Version 20261123-19-rhel10-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10-hardened)
+
+    * [04 December 2026, Version 20261123-19-rhel10](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10)
 
     * [24 November 2026, Version 20261123-19-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-hardened)
 
