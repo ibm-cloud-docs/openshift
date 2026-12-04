@@ -32,14 +32,14 @@ Review the version history for Confidential containers.
 ### 04 December 2026, Version 20261123-19-rhel10-hardened
 {: #cl-confidential-containers-20261123-19-rhel10-hardened}
 
-- New file name for the hardened image published in build 20261123-19. This is the same image as rhel9-podvm-hardened-20261123-19.qcow2, with an identical SHA256, republished as rhel10-podvm-hardened-20261123-19.qcow2 so that the file name reflects its RHEL 10 base. No changes were made to the image contents. Use either file name; new releases of RHEL 10 based images use the rhel10 prefix.
+- Public file name for the hardened image published in build 20261123-19. The RHEL 10 based image is now available as rhel10-podvm-hardened-20261123-19.qcow2, with the same SHA256 as rhel9-podvm-hardened-20261123-19.qcow2, which was published earlier with a rhel9 prefix although the image is RHEL 10 based. No changes were made to the image contents. latest-hardened.txt now contains rhel10-podvm-hardened-20261123-19.qcow2. Use rhel10-podvm-hardened-20261123-19.qcow2; rhel9-podvm-hardened-20261123-19.qcow2 remains in the podvm-image bucket unchanged. RHEL 10 based images use the rhel10 prefix.
 - `rhel10-podvm-hardened-20261123-19.qcow2`
 
 
 ### 04 December 2026, Version 20261123-19-rhel10
 {: #cl-confidential-containers-20261123-19-rhel10}
 
-- New file name for the standard image published in build 20261123-19. This is the same image as rhel9-podvm-20261123-19.qcow2, with an identical SHA256, republished as rhel10-podvm-20261123-19.qcow2 so that the file name reflects its RHEL 10 base. No changes were made to the image contents. Use either file name; new releases of RHEL 10 based images use the rhel10 prefix.
+- Public file name for the standard image published in build 20261123-19. The RHEL 10 based image is now available as rhel10-podvm-20261123-19.qcow2, with the same SHA256 as rhel9-podvm-20261123-19.qcow2, which was published earlier with a rhel9 prefix although the image is RHEL 10 based. No changes were made to the image contents. latest.txt now contains rhel10-podvm-20261123-19.qcow2. Use rhel10-podvm-20261123-19.qcow2; rhel9-podvm-20261123-19.qcow2 remains in the podvm-image bucket unchanged. RHEL 10 based images use the rhel10 prefix.
 - `rhel10-podvm-20261123-19.qcow2`
 
 
