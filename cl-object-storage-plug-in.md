@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-04"
 
 
 keywords: change log, version history, Object Storage plug in
@@ -35,6 +35,7 @@ Review the version history for Object Storage plug in.
 - Resolves the following CVEs: [CVE-2026-8680](https://nvd.nist.gov/vuln/detail/cve-2026-8680){: external}, [CVE-2026-9581](https://nvd.nist.gov/vuln/detail/cve-2026-9581){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
 - Updates Go to version `1.27.4`.
 - Enforce the secret's allowed_ns validation check when ibm.io/validate-bucket is `no` 
+- Support for RHCOS 10 worker nodes
 - Support RHEL matrix: s3fs fuse 1.95 for RHEL 8, s3fs fuse 1.97 for RHEL 9 and RHEL 10
 
 

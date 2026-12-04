@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-12-04"
 
 
 keywords: kubernetes, openshift
@@ -46,7 +46,7 @@ The steps on this page apply to classic clusters only. On VPC clusters, the {{si
 In this quick start guide, you create a 24Gi silver tier {{site.data.keyword.blockstorageshort}} volume in your cluster by creating a PVC to dynamically provision the volume. Then, you create an app deployment that mounts your PVC.
 {: shortdesc}
 
-First time using {{site.data.keyword.blockstorageshort}} in your cluster? Come back here after your have [reviewed the storage configurations](#block_predefined_storageclass).
+First time using {{site.data.keyword.blockstorageshort}} in your cluster? Come back here after you have [reviewed the storage configurations](#block_predefined_storageclass).
 {: important}
 
 1. Save the following persistent volume claim (PVC) configuration to a file called `pvc.yaml`.
@@ -167,11 +167,10 @@ First time using {{site.data.keyword.blockstorageshort}} in your cluster? Come b
     {: pre}
     
 You've successfully created a deployment that uses {{site.data.keyword.blockstorageshort}}! For more information, see the following links.
+
 * [Adding {{site.data.keyword.blockstorageshort}} to apps](#add_block).
 * [Storage class reference](#block_storageclass_reference).
 * [Customizing storage classes](#block_custom_storageclass).
-
-
 
 
 ## Deciding on the block storage configuration

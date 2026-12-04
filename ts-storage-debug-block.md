@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-04"
 
 
 keywords: openshift, block, debug, help
@@ -276,4 +276,4 @@ If you use a `oc` CLI version that does not match at least the major.minor versi
         ```
         {: pre}
 
-    4. If a more recent version is available, install this version. For instructions, see [Updating the {{site.data.keyword.cloud_notm}} Block Storage plug-in](/docs/openshift?topic=openshift-vpc-block#vpc-addon-update).
+    4. If a more recent version is available, install this version. For instructions, see [Updating the {{site.data.keyword.cloud_notm}} Block Storage add-on](/docs/openshift?topic=openshift-vpc-block#vpc-addon-update).
