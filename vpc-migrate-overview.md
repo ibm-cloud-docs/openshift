@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-07"
 
 keywords: openshift, classic, vpc, migrate, migration, overview, replatform, limitations, add-ons, version support, eligible clusters
 
@@ -77,7 +77,7 @@ Classic infrastructure is a legacy compute platform. New Classic cluster creatio
 
 Complete the following prerequisites before you open the migration wizard. Some of them take time to provision, so do not wait until you are in the middle of the wizard.
 
-- Ensure that you have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for the {{site.data.keyword.containerlong_notm}} service on both the Classic cluster and the VPC cluster. See [Assigning cluster access](/docs/openshift?topic=openshift-iam-platform-access-roles).
+- Ensure that you have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for the {{site.data.keyword.containerlong_notm}} service on both the Classic cluster and the VPC cluster. To assign access, see [Assigning access in the console](/docs/iam?topic=iam-account-services#console-acct-mgmt). For more information about required permissions, see [IAM roles and actions](/docs/openshift?topic=openshift-iam-platform-access-roles).
 - Ensure that the owner of the {{site.data.keyword.cloud_notm}} IAM API key for your cluster's region and resource group has the access that the migration operations require. The migration runs with the access of the API key owner, not your own access. See [Checking API key permissions for migration](/docs/openshift?topic=openshift-vpc-migrate-api-key-permissions).
 - Ensure that your Classic cluster runs a supported version of Kubernetes or {{site.data.keyword.openshiftshort}}. If the version is at end of support, [update it first](/docs/openshift?topic=openshift-update).
 - Install and update the {{site.data.keyword.cloud_notm}} CLI and the {{site.data.keyword.openshiftlong_notm}} plug-in. See [Installing the CLI](/docs/openshift?topic=openshift-cli-install).
