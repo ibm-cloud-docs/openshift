@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-07"
 
 keywords: openshift, classic, vpc, migrate, workloads, migration plan, createMigrationPlan, startWorkloadMigration, BRS, storage class
 
@@ -25,7 +25,7 @@ Create a workload migration plan for your selected namespaces, review it for ite
 ## Before you begin
 {: #vpc-migrate-workloads-prereqs}
 
-- You must have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.openshiftlong_notm}} on both the Classic cluster and the VPC cluster. See [Assigning cluster access](/docs/openshift?topic=openshift-iam-platform-access-roles).
+- You must have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.openshiftlong_notm}} on both the Classic cluster and the VPC cluster. To assign access, see [Assigning access in the console](/docs/iam?topic=iam-account-services#console-acct-mgmt). For more information about required permissions, see [IAM roles and actions](/docs/openshift?topic=openshift-iam-platform-access-roles).
 - A worker pool for the BRS connectors exists on the Classic cluster. A VPC cluster has one by default unless you disabled it when you created the cluster. See [Preparing a worker pool for BRS connectors](#vpc-migrate-workloads-prereqs-brs-pool).
 - All infrastructure migration sub-operations are `completed`. See [Monitor global resource migration](/docs/openshift?topic=openshift-vpc-migrate-global-resources).
 - [Access your {{site.data.keyword.redhat_openshift_notm}} cluster](/docs/openshift?topic=openshift-access_cluster).
@@ -45,7 +45,7 @@ Worker pool for BRS connectors
 :   Configure a worker pool on your cluster for the {{site.data.keyword.cloud_notm}} Backup and Recovery Service (BRS) connectors. You can create a dedicated worker pool or use an existing worker pool, and apply the required label and optional taint. This step is required for Classic clusters. For VPC clusters, this step is required only if the BRS worker pool was not created during cluster creation. See [Preparing a worker pool for BRS connectors](#vpc-migrate-workloads-prereqs-brs-pool).
 
 IAM permissions
-:   You must have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.openshiftlong_notm}} on both the Classic cluster and the VPC cluster. If you do not have this role on the target VPC cluster, the migration wizard displays an *IAM Operator role access required* warning message when you attempt to create a migration plan. For more information, see [Assigning cluster access](/docs/openshift?topic=openshift-iam-platform-access-roles).
+:   You must have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.openshiftlong_notm}} on both the Classic cluster and the VPC cluster. If you do not have this role on the target VPC cluster, the migration wizard displays an *IAM Operator role access required* warning message when you attempt to create a migration plan. To assign access, see [Assigning access in the console](/docs/iam?topic=iam-account-services#console-acct-mgmt). For more information about required permissions, see [IAM roles and actions](/docs/openshift?topic=openshift-iam-platform-access-roles).
 
 ## Preparing a worker pool for BRS connectors
 {: #vpc-migrate-workloads-prereqs-brs-pool}
