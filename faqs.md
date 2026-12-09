@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-09"
 
 
 keywords: openshift, ocp, compliance, security standards, faq, openshift pricing, ocp pricing, openshift charges, ocp charges, openshift price, ocp price, openshift billing, ocp billing, openshift costs, ocp costs
@@ -463,6 +463,146 @@ The following operations are blocked when an operating system is unsupported:
 
 
 
+## What is the difference between the `kata` and `kata-remote` runtime classes?
+{: #conf-cont-which-runtime}
+
+Both runtime classes come from the OpenShift sandboxed containers operator. They run the pod VM in different places.
+
+`kata-remote`
+:   Runs each pod in a separate Intel TDX VSI, called a peer pod. This option provides hardware-protected memory and hardware-verified attestation, and it works with any worker type. See [Creating confidential containers with peer pods](/docs/openshift?topic=openshift-confidential-containers).
+
+`kata`
+:   Runs each pod in a VM on a bare metal worker. This option provides VM isolation without TDX or hardware-verified attestation. See [Running pods in VMs on bare metal workers with the kata runtime class](/docs/openshift?topic=openshift-sandboxed-containers-kata).
+
+For help choosing, see [Choosing how to run sandboxed containers](/docs/openshift?topic=openshift-sandboxed-containers-overview).
+
+## Can I run sandboxed containers on virtual server workers without TDX?
+{: #conf-cont-vsi-no-tdx}
+
+No. The `kata` runtime class runs the pod VM on the worker, which requires nested virtualization. {{site.data.keyword.cloud_notm}} virtual servers do not support nested virtualization, so the `kata` runtime class works only on bare metal workers. On virtual server workers, use confidential containers with Intel TDX, where each pod VM runs in its own virtual server instance. See [Choosing how to run sandboxed containers](/docs/openshift?topic=openshift-sandboxed-containers-overview).
+
+## Why do pods that use the `kata` runtime class fail with `failed to find runtime handler kata`?
+{: #conf-cont-kata-crio}
+
+This problem affects [pods that use the `kata` runtime class on bare metal workers](/docs/openshift?topic=openshift-sandboxed-containers-kata) with an operator version earlier than 1.14. The pods stay in `ContainerCreating` with the following event, even though the node label `kataconfiguration.openshift.io/kata-ds-rpm-install` shows `installed` and the `kata` runtime class exists.
+
+```sh
+failed to find runtime handler kata from runtime list
+```
+{: screen}
+
+The runtime is installed on the worker, but CRI-O does not know about it. Operators earlier than 1.14 do not always restart CRI-O after the install, and the node label does not show that. Operator 1.14 and later fix this problem.
+
+To work around the problem, restart CRI-O on the affected worker. Do not use `systemctl reload crio`, which does not register a new runtime.
+
+1. List the install pods and note the name of the pod on the affected worker. The `NODE` column shows the worker. In the following commands, replace `<RPM_INSTALL_POD>` with that pod name.
+
+    ```sh
+    oc get pods -n openshift-sandboxed-containers-operator -o wide | grep osc-rpm-install
+    ```
+    {: pre}
+
+1. Restart CRI-O.
+
+    ```sh
+    oc exec -n openshift-sandboxed-containers-operator <RPM_INSTALL_POD> -c kata-install -- chroot /host systemctl restart crio
+    ```
+    {: pre}
+
+    The command returns an error because the restart ends your `oc exec` session. This behavior is expected.
+    {: note}
+
+1. In a separate command, verify that the worker is `Ready` and that CRI-O is running.
+
+    ```sh
+    oc get nodes
+    oc exec -n openshift-sandboxed-containers-operator <RPM_INSTALL_POD> -c kata-install -- chroot /host systemctl is-active crio
+    ```
+    {: pre}
+
+    The worker shows `Ready` and the second command prints `active`.
+
+Restart CRI-O on one worker at a time, and wait for the worker to show `Ready` before you continue.
+{: important}
+
+If the pods then fail with a different event, `kata.kernel does not exist`, see the next question.
+
+## Why do pods that use the `kata` runtime class fail with `kata.kernel does not exist`?
+{: #conf-cont-kata-initrd}
+
+This problem affects [pods that use the `kata` runtime class on bare metal workers](/docs/openshift?topic=openshift-sandboxed-containers-kata) with an operator version earlier than 1.14. The pods stay in `ContainerCreating` with an event similar to the following.
+
+```sh
+file /var/cache/kata-containers/osbuilder-images/kata.kernel does not exist
+```
+{: screen}
+
+Pods that use the `kata` runtime class need a guest kernel and initrd on the worker. The operator builds them during the install, but the build fails on {{site.data.keyword.openshiftlong_notm}} workers because `/tmp` is mounted `noexec`. The operator still reports success. To work around the problem, build the guest image in `/var/tmp`, which allows execution.
+
+1. List the install pods and note the name of the pod on the affected worker. The `NODE` column shows the worker. In the following command, replace `<RPM_INSTALL_POD>` with that pod name.
+
+    ```sh
+    oc get pods -n openshift-sandboxed-containers-operator -o wide | grep osc-rpm-install
+    ```
+    {: pre}
+
+1. Build the guest image.
+
+    ```sh
+    oc exec -n openshift-sandboxed-containers-operator <RPM_INSTALL_POD> -c kata-install -- chroot /host /bin/bash -c '
+      set -e
+      export TMPDIR=/var/tmp/osb
+      rm -rf $TMPDIR; mkdir -p $TMPDIR
+      /usr/libexec/kata-containers/osbuilder/kata-osbuilder.sh -c -u
+      rm -rf $TMPDIR
+      ls -l /var/cache/kata-containers/osbuilder-images/'
+    ```
+    {: pre}
+
+    The build takes 1 to 2 minutes. The output ends with `Finished successfully` and lists `kata.kernel` and `kata.initrd`.
+
+1. Repeat these steps for each bare metal worker that runs pods with the `kata` runtime class.
+
+The guest image is tied to the worker's kernel version. Run these steps again after you update the worker, reboot it onto a new kernel, or replace it.
+{: important}
+
+## Why are my worker nodes `NotReady` after I replace or restart all workers?
+{: #conf-cont-replace-workers}
+
+This problem affects clusters that run confidential containers with peer pods. The operator runs an admission webhook for peer pods. If you replace, reload, or restart all workers at the same time, the webhook pods are not running, and the webhook blocks the creation of the network pods (`calico-node`) that the new workers need. The workers stay `NotReady` with `No CNI present`, and events on the `calico-node` daemonset show `failed calling webhook "mwebhook.peerpods.io"`.
+
+Do not replace, reload, or restart all workers at the same time. Replace or restart one worker at a time, and wait for it to show `Ready` before you continue.
+
+If the workers are already stuck, complete the following steps.
+
+1. Set the webhook to ignore failures.
+
+    ```sh
+    oc patch mutatingwebhookconfiguration mutating-webhook-configuration --type='json' -p='[{"op":"replace","path":"/webhooks/0/failurePolicy","value":"Ignore"}]'
+    ```
+    {: pre}
+
+1. Restart the network daemonset.
+
+    ```sh
+    oc rollout restart daemonset/calico-node -n calico-system
+    ```
+    {: pre}
+
+1. Wait until all workers show `Ready`.
+
+    ```sh
+    oc get nodes
+    ```
+    {: pre}
+
+1. Set the webhook back to its default.
+
+    ```sh
+    oc patch mutatingwebhookconfiguration mutating-webhook-configuration --type='json' -p='[{"op":"replace","path":"/webhooks/0/failurePolicy","value":"Fail"}]'
+    ```
+    {: pre}
+
 ## How much do confidential containers cost?
 {: #conf-cont-cost}
 
@@ -517,10 +657,10 @@ To increase the `PEERPODS_LIMIT_PER_NODE` value:
     ```
     {: pre}
 
-3. Verify the new limit is applied.
+3. Verify the new limit is applied. The **ALLOCATABLE** column shows the new value for each worker node.
 
     ```sh
-    oc get nodes -o json | jq -r '[.items[] | select (.status.allocatable["kata.peerpods.io/vm"] != null)| .status.allocatable["kata.peerpods.io/vm"] | tonumber] | add'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
@@ -542,14 +682,14 @@ To resolve this issue:
 1. Check the current limit and allocation.
 
     ```sh
-    oc get nodes -o json | jq '.items[] | {name: .metadata.name, allocatable: .status.allocatable["kata.peerpods.io/vm"], capacity: .status.capacity["kata.peerpods.io/vm"]}'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm,CAPACITY:.status.capacity.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
-2. Check how many peer pods are currently running.
+2. List the peer pods that exist now.
 
     ```sh
-    oc get pods -A -o json | jq '.items[] | select(.spec.runtimeClassName == "kata-remote") | "\(.metadata.namespace)/\(.metadata.name)"' | wc -l
+    oc get pods -A -o jsonpath='{range .items[?(@.spec.runtimeClassName=="kata-remote")]}{.metadata.namespace}/{.metadata.name}{"\n"}{end}'
     ```
     {: pre}
 

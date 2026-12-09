@@ -254,7 +254,11 @@ toc:
               - cbr.md
               - cbr-tutorial.md
               - pse-to-cbr-migration.md
+              - sandboxed-containers-overview.md
               - confidential-containers.md
+              - confidential-containers-trustee.md
+              - confidential-containers-image-signing.md
+              - sandboxed-containers-kata.md
               - openshift_scc.md
               - pod-security-admission.md
       - topicgroup:
@@ -691,6 +695,7 @@ toc:
               - ts-dupe-logs.md
               - ts-gpu-driver-rhel9-eus.md
               - ts-confidential-containers.md
+              - ts-sandboxed-containers-kata.md
           - topicgroup:
               label: Cluster autoscaler
               topics:

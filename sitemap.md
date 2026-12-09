@@ -3648,35 +3648,111 @@ subcollection: openshift
 
 * [Next steps](/docs/openshift?topic=openshift-pse-to-cbr-migration&interface=cli#pse-cbr-next)
 
-[Creating confidential containers](/docs/openshift?topic=openshift-confidential-containers#confidential-containers)
+[Choosing how to run sandboxed containers](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-overview)
+
+* [Which option do I need?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-choose)
+
+* [How do the options differ?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-compare)
+
+* [Why do I need a bare metal worker for the `kata` runtime class?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-why-bm)
+
+* [Which operator version do I need?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-version)
+
+* [How do I check which runtime class a pod uses?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-runtimeclass)
+
+* [Where do I get help?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-help)
+
+[Creating confidential containers with peer pods](/docs/openshift?topic=openshift-confidential-containers#confidential-containers)
 
 * [What are confidential containers?](/docs/openshift?topic=openshift-confidential-containers#what-is-it?)
 
 * [Prerequisites](/docs/openshift?topic=openshift-confidential-containers#prerequisites)
 
-* [Step 1: Installing the operator](/docs/openshift?topic=openshift-confidential-containers#install-operator)
+* [Step 1: Install the operator](/docs/openshift?topic=openshift-confidential-containers#install-operator)
 
-* [Step 2: Setting up the CLI](/docs/openshift?topic=openshift-confidential-containers#cli-setup)
+* [Step 2: Set up the CLI](/docs/openshift?topic=openshift-confidential-containers#cli-setup)
 
-* [Step 3: Importing the peer pod image](/docs/openshift?topic=openshift-confidential-containers#peer-pod-image)
+* [Step 3: Import the peer pod image](/docs/openshift?topic=openshift-confidential-containers#peer-pod-image)
 
-* [Step 4: Creating an API key or trusted profile](/docs/openshift?topic=openshift-confidential-containers#api-key-or-trusted-profile)
+* [Step 4: Create an API key or trusted profile](/docs/openshift?topic=openshift-confidential-containers#api-key-or-trusted-profile)
 
-* [Step 5: Creating an SSH key (Optional)](/docs/openshift?topic=openshift-confidential-containers#ssh-key)
+* [Step 5: Create an SSH key (Optional)](/docs/openshift?topic=openshift-confidential-containers#ssh-key)
 
-* [Step 6: Configuring confidential containers](/docs/openshift?topic=openshift-confidential-containers#configure-confidential-containers)
+* [Step 6: Configure confidential containers](/docs/openshift?topic=openshift-confidential-containers#configure-confidential-containers)
 
     * [Monitoring and adjusting peer pods limits](/docs/openshift?topic=openshift-confidential-containers#monitor-peerpods-limits)
 
-* [Step 7: Configuring a trust authority](/docs/openshift?topic=openshift-confidential-containers#trustee)
+* [Step 7: Configure a trust authority](/docs/openshift?topic=openshift-confidential-containers#trustee)
 
-* [Step 8: Running a confidential container workload](/docs/openshift?topic=openshift-confidential-containers#run-workload)
+* [Step 8: Run a confidential container workload](/docs/openshift?topic=openshift-confidential-containers#run-workload)
 
 * [Removing workloads and tools](/docs/openshift?topic=openshift-confidential-containers#uninstall)
 
     * [Removing workloads](/docs/openshift?topic=openshift-confidential-containers#uninstall_workloads)
 
     * [Uninstalling the operator](/docs/openshift?topic=openshift-confidential-containers#uninstall_operator)
+
+[Setting up Red Hat build of Trustee for confidential containers](/docs/openshift?topic=openshift-confidential-containers-trustee#confidential-containers-trustee)
+
+* [Before you begin](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-prereqs)
+
+* [Step 1: Install the operator](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-install-operator)
+
+* [Step 2: Create the trustee](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-create)
+
+* [Step 3: Add a secret](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-add-secret)
+
+* [Step 4: Point the peer pods at the trustee](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-initdata)
+
+* [Step 5: Verify](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-verify)
+
+* [The trustee needs a full, valid certificate chain](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-certificate)
+
+* [Restricting which pods get secrets](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-enforce)
+
+* [Troubleshooting](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-troubleshooting)
+
+[Enforcing signed container images in confidential containers](/docs/openshift?topic=openshift-confidential-containers-image-signing#confidential-containers-image-signing)
+
+* [Before you begin](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-prereqs)
+
+* [Step 1: Create the signing key pair](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-key)
+
+* [Step 2: Sign your images](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-sign)
+
+* [Step 3: Add the image policy to the INITDATA](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-initdata)
+
+* [Step 4: Test the policy with one pod](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-test)
+
+* [Step 5: Enforce signed images in the cluster](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-enable)
+
+    * [Turning enforcement off](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-rollback)
+
+* [Step 6: Prevent pods from overriding the policy](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-lock)
+
+* [Using the OpenShift internal registry](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-internal-registry)
+
+* [Maintaining image signing](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-day2)
+
+* [Troubleshooting image signing](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-ts)
+
+* [Limitations](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-limits)
+
+[Running pods in VMs on bare metal workers with the kata runtime class](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata)
+
+* [Prerequisites](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-prereqs)
+
+* [Step 1: Install the operator](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-operator)
+
+* [Step 2: Configure the operator to run pods on the worker](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-gates)
+
+* [Step 3: Install the runtime on the workers](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-kataconfig)
+
+* [Step 4: Verify that each worker is ready](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-verify)
+
+* [Step 5: Run a test workload](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-test)
+
+* [Limitations](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-gaps)
 
 [Configuring security context constraints](/docs/openshift?topic=openshift-openshift_scc#openshift_scc)
 
@@ -10365,6 +10441,16 @@ subcollection: openshift
 
 * [What operations are blocked if my cluster is running an unsupported operating system?](/docs/openshift?topic=openshift-faqs#unsupported_os)
 
+* [What is the difference between the `kata` and `kata-remote` runtime classes?](/docs/openshift?topic=openshift-faqs#conf-cont-which-runtime)
+
+* [Can I run sandboxed containers on virtual server workers without TDX?](/docs/openshift?topic=openshift-faqs#conf-cont-vsi-no-tdx)
+
+* [Why do pods that use the `kata` runtime class fail with `failed to find runtime handler kata`?](/docs/openshift?topic=openshift-faqs#conf-cont-kata-crio)
+
+* [Why do pods that use the `kata` runtime class fail with `kata.kernel does not exist`?](/docs/openshift?topic=openshift-faqs#conf-cont-kata-initrd)
+
+* [Why are my worker nodes `NotReady` after I replace or restart all workers?](/docs/openshift?topic=openshift-faqs#conf-cont-replace-workers)
+
 * [How much do confidential containers cost?](/docs/openshift?topic=openshift-faqs#conf-cont-cost)
 
 * [Can I build my own CVM (`podvm`) for confidential containers?](/docs/openshift?topic=openshift-faqs#conf-cont-cvm)
@@ -10791,6 +10877,8 @@ subcollection: openshift
     * [IAM authentication error after upgrading to OSC Operator 1.12.1](/docs/openshift?topic=openshift-ts-confidential-containers#ts-conf-cont-iam-auth-error)
 
     * [Insufficient CPU error](/docs/openshift?topic=openshift-ts-confidential-containers#ts-conf-cont-insufficient-cpu)
+
+[Why do pods that use the `kata` runtime class fail to start?](/docs/openshift?topic=openshift-ts-sandboxed-containers-kata#ts-sandboxed-containers-kata)
 
 
 ### Cluster autoscaler
