@@ -85,7 +85,7 @@ toc:
               label: Migrate a VM using the Migration Toolkit for Virtualization
               href: https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization
       - topicgroup:
-          label: Classic to VPC migration
+          label: Classic to VPC migration tutorials
           topics:
           - topic: vpc-migrate-quickstart.md
             navtitle: Migration wizard quickstart guide

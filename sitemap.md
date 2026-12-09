@@ -2334,8 +2334,8 @@ subcollection: openshift
 [Migrate a VM using the Migration Toolkit for Virtualization](https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization){: external}
 
 
-## Classic to VPC migration
-{: #sitemap_classic_to_vpc_migration1}
+## Classic to VPC migration tutorials
+{: #sitemap_classic_to_vpc_migration_tutorials}
 
 
 [Migration wizard quickstart guide](/docs/openshift?topic=openshift-vpc-migrate-quickstart#vpc-migrate-quickstart)
