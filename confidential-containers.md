@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-09"
 
 keywords: confidential containers
 
@@ -17,11 +17,14 @@ This is an experimental feature that is available for evaluation and testing pur
 {: experimental}
 
 
-# Creating confidential containers
+# Creating confidential containers with peer pods
 {: #confidential-containers}
 
-Learn how to install and use confidential containers, which are also known as Kata Containers or OpenShift Sandboxed Containers, in a {{site.data.keyword.openshiftlong_notm}} cluster.
+Learn how to install and use confidential containers with peer pods in a {{site.data.keyword.openshiftlong_notm}} cluster. Confidential containers use the OpenShift sandboxed containers operator and the `kata-remote` runtime class to run each pod in a separate Intel TDX virtual server instance (VSI).
+{: shortdesc}
 
+This topic covers confidential containers with Intel TDX, which use the `kata-remote` runtime class. If you want pod VM isolation on bare metal workers without TDX or hardware-verified attestation, see [Choosing how to run sandboxed containers](/docs/openshift?topic=openshift-sandboxed-containers-overview).
+{: note}
 
 
 ## What are confidential containers?
@@ -50,7 +53,7 @@ Learn more:
 - If necessary, enable [OperatorHub](https://cloud.ibm.com/docs/openshift?topic=openshift-operators). Sometimes OperatorHub is disabled in a cluster for security reasons.
 
 
-## Step 1: Installing the operator
+## Step 1: Install the operator
 {: #install-operator}
 
 Install the OpenShift Sandboxed Containers Operator to manage the lifecycle of confidential containers in clusters.
@@ -68,7 +71,7 @@ Install the OpenShift Sandboxed Containers Operator to manage the lifecycle of c
 1. Wait for the installation to complete. Click the **View installed Operators in Namespace openshift-sandboxed-containers-operator** link and wait for the status to be **Succeeded**. While you wait, you can complete the next step to set up the CLI.
 
 
-## Step 2: Setting up the CLI
+## Step 2: Set up the CLI
 {: #cli-setup}
 
 Before you begin, you can either complete these steps to set up the CLI or you can use the [IBM Cloud shell](https://cloud.ibm.com/shell) to run commands.
@@ -125,12 +128,12 @@ Before you begin, you can either complete these steps to set up the CLI or you c
 
 1. [Install the `is` CLI tool](/docs/vpc?topic=vpc-set-up-environment).
 
-## Step 3: Importing the peer pod image
+## Step 3: Import the peer pod image
 {: #peer-pod-image}
 
 The OpenShift Sandboxed Containers Operator launches a special operating system inside the peer pod that must be imported into your IBM Cloud Account. This operating system is required to deploy a workload to a confidential container.
 
-The peer pod image contains a full Red Hat Enterprise Linux (RHEL) 9.6 operating system with the software required to instantiate a container in a Confidential Virtual Machine (CVM).
+The peer pod image contains a full Red Hat Enterprise Linux (RHEL) 10 operating system with the software required to instantiate a container in a Confidential Virtual Machine (CVM).
 
 All configurations and installed packages in the operating system remain the default Red Hat values. However, the IBM Cloud VSIs require `cloud init` to work. In the scripts, `cloud init` is prevented from being uninstalled when it is finished building the `podvm`, which is a key difference from its [source image](https://github.com/confidential-devhub/coco-podvm-scripts/tree/konflux-osc-dm-verity-image).
 {: note}
@@ -139,15 +142,36 @@ Before you begin:
 
 Validate version compatibility. The image is supported with OpenShift Sandboxed Containers Operator version 1.10.3 or later. Version 1.10.3 provided the initial support, so install the latest operator version that supports your cluster's OpenShift version. For the OpenShift versions that each operator release supports, refer to Red Hat's [Operator Update Information Checker](https://access.redhat.com/labs/ocpouic/?operator=sandboxed-containers-operator).
 
+Choose the peer pod image to import. IBM publishes two images, and each has a text file that contains the file name of its current version.
+
+| Image | SSH | Hardening | Text file with the current file name |
+|---|---|---|---|
+| Standard | Enabled, so that you can troubleshoot in test clusters. | Default | `https://podvm-image.s3.us-south.cloud-object-storage.appdomain.cloud/latest.txt` |
+| Hardened | Disabled and masked. | Additional Kubernetes CIS compliance changes. | `https://podvm-image.s3.us-south.cloud-object-storage.appdomain.cloud/latest-hardened.txt` |
+{: caption="Peer pod images" caption-side="bottom"}
+
+Use the standard image in test clusters. Use the hardened image in production clusters.
+{: tip}
+
 To import the peer pod image:
 
-1. Run the [`image-create`](/docs/vpc?topic=vpc-vpc-reference#image-create) command.{: cli}
+1. Get the file name of the current image. For the hardened image, use `latest-hardened.txt` instead of `latest.txt`.{: cli}
 
     ```sh
-    # Note IMAGE_NAME is a placeholder variable. Image names do not support capitalization.
-    ibmcloud is image-create "IMAGE_NAME" --file cos://us-south/podvm-image/rhel9-podvm-latest.qcow2  --os-name red-9-amd64
+    curl -s https://podvm-image.s3.us-south.cloud-object-storage.appdomain.cloud/latest.txt
     ```
     {: pre}
+
+    The output is a file name such as `rhel10-podvm-20261123-19.qcow2`. The hardened file name includes `hardened`.
+
+1. Run the [`image-create`](/docs/vpc?topic=vpc-vpc-reference#image-create) command. Replace `<IMAGE_NAME>` with a name for the image, in lowercase, and `<PODVM_FILE>` with the file name from the previous step.{: cli}
+
+    ```sh
+    ibmcloud is image-create <IMAGE_NAME> --file cos://us-south/podvm-image/<PODVM_FILE> --os-name red-10-amd64
+    ```
+    {: pre}
+
+1. Open the text file for the image that you chose, `latest.txt` or `latest-hardened.txt`, in a browser and note the file name.{: ui}
 
 1. Open the [compute images](https://cloud.ibm.com/infrastructure/compute/images).{: ui}
 
@@ -155,9 +179,9 @@ To import the peer pod image:
 
     a. For **Image source**, select **Cloud Object Storage**.
     
-    b. Select the **Locate by image file URL** tab and for the **Image URL**, enter `cos://us-south/podvm-image/rhel9-podvm-latest.qcow2`.
+    b. Select the **Locate by image file URL** tab and for the **Image URL**, enter `cos://us-south/podvm-image/` followed by the file name that you noted. For example, `cos://us-south/podvm-image/rhel10-podvm-20261123-19.qcow2`.
 
-    c. For the **Operating system**, select **Red Hat Enterprise Linux** > **red-9-amd64**.
+    c. For the **Operating system**, select **Red Hat Enterprise Linux** > **red-10-amd64**.
 
     d. Optional: To create another confidential container from the API with the same details later, click the **Get sample API call** button and copy the Curl command.
 
@@ -178,7 +202,7 @@ To import the peer pod image:
 
 
 
-## Step 4: Creating an API key or trusted profile
+## Step 4: Create an API key or trusted profile
 {: #api-key-or-trusted-profile}
 
 Confidential containers require a credential to instantiate the peer pod through `kata-remote` when a secure workload is launched. This credential must be either a valid API key or trusted profile with permissions to create a VSI in your account.
@@ -246,10 +270,13 @@ If you are testing out confidential containers, you can use an API key. If you a
 
 
 
-## Step 5: Creating an SSH key (Optional)
+## Step 5: Create an SSH key (Optional)
 {: #ssh-key}
 
 In test clusters, you might find it helpful to have an SSH key ready to troubleshoot why something isn't starting and to view logs. In production clusters, you might not want the SSH functionality enabled.
+
+Only the standard peer pod image has SSH enabled. The hardened image disables and masks SSH, so an SSH key has no effect on it. For more information, see [Step 3: Import the peer pod image](#peer-pod-image).
+{: note}
 
 1. Click **Infrastructure** > **Compute** > **SSH Keys**.
 
@@ -257,57 +284,28 @@ In test clusters, you might find it helpful to have an SSH key ready to troubles
 
 
 
-## Step 6: Configuring confidential containers
+## Step 6: Configure confidential containers
 {: #configure-confidential-containers}
 
 After the Operator is installed, create ConfigMaps to allow Kata to handle workloads in the IBM Cloud account.
 
-1. Create a directory to store the files.
+In the following steps, you save each configuration as a YAML file, replace the values in angle brackets (`<` `>`) with your own values, and apply the file. Save the files in any directory.
 
-    ```sh
-    mkdir <directory-name>
-    ```
-    {: pre}
+1. Gather the following values.
 
-1. Switch to the directory.
+    | Value | Where to find it |
+    |---|---|
+    | API key or trusted profile ID | The credential that you created in [Step 4](#api-key-or-trusted-profile). |
+    | Peer pod image ID | The image ID that you noted in [Step 3](#peer-pod-image). |
+    | SSH key ID | Optional. The SSH key ID from [Step 5](#ssh-key). |
+    | VPC ID | Run `ibmcloud ks cluster get --cluster <cluster-name>`. The ID is in the `VPCs` line of the output. |
+    | Resource group ID of the VPC | Run `ibmcloud is vpc <VPC_ID>`. The ID is in the `Resource group` section of the output. |
+    | Security group ID | Run `ibmcloud ks security-group ls --cluster <cluster-name>`. Copy the ID of the security group that is attached to `Cluster`. |
+    {: caption="Values for the peer pod configuration" caption-side="bottom"}
 
-    ```sh
-    cd <directory-name>
-    ```
-    {: pre}
+1. Create the feature gates ConfigMap. Save the following as `feature-gates.yaml`, and then apply it.
 
-1. Copy the following environment variables for the API key, trusted profile ID, cluster name, PodVM image ID, SSH key ID, and VPC ID (optional).
-
-    Optional: You can store them in a Shell script in the new directory to set them again later. Example: `<directory-name>/env-vars.sh`
-
-    a. Gather the values for the following variables and update the values in the script. 
-    - For the `CLUSTER_NAME`, open the details for the cluster in the [clusters list](https://cloud.ibm.com/containers/cluster-management/clusters) and copy the name.
-    - Optional: For the `VPC_ID`, in the **Cluster details** section of the same page, you can click the **vpc** name to open the details for the VPC and copy the **VPC ID** field.
-    - For the `PODVM_IMAGE_ID`, use the image ID you saved for the peer pod image.
-    - If you are using an API key, you can remove the `IBMCLOUD_TRUSTED_PROFILE_ID` line.
-    - If you are using a trusted profile, you can remove the `IBMCLOUD_API_KEY` line.
-    - If you did not set an SSH key, you can remove the `SSH_KEY_ID` line.
-
-    ```sh
-    export IBMCLOUD_API_KEY=<your API key>
-    export IBMCLOUD_TRUSTED_PROFILE_ID="<your Trusted Profile ID>"
-    export CLUSTER_NAME=<cluster-name-region-flavor>
-    export PODVM_IMAGE_ID=<PodVM image ID provided by IBM or a custom-built image>
-    export SSH_KEY_ID=<SSH key ID to be used by the peer pod VSI>
-    export VPC_ID=<Optional: the VPC that your Openshift cluster is in>
-    ```
-    {: codeblock}
-
-    b. If you stored the variables in a Shell script, run it. Example:
-    ```sh
-    sh env-vars.sh
-    ```
-    {: pre}
-
-1. Run the command to create the `feature-gates.yaml` ConfigMap.
-
-    ```sh
-    cat > feature-gates.yaml <<EOF
+    ```yaml
     apiVersion: v1
     kind: ConfigMap
     metadata:
@@ -317,21 +315,17 @@ After the Operator is installed, create ConfigMaps to allow Kata to handle workl
       deploymentMode: "DaemonSetFallback" # or DaemonSet to force it
       confidential: "true"
       layeredImageDeployment: "false"
-    EOF
     ```
-    {: pre}
-
-1. Apply the ConfigMap.
+    {: codeblock}
 
     ```sh
     oc apply -f feature-gates.yaml
     ```
     {: pre}
 
-1. Run the command to create the `peer-pods-secret.yaml`. Remove any optional environment variables from the `stringData` section that you did need.
+1. Create the secret that holds your credential. Save the following as `peer-pods-secret.yaml`. Keep only the line for the credential that you use: delete the `IBMCLOUD_IAM_PROFILE_ID` line if you use an API key, or the `IBMCLOUD_API_KEY` line if you use a trusted profile. Then apply it.
 
-    ```sh
-    cat > peer-pods-secret.yaml <<EOF
+    ```yaml
     apiVersion: v1
     kind: Secret
     metadata:
@@ -339,27 +333,20 @@ After the Operator is installed, create ConfigMaps to allow Kata to handle workl
       namespace: openshift-sandboxed-containers-operator
     type: Opaque
     stringData:
-      # either IBMCLOUD_API_KEY or IBMCLOUD_IAM_PROFILE_ID must be set
-      # if you specify both the IBMCLOUD_API_KEY will be used
-      # IBMCLOUD_IAM_ENDPOINT is optional
-      IBMCLOUD_API_KEY: "$IBMCLOUD_API_KEY"
+      IBMCLOUD_API_KEY: "<API_KEY>"
+      IBMCLOUD_IAM_PROFILE_ID: "<TRUSTED_PROFILE_ID>"
       IBMCLOUD_IAM_ENDPOINT: "https://iam.cloud.ibm.com/identity/token"
-      IBMCLOUD_IAM_PROFILE_ID: "$IBMCLOUD_TRUSTED_PROFILE_ID"
-    EOF
     ```
-    {: pre}
-
-1. Apply the secret to the cluster.
+    {: codeblock}
 
     ```sh
     oc apply -f peer-pods-secret.yaml
     ```
     {: pre}
 
-1. Run the command to create the `peer-pods-cm.yaml` ConfigMap. Remove any optional environment variables from the `data` section that you did not set.
+1. Create the peer pods ConfigMap. Save the following as `peer-pods-cm.yaml`. Delete the `IBMCLOUD_SSH_KEY_ID` line if you did not create an SSH key. Then apply it.
 
-    ```sh
-    cat > peer-pods-cm.yaml <<EOF
+    ```yaml
     apiVersion: v1
     kind: ConfigMap
     metadata:
@@ -367,13 +354,13 @@ After the Operator is installed, create ConfigMaps to allow Kata to handle workl
       namespace: openshift-sandboxed-containers-operator
     data:
       CLOUD_PROVIDER: "ibmcloud"
-      IBMCLOUD_PODVM_IMAGE_ID: "$PODVM_IMAGE_ID"
+      IBMCLOUD_PODVM_IMAGE_ID: "<PODVM_IMAGE_ID>"
       IBMCLOUD_PODVM_INSTANCE_PROFILE_LIST: "bx3dc-2x10"
       IBMCLOUD_PODVM_INSTANCE_PROFILE_NAME: "bx3dc-2x10"
-      IBMCLOUD_RESOURCE_GROUP_ID: "$(ibmcloud is vpc "$VPC_ID" -json | jq -r .resource_group.id)"
-      IBMCLOUD_SSH_KEY_ID: "$SSH_KEY_ID"
-      IBMCLOUD_VPC_ID: "$VPC_ID"
-      IBMCLOUD_VPC_SG_ID: "$(ibmcloud ks security-group ls --cluster $CLUSTER_NAME -json | jq -r '.[] | select(.type == "cluster") | .id')"
+      IBMCLOUD_RESOURCE_GROUP_ID: "<RESOURCE_GROUP_ID>"
+      IBMCLOUD_SSH_KEY_ID: "<SSH_KEY_ID>"
+      IBMCLOUD_VPC_ID: "<VPC_ID>"
+      IBMCLOUD_VPC_SG_ID: "<SECURITY_GROUP_ID>"
       CLOUD_CONFIG_VERIFY: "false"
       CRI_RUNTIME_ENDPOINT: "/run/cri-runtime/containerd.sock"
       ENABLE_CLOUD_PROVIDER_EXTERNAL_PLUGIN: "false"
@@ -381,24 +368,20 @@ After the Operator is installed, create ConfigMaps to allow Kata to handle workl
       TUNNEL_TYPE: ""
       INITDATA: ""
       PEERPODS_LIMIT_PER_NODE: "10"
-    EOF
+    ```
+    {: codeblock}
+
+    ```sh
+    oc apply -f peer-pods-cm.yaml
     ```
     {: pre}
 
     The `PEERPODS_LIMIT_PER_NODE` setting controls the maximum number of peer pod VSIs that can be scheduled per worker node. The default value is `10`. You can increase this value based on your worker node capacity, but note that you are also constrained by Kubernetes pod limits (110 pods per node for a 16x64 worker) and available CPU resources on the worker node. Each peer pod consumes approximately 250m CPU and 120Mi memory on the worker node for the Kubernetes pod construct, even though the actual workload runs in a separate VSI. For more information, see the [FAQ](/docs/openshift?topic=openshift-faqs#conf-cont-peerpods-limit).
     {: note}
 
-1. Apply the ConfigMap. 
+1. Create the `KataConfig`. Save the following as `kata-runtime-settings.yaml`, and then apply it.
 
-    ```sh
-    oc apply -f peer-pods-cm.yaml
-    ```
-    {: pre}
-    
-1. Run the command to create the `kata-runtime-settings.yaml` KataConfig.
-
-    ```sh
-    cat > kata-runtime-settings.yaml <<EOF
+    ```yaml
     apiVersion: kataconfiguration.openshift.io/v1
     kind: KataConfig
     metadata:
@@ -411,11 +394,8 @@ After the Operator is installed, create ConfigMaps to allow Kata to handle workl
      #kataConfigPoolSelector:
      #  matchLabels:
      #    <label_key>: '<label_value>'
-    EOF
     ```
-    {: pre}
-
-1. Apply the KataConfig.
+    {: codeblock}
 
     ```sh
     oc apply -f kata-runtime-settings.yaml
@@ -451,27 +431,24 @@ When you run `oc get nodes` and each worker node is in the `installed` state, th
 
 After installation, you can monitor the peer pods capacity and adjust the `PEERPODS_LIMIT_PER_NODE` setting if needed.
 
-1. Check the current peer pods limit across all worker nodes:
+1. Check the current peer pods limit of each worker node. The cluster limit is the sum of the values in the **ALLOCATABLE** column.
 
     ```sh
-    oc get nodes -o json | jq -r '[.items[] | select (.status.allocatable["kata.peerpods.io/vm"] != null)| .status.allocatable["kata.peerpods.io/vm"] | tonumber] | add'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm,CAPACITY:.status.capacity.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
-2. Check the allocated resources on each worker node:
+2. Check the allocated resources of a worker node. Run the command for each worker node that you want to check. In the output, look at the **Allocated resources** section.
 
     ```sh
-    for n in $(oc get nodes -o name); do
-      echo "=== $n ==="
-      oc describe "$n" | sed -n '/Allocated resources:/,/Events:/p'
-    done
+    oc describe node <NODE_NAME>
     ```
     {: pre}
 
-3. Count the number of peer pods currently running:
+3. List the peer pods that exist now:
 
     ```sh
-    oc get pods -A -o json | jq '.items[] | select(.spec.runtimeClassName == "kata-remote") | "\(.metadata.namespace)/\(.metadata.name)"' | wc -l
+    oc get pods -A -o jsonpath='{range .items[?(@.spec.runtimeClassName=="kata-remote")]}{.metadata.namespace}/{.metadata.name}{"\n"}{end}'
     ```
     {: pre}
 
@@ -493,33 +470,33 @@ After installation, you can monitor the peer pods capacity and adjust the `PEERP
     ```
     {: pre}
 
-    c. Verify the new limit is applied.
+    c. Verify the new limit is applied. The **ALLOCATABLE** column shows the new value for each worker node.
 
     ```sh
-    oc get nodes -o json | jq -r '[.items[] | select (.status.allocatable["kata.peerpods.io/vm"] != null)| .status.allocatable["kata.peerpods.io/vm"] | tonumber] | add'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
 
-## Step 7: Configuring a trust authority
+## Step 7: Configure a trust authority
 {: #trustee}
 
 Attestation is a critical part of confidential containers. You must validate supply chain code security, that the code running in the container wasn’t modified. You can leverage an Intel TDX chip and the `key-broker-service` protocol. The image for a `podvm` already has working TDX driver code and a `kbs_client` in it. You must configure the INITDATA with the trustee details though. 
 
 1. Select a trustee. There are many options for trustee in confidential containers.
 
-    - For development purposes, you might launch a [VM for a trustee](https://github.com/confidential-containers/cloud-api-adaptor/blob/main/src/cloud-api-adaptor/ibmcloud/ROKS_SETUP.md#deploy-a-test-trustee) on it. 
+    - For development purposes, you might launch a [VM for a trustee](https://github.com/confidential-containers/cloud-api-adaptor/blob/main/src/cloud-api-adaptor/ibmcloud/ROKS_SETUP.md#deploy-a-test-trustee) on it.
+
+    - To run the Red Hat build of Trustee operator on a separate cluster, see [Setting up Red Hat build of Trustee for confidential containers](/docs/openshift?topic=openshift-confidential-containers-trustee).
 
     - For a production-level service, you might use [Intel Trust Authority](https://docs.trustauthority.intel.com/main/articles/articles/ita/introduction.html).
 
 
-2. If you selected the VM for a trustee for development purposes, complete these configuration steps.
+2. Configure `INITDATA` for your trustee.
 
-    a. Insert the trustee IP address into the following script and run it to set the `INITDATA` variable.
+    a. Save the following as `initdata.toml`. Replace the three occurrences of `<TRUSTEE_ENDPOINT>` with the address of your trustee, such as `https://203.0.113.10:8080`.
 
-    ```sh
-    export KBS_SERVICE_ENDPOINT="https://REPLACE_WITH_TRUSTEE_IP:8080"
-    export INITDATA=$(cat <<EOF | gzip | base64 -w0
+    ```toml
     algorithm = "sha256"
     version = "0.1.0"
 
@@ -527,75 +504,57 @@ Attestation is a critical part of confidential containers. You must validate sup
     "aa.toml" = '''
     [token_configs]
     [token_configs.coco_as]
-    url = "$KBS_SERVICE_ENDPOINT"
+    url = "<TRUSTEE_ENDPOINT>"
 
     [token_configs.kbs]
-    url = "$KBS_SERVICE_ENDPOINT"
+    url = "<TRUSTEE_ENDPOINT>"
     '''
 
-    "cdh.toml"  = '''
+    "cdh.toml" = '''
     socket = 'unix:///run/confidential-containers/cdh.sock'
     credentials = []
 
     [kbc]
     name = "cc_kbc"
-    url = "$KBS_SERVICE_ENDPOINT"
+    url = "<TRUSTEE_ENDPOINT>"
     '''
-    EOF
-    )
     ```
-    {: pre}
+    {: codeblock}
 
-    b. Verify the `$INITDATA` environment variable.
+    b. Compress and encode the file. The command writes the result to `initdata.b64`.
 
     ```sh
-    echo $INITDATA
+    gzip -n -c initdata.toml | base64 | tr -d '\n' > initdata.b64
     ```
     {: pre}
 
-    c. Add the value for the variable to the `peer-pods-cm.yaml` ConfigMap in the `openshift-sandboxed-containers-operator` namespace.
-
-    d. Restart the `osc-caa-ds` daemonset in the `openshift-sandboxed-containers-operator` namespace. This Cloud API Adapter daemonset is used to communicate with IBM Cloud.
+    c. Add the result to the `INITDATA` setting of the `peer-pods-cm` ConfigMap.
 
     ```sh
-    oc rollout restart daemonset.apps/osc-caa-ds
+    oc set data cm/peer-pods-cm -n openshift-sandboxed-containers-operator --from-file=INITDATA=initdata.b64
     ```
     {: pre}
 
-    e. Run the following command to view the pods. For each `osc-caa-ds-<id>` pod, look at the **Age** of each pod to verify that the pod was restarted. 
+    Do not apply the original `peer-pods-cm.yaml` file again, because it sets `INITDATA` to an empty value.
+    {: note}
+
+    d. Restart the Cloud API Adapter pods, which communicate with {{site.data.keyword.cloud_notm}}. Delete the pods, and the `osc-caa-ds` daemonset re-creates them. Then verify that the **Age** of each pod is new.
 
     ```sh
-    oc get pods
+    oc delete pod -n openshift-sandboxed-containers-operator -l name=osc-caa-ds --wait=true
+    oc get pods -n openshift-sandboxed-containers-operator -l name=osc-caa-ds
     ```
     {: pre}
 
-    If a pod did not restart, delete the pod to re-create it.
-
-    ```sh
-    oc delete pod/osc-caa-ds-<id>
-    ```
-    {: pre}
-
-    View the pods again.
-
-    ```sh
-    oc get pods
-    ```
-    {: pre}
-
-    f. Repeat these steps for each workload entry of `INITDATA`.
-    
-    g. The `INITDATA` value can be applied to an individual container as an annotation and the container that starts is configured to use the trustee. This annotation can be helpful when testing new trustees or making sure that changes to `INITDATA` don’t break any confidential containers. 
-
-    Example annotation:
+    e. Optional: To test a different trustee on one pod before you change the cluster, set the contents of `initdata.b64` as an annotation on the pod. The annotation replaces the cluster `INITDATA` for that pod only.
 
     ```yaml
     apiVersion: v1
     kind: Pod
-      metadata:
-        name: mypod
-        annotations:
-          io.katacontainers.config.runtime.cc_init_data: $INITDATA
+    metadata:
+      name: mypod
+      annotations:
+        io.katacontainers.config.hypervisor.cc_init_data: "<CONTENTS_OF_initdata.b64>"
     spec:
       runtimeClassName: kata-remote
     ```
@@ -603,15 +562,14 @@ Attestation is a critical part of confidential containers. You must validate sup
 
 
 
-## Step 8: Running a confidential container workload
+## Step 8: Run a confidential container workload
 {: #run-workload}
 
 After all labels are updated to `installed`, deploy a workload by using the `kata-remote` runtime class name in a `pod.yaml` file. You can use the Hello World example as a test workload in a confidential container. 
 
-1. Create a `pod.yaml` file.
+1. Save the following as `pod.yaml`.
 
-    ```sh
-    oc apply -f - <<EOF
+    ```yaml
     apiVersion: v1
     kind: Pod
     metadata:
@@ -626,7 +584,13 @@ After all labels are updated to `installed`, deploy a workload by using the `kat
         ports:
         - containerPort: 5000
       runtimeClassName: kata-remote
-    EOF
+    ```
+    {: codeblock}
+
+1. Deploy the pod.
+
+    ```sh
+    oc apply -f pod.yaml
     ```
     {: pre}
 
@@ -691,7 +655,7 @@ After all labels are updated to `installed`, deploy a workload by using the `kat
 
     - Application logs: Depends on location specified.
 
-Your confidential containers setup is now complete! Still need help? Check out the [troubleshooting](/docs/openshift?topic=openshift-ts-confidential-containers).
+Your confidential containers setup is now complete! To allow only images that you signed to run, see [Enforcing signed container images in confidential containers](/docs/openshift?topic=openshift-confidential-containers-image-signing). Still need help? Check out the [troubleshooting](/docs/openshift?topic=openshift-ts-confidential-containers).
 
 
 
@@ -706,10 +670,10 @@ Completing these steps in the wrong order could leave resources behind that you 
 
 1. Delete the workloads from the cluster that use confidential containers.
 
-    a. Show all pods.
+    a. Show all pods that use the `kata-remote` runtime class.
 
     ```sh
-    oc get pods -A -o json | jq '.items[] | select(.spec.runtimeClassName == "kata-remote") | "\(.metadata.namespace)/\(.metadata.name)"'
+    oc get pods -A -o jsonpath='{range .items[?(@.spec.runtimeClassName=="kata-remote")]}{.metadata.namespace}/{.metadata.name}{"\n"}{end}'
     ```
     {: pre}
 

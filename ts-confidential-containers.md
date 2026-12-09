@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-07-23"
+lastupdated: "2026-12-09"
 
 
 keywords: openshift
@@ -22,7 +22,7 @@ content-type: troubleshoot
 {: support}
 
 
-Review these possible issues.
+Review these possible issues with confidential containers that use peer pods and the `kata-remote` runtime class. If your pods use the `kata` runtime class on a bare metal worker, see [Why do pods that use the `kata` runtime class fail to start?](/docs/openshift?topic=openshift-ts-sandboxed-containers-kata).
 {: tsSymptoms}
 
 
@@ -166,27 +166,24 @@ To start troubleshooting issues, run the following commands to gather as much da
 
 1. Check peer pods capacity and limits.
 
-    a. Check the current peer pods limit across all worker nodes.
+    a. Check the current peer pods limit of each worker node. The cluster limit is the sum of the values in the **ALLOCATABLE** column.
 
     ```bash
-    oc get nodes -o json | jq -r '[.items[] | select (.status.allocatable["kata.peerpods.io/vm"] != null)| .status.allocatable["kata.peerpods.io/vm"] | tonumber] | add'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm,CAPACITY:.status.capacity.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
-    b. Check the allocated resources on each worker node.
+    b. Check the allocated resources of a worker node. Run the command for each worker node that you want to check. In the output, look at the **Allocated resources** section.
 
     ```bash
-    for n in $(oc get nodes -o name); do
-      echo "=== $n ==="
-      oc describe "$n" | sed -n '/Allocated resources:/,/Events:/p'
-    done
+    oc describe node <NODE_NAME>
     ```
     {: pre}
 
-    c. Count the number of peer pods currently running.
+    c. List the peer pods that exist now.
 
     ```bash
-    oc get pods -A -o json | jq '.items[] | select(.spec.runtimeClassName == "kata-remote") | "\(.metadata.namespace)/\(.metadata.name)"' | wc -l
+    oc get pods -A -o jsonpath='{range .items[?(@.spec.runtimeClassName=="kata-remote")]}{.metadata.namespace}/{.metadata.name}{"\n"}{end}'
     ```
     {: pre}
 
@@ -209,7 +206,7 @@ To resolve this issue:
 1. Verify the current limit and how many peer pods are running.
 
     ```bash
-    oc get nodes -o json | jq '.items[] | {name: .metadata.name, allocatable: .status.allocatable["kata.peerpods.io/vm"], capacity: .status.capacity["kata.peerpods.io/vm"]}'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm,CAPACITY:.status.capacity.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
@@ -229,10 +226,10 @@ To resolve this issue:
     ```
     {: pre}
 
-4. Verify the new limit is applied.
+4. Verify the new limit is applied. The **ALLOCATABLE** column shows the new value for each worker node.
 
     ```bash
-    oc get nodes -o json | jq -r '[.items[] | select (.status.allocatable["kata.peerpods.io/vm"] != null)| .status.allocatable["kata.peerpods.io/vm"] | tonumber] | add'
+    oc get nodes -o custom-columns='NAME:.metadata.name,ALLOCATABLE:.status.allocatable.kata\.peerpods\.io/vm'
     ```
     {: pre}
 
@@ -304,13 +301,10 @@ This error indicates that your worker nodes do not have enough CPU resources ava
 
 To resolve this issue:
 
-1. Check the CPU allocation on your worker nodes.
+1. Check the CPU allocation on your worker nodes. Run the command for each worker node that you want to check. In the output, look at the **Allocated resources** section.
 
     ```bash
-    for n in $(oc get nodes -o name); do
-      echo "=== $n ==="
-      oc describe "$n" | sed -n '/Allocated resources:/,/Events:/p'
-    done
+    oc describe node <NODE_NAME>
     ```
     {: pre}
 
