@@ -4927,11 +4927,31 @@ subcollection: openshift
 
 [Storage overview](/docs/openshift?topic=openshift-storage-plan#storage-plan)
 
+* [Storage options at a glance](/docs/openshift?topic=openshift-storage-plan#storage-plan-comparison)
+
+* [How to choose your storage type](/docs/openshift?topic=openshift-storage-plan#storage-plan-how-to-choose)
+
 * [Non-persistent storage options](/docs/openshift?topic=openshift-storage-plan#storage-plan-non-persistent)
 
-* [Single zone clusters](/docs/openshift?topic=openshift-storage-plan#storage-plan-single-zone)
+* [Single zone cluster storage](/docs/openshift?topic=openshift-storage-plan#storage-plan-single-zone)
 
-* [Multizone clusters](/docs/openshift?topic=openshift-storage-plan#storage-plan-multizone)
+    * [{{site.data.keyword.filestorage_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-file-classic)
+
+    * [{{site.data.keyword.blockstorageshort}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-block-classic)
+
+    * [{{site.data.keyword.filestorage_vpc_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-file-vpc)
+
+    * [{{site.data.keyword.block_storage_is_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-block-vpc)
+
+* [Multizone cluster storage](/docs/openshift?topic=openshift-storage-plan#storage-plan-multizone)
+
+    * [{{site.data.keyword.cos_full_notm}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-cos)
+
+    * [Portworx](/docs/openshift?topic=openshift-storage-plan#storage-plan-portworx)
+
+    * [OpenShift Data Foundation](/docs/openshift?topic=openshift-storage-plan#storage-plan-odf)
+
+    * [{{site.data.keyword.cloud_notm}} Databases](/docs/openshift?topic=openshift-storage-plan#storage-plan-databases)
 
 * [Next steps](/docs/openshift?topic=openshift-storage-plan#plan-document-next)
 
