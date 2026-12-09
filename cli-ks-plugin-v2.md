@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-09"
 
 keywords: containers, openshift, cli reference, kubernetes cli, {{site.data.keyword.openshiftlong_notm}}
 
@@ -109,10 +109,10 @@ ibmcloud ks api-key help
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} 
 
-View information about the API key owner for a cluster.
+View information about the API key owner for a region and resource group.
 
 ```sh
-ibmcloud ks api-key info --cluster CLUSTER [--output OUTPUT] [-q]
+ibmcloud ks api-key info [--output OUTPUT] [-q] (--cluster CLUSTER | --region REGION --resource-group GROUP)
 ```
 
 #### Command options
@@ -120,7 +120,7 @@ ibmcloud ks api-key info --cluster CLUSTER [--output OUTPUT] [-q]
 
 
 `-c`, `--cluster`
-:    Specify the cluster name or ID.
+:    Specify the cluster name or ID. This is another way to specify the resource group and region of a cluster, and this flag should not be specified with the `--region` or `--resource-group` flags.
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
@@ -128,11 +128,17 @@ ibmcloud ks api-key info --cluster CLUSTER [--output OUTPUT] [-q]
 `-q`
 :    Do not show the message of the day or update reminders.
 
+`--region`
+:    Specify the region of the API key. Required unless the `--cluster` flag is specified.
+
+`--resource-group`
+:    Specify the ID of the resource group of the API key. Required unless the `--cluster` flag is specified. To list resource groups, run `ibmcloud resource groups`.
+
 
 #### Examples
 {: #api-key-info-examples}
 
-View information about the API key owner for a cluster
+View information about the API key owner for a region and resource group
 
 ```sh
 ibmcloud ks api-key info --cluster CLUSTER

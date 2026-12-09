@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-25"
+lastupdated: "2026-12-09"
 
 
 keywords: kubernetes, openshift, rfs, regional file storage, eit, encryption in transit, stunnel, troubleshooting
@@ -22,9 +22,6 @@ content-type: troubleshoot
 
 Use the following troubleshooting topics to resolve issues with Regional File Storage (RFS) encryption in transit (EIT).
 {: shortdesc}
-
-RFS EIT is available as a Beta feature and is recommended for experimental use only. Do not use this feature in production workloads.
-{: beta}
 
 ## Why is my PVC stuck in Pending with `'rfs' profile is not accessible`?
 {: #ts-rfs-eit-pvc-pending}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-09"
 
 
 keywords: openshift
@@ -582,6 +582,10 @@ subcollection: openshift
 [Release notes](/docs/openshift?topic=openshift-openshift-relnotes#openshift-relnotes)
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
+
+    * [9 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0926)
+
+        * Add-on Istio version `1.32` is available.
 
     * [2 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0226)
 
@@ -5169,7 +5173,7 @@ subcollection: openshift
 
 * [Zonal file shares — Setting up encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-dp2-eit)
 
-* [Regional file shares — Setting up encryption in transit (Beta)](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
+* [Regional file shares — Setting up encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
 
     * [How it works](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit-how)
 

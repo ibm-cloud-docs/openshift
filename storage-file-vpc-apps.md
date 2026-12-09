@@ -989,7 +989,7 @@ Use a key management service (KMS) provider, such as {{site.data.keyword.keymana
 ## Setting up encryption in-transit (EIT)
 {: #storage-file-vpc-apps-eit}
 
-To set up encryption in-transit for {{site.data.keyword.filestorage_vpc_short}}, see [Encryption in transit for {{site.data.keyword.filestorage_vpc_full_notm}}](/docs/openshift?topic=openshift-storage-file-vpc-eit). That topic covers both zonal file shares (`dp2` profile) and regional file shares (`rfs` profile, Beta).
+To set up encryption in-transit for {{site.data.keyword.filestorage_vpc_short}}, see [Encryption in transit for {{site.data.keyword.filestorage_vpc_full_notm}}](/docs/openshift?topic=openshift-storage-file-vpc-eit). That topic covers both zonal file shares (`dp2` profile) and regional file shares (`rfs` profile).
 
 
 
