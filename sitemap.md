@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-09"
 
 
 keywords: openshift
@@ -582,6 +582,10 @@ subcollection: openshift
 [Release notes](/docs/openshift?topic=openshift-openshift-relnotes#openshift-relnotes)
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
+
+    * [9 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0926)
+
+        * Add-on Istio version `1.32` is available.
 
     * [2 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0226)
 
@@ -2330,8 +2334,8 @@ subcollection: openshift
 [Migrate a VM using the Migration Toolkit for Virtualization](https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization){: external}
 
 
-## Classic to VPC migration
-{: #sitemap_classic_to_vpc_migration1}
+## Classic to VPC migration tutorials
+{: #sitemap_classic_to_vpc_migration_tutorials}
 
 
 [Migration wizard quickstart guide](/docs/openshift?topic=openshift-vpc-migrate-quickstart#vpc-migrate-quickstart)
@@ -4923,11 +4927,31 @@ subcollection: openshift
 
 [Storage overview](/docs/openshift?topic=openshift-storage-plan#storage-plan)
 
+* [Storage options at a glance](/docs/openshift?topic=openshift-storage-plan#storage-plan-comparison)
+
+* [How to choose your storage type](/docs/openshift?topic=openshift-storage-plan#storage-plan-how-to-choose)
+
 * [Non-persistent storage options](/docs/openshift?topic=openshift-storage-plan#storage-plan-non-persistent)
 
-* [Single zone clusters](/docs/openshift?topic=openshift-storage-plan#storage-plan-single-zone)
+* [Single zone cluster storage](/docs/openshift?topic=openshift-storage-plan#storage-plan-single-zone)
 
-* [Multizone clusters](/docs/openshift?topic=openshift-storage-plan#storage-plan-multizone)
+    * [{{site.data.keyword.filestorage_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-file-classic)
+
+    * [{{site.data.keyword.blockstorageshort}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-block-classic)
+
+    * [{{site.data.keyword.filestorage_vpc_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-file-vpc)
+
+    * [{{site.data.keyword.block_storage_is_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-block-vpc)
+
+* [Multizone cluster storage](/docs/openshift?topic=openshift-storage-plan#storage-plan-multizone)
+
+    * [{{site.data.keyword.cos_full_notm}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-cos)
+
+    * [Portworx](/docs/openshift?topic=openshift-storage-plan#storage-plan-portworx)
+
+    * [OpenShift Data Foundation](/docs/openshift?topic=openshift-storage-plan#storage-plan-odf)
+
+    * [{{site.data.keyword.cloud_notm}} Databases](/docs/openshift?topic=openshift-storage-plan#storage-plan-databases)
 
 * [Next steps](/docs/openshift?topic=openshift-storage-plan#plan-document-next)
 
@@ -5169,7 +5193,7 @@ subcollection: openshift
 
 * [Zonal file shares — Setting up encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-dp2-eit)
 
-* [Regional file shares — Setting up encryption in transit (Beta)](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
+* [Regional file shares — Setting up encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
 
     * [How it works](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit-how)
 
