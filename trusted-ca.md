@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2026, 2026
-lastupdated: "2026-03-26"
+  years: 2025, 2026
+lastupdated: "2026-12-10"
 
 keywords: openshift, red hat, red hat openshift, roks, trusted ca, certificate authority, ca bundle, hypershift
 
@@ -63,11 +63,11 @@ Before you begin, ensure you have your CA certificate file ready. The certificat
 1. Create the daemonset that runs the script on all nodes.
 
     ```sh
-    OCP_REGISTRY_ENDPOINT=$(kubectl get pod -n kube-system -l k8s-app=kube-apiserver-proxy -o json | jq -r '.items[0].spec.containers[0].image | select( . != null )' | awk -F/ '{ print $1 }')
-    if [[ -z "${OCP_REGISTRY_ENDPOINT}" ]]; then
-        OCP_REGISTRY_ENDPOINT=$(kubectl get pod -n kube-system -l app=ibm-master-proxy-static -o json | jq -r '.items[0].spec.containers[0].image | select( . != null )' | awk -F/ '{ print $1 }')
+    OCP_CLI_IMAGE=$(kubectl get istag -n openshift cli:latest -o jsonpath='{.image.dockerImageReference}')
+    if [[ -z "${OCP_CLI_IMAGE}" ]]; then
+        echo "ERROR: Unable to determine OCP CLI image"
+        exit 1
     fi
-    OCP_VERSION=$(oc version -o json | jq -r .openshiftVersion)
     kubectl apply -f - <<EOF
     ---
     apiVersion: apps/v1
@@ -88,7 +88,7 @@ Before you begin, ensure you have your CA certificate file ready. The certificat
         spec:
           containers:
             - command: ["/bin/bash", "-c", "/tmp/openshift-config-user-ca-script/openshift-config-user-ca-script.sh"]
-              image: ${OCP_REGISTRY_ENDPOINT}/armada-master/ocp-release-${OCP_VERSION}-x86_64:cli
+              image: ${OCP_CLI_IMAGE}
               imagePullPolicy: IfNotPresent
               name: update-openshift-config-user-ca-bundle
               resources:
@@ -134,4 +134,3 @@ Before you begin, ensure you have your CA certificate file ready. The certificat
     {: pre}
 
 After the daemonset completes, your trusted CA is installed on all worker nodes and your cluster can pull images from registries that use certificates signed by your custom CA.
-
