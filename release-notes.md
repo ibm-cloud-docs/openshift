@@ -53,6 +53,18 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 Add-on Istio version `1.32` is available.
 :   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
 
+### 3 December 2026
+{: #openshift-dec0326}
+{: release-note}
+
+
+
+
+
+IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer).
+
+
 
 
 ### 2 December 2026

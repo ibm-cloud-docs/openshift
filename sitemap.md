@@ -591,6 +591,10 @@ subcollection: openshift
 
         * Add-on Istio version `1.32` is available.
 
+    * [3 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0326)
+
+        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+
     * [2 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0226)
 
         * Red Hat OpenShift clusters in Chennai Satellite locations
@@ -9232,6 +9236,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-supported-versions)
 
 * [Version 1.0.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-1.0.0)
+
+    * [03 December 2026, Version 1.0.0 - 1.0.0_388151168](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-100_388151168)
 
     * [27 October 2026, Version 1.0.0 - 1.0.0_379112580](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-100_379112580)
 
