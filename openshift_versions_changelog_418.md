@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-10"
 
 
 keywords: change log, version history, 4.18_openshift
@@ -38,6 +38,36 @@ Master patch updates are applied automatically. Worker node patch updates can be
 
 ## Version 4.18
 {: #418_components}
+
+
+## 10 December 2026, Master fix pack 4.18.59_1617_openshift
+{: #cl-boms_master-41859_1617_openshift_M}
+
+The following list shows the components that are in the master fix pack 4.18.59_1617_openshift. Master patch updates are applied automatically.
+{: shortdesc}
+
+HAProxy e4345026edf8a112257b2c50ed3c8d373c87f59f
+:   
+
+
+Red Hat CoreOS 4.18.59
+:   For more information, see the [change logs](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/release_notes/ocp-4-18-release-notes.html#ocp-4-18-59_release-notes){: external}.
+
+
+Red Hat OpenShift 4.18.59
+:   For more information, see the [change logs](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/release_notes/ocp-4-18-release-notes.html#ocp-4-18-59_release-notes){: external}.
+
+
+RHEL 9 (Classic) 5.14.0-687.60.1.el9_8
+:   
+
+
+RHEL 9 (Satellite) 5.14.0-687.60.1.el9_8
+:   Kernel updates.
+
+
+RHEL 9 (VPC) 5.14.0-687.60.1.el9_8
+:   
 
 
 ## 30 November 2026, Worker node fix pack 4.18.60_1618_openshift

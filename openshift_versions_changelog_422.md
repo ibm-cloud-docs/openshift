@@ -3,7 +3,7 @@
 copyright:
   years: 2026, 2026
 
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-10"
 
 
 keywords: change log, version history, 4.22_openshift
@@ -35,6 +35,40 @@ Check the [Security Bulletins on {{site.data.keyword.cloud_notm}} Status](https:
 
 Master patch updates are applied automatically. Worker node patch updates can be applied by reloading or updating the worker nodes. For more information about major, minor, and patch versions and preparation actions between minor versions, see [{{site.data.keyword.redhat_openshift_notm}} versions](/docs/openshift?topic=openshift-openshift_versions).
 {: tip}
+
+
+## 10 December 2026, Master fix pack 4.22.20_1530_openshift
+{: #cl-boms_master-42220_1530_openshift_M}
+
+The following list shows the components that are in the master fix pack 4.22.20_1530_openshift. Master patch updates are applied automatically.
+{: shortdesc}
+
+HAProxy e4345026edf8a112257b2c50ed3c8d373c87f59f
+:   
+
+
+HAProxy (VPC) e4345026edf8a112257b2c50ed3c8d373c87f59f
+:   
+
+
+Red Hat CoreOS 4.22.20
+:   For more information, see the [change logs](https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/ocp-4-22-release-notes.html#ocp-4-22-20_release-notes){: external}.
+
+
+Red Hat OpenShift 4.22.20
+:   For more information, see the [change logs](https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/ocp-4-22-release-notes.html#ocp-4-22-20_release-notes){: external}.
+
+
+RHEL 9 (Classic) 5.14.0-687.60.1.el9_8
+:   
+
+
+RHEL 9 (Satellite) 5.14.0-687.60.1.el9_8
+:   Kernel updates.
+
+
+RHEL 9 (VPC) 5.14.0-687.60.1.el9_8
+:   
 
 
 ## 30 November 2026, Worker node fix pack 4.22.22_1531_openshift
