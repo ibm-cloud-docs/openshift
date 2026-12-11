@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, OpenShift Virtualization
@@ -43,10 +43,21 @@ Review the version history for OpenShift Virtualization.
 {: #cl-add-ons-openshift-virtualization-4.22}
 
 
-### 27 October 2026, Version 4.22 - v1.0.12_4.22_381687865
-{: #cl-add-ons-openshift-virtualization-v1012_422_381687865}
+### 11 December 2026, Version 4.22 - v1.0.13_4.22_389054699
+{: #cl-add-ons-openshift-virtualization-v1013_422_389054699}
 
 [Default version]{: tag-green}
+
+- Updates Go to version `1.27.4`.
+- kubevirt-hyperconverged-operator.v4.22.18
+- kubernetes-nmstate-operator.4.22.0-202611240145
+- node-maintenance-operator.v5.7.1
+- clusterkubedescheduleroperator.v5.4.4
+- Resolves the following Prisma CVEs: [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, and [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}.
+
+
+### 27 October 2026, Version 4.22 - v1.0.12_4.22_381687865
+{: #cl-add-ons-openshift-virtualization-v1012_422_381687865}
 
 - Updates Go to version `1.26.10`.
 - kubevirt-hyperconverged-operator.v4.22.12
@@ -80,10 +91,20 @@ Review the version history for OpenShift Virtualization.
 {: #cl-add-ons-openshift-virtualization-4.21}
 
 
-### 27 October 2026, Version 4.21 - v1.0.12_4.21_381687865
-{: #cl-add-ons-openshift-virtualization-v1012_421_381687865}
+### 11 December 2026, Version 4.21 - v1.0.13_4.21_389054699
+{: #cl-add-ons-openshift-virtualization-v1013_421_389054699}
 
 [Default version]{: tag-green}
+
+- Updates Go to version `1.27.4`.
+- kubevirt-hyperconverged-operator.v4.21.29
+- kubernetes-nmstate-operator.4.21.0-202611240303
+- node-maintenance-operator.v5.6.1
+- Resolves the following Prisma CVEs: [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, and [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}.
+
+
+### 27 October 2026, Version 4.21 - v1.0.12_4.21_381687865
+{: #cl-add-ons-openshift-virtualization-v1012_421_381687865}
 
 - Updates Go to version `1.26.10`.
 - kubevirt-hyperconverged-operator.v4.21.17
