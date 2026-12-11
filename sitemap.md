@@ -585,6 +585,8 @@ subcollection: openshift
 
     * IBM Object CSI Driver cluster add-on patch updates.
 
+    * CLI version 1.0.907 is available.
+
     * OpenShift Virtualization cluster add-on patch updates.
 
     * [10 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1026)
@@ -8592,6 +8594,8 @@ subcollection: openshift
     * [`ibmcloud ks zone rm`](/docs/openshift?topic=openshift-kubernetes-service-cli#zone-rm-cli)
 
 [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog#cs_cli_changelog)
+
+* [Version v1.0.907](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01907)
 
 * [Version v1.0.905](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01905)
 
