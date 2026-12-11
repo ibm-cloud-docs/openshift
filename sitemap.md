@@ -583,11 +583,13 @@ subcollection: openshift
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
 
-    * IBM Object CSI Driver cluster add-on patch updates.
+    * [11 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1126)
 
-    * CLI version 1.0.907 is available.
+        * IBM Object CSI Driver cluster add-on patch updates.
 
-    * OpenShift Virtualization cluster add-on patch updates.
+        * CLI version 1.0.907 is available.
+
+        * OpenShift Virtualization cluster add-on patch updates.
 
     * [10 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1026)
 

@@ -29,6 +29,10 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 ## December 2026
 {: #openshift-dec26}
 
+### 11 December 2026
+{: #openshift-dec1126}
+{: release-note}
+
 
 
 IBM Object CSI Driver cluster add-on patch updates.
