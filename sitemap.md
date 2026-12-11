@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-11"
 
 
 keywords: openshift
@@ -582,6 +582,10 @@ subcollection: openshift
 [Release notes](/docs/openshift?topic=openshift-openshift-relnotes#openshift-relnotes)
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
+
+    * IBM Object CSI Driver cluster add-on patch updates.
+
+    * OpenShift Virtualization cluster add-on patch updates.
 
     * [10 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1026)
 
@@ -9303,6 +9307,8 @@ subcollection: openshift
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-1.0)
 
+    * [11 December 2026, Version 1.0 - v1.0.33_386626851](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1033_386626851)
+
     * [09 November 2026, Version 1.0 - v1.0.32_384363918](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1032_384363918)
 
     * [29 October 2026, Version 1.0 - v1.0.31_379588168](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1031_379588168)
@@ -9855,6 +9861,8 @@ subcollection: openshift
 
 * [Version 4.22](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-4.22)
 
+    * [11 December 2026, Version 4.22 - v1.0.13_4.22_389054699](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1013_422_389054699)
+
     * [27 October 2026, Version 4.22 - v1.0.12_4.22_381687865](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1012_422_381687865)
 
     * [22 October 2026, Version 4.22 - v1.0.12_4.22_380378239](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1012_422_380378239)
@@ -9862,6 +9870,8 @@ subcollection: openshift
     * [14 September 2026, Version 4.22 - v1.0.10_4.22_368659156](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1010_422_368659156)
 
 * [Version 4.21](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-4.21)
+
+    * [11 December 2026, Version 4.21 - v1.0.13_4.21_389054699](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1013_421_389054699)
 
     * [27 October 2026, Version 4.21 - v1.0.12_4.21_381687865](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1012_421_381687865)
 
