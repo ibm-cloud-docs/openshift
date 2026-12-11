@@ -7875,6 +7875,10 @@ subcollection: openshift
 
 [{{site.data.keyword.containerlong_notm}} CLI plug-in reference](/docs/openshift?topic=openshift-kubernetes-service-cli#kubernetes-service-cli)
 
+* [Global options](/docs/openshift?topic=openshift-kubernetes-service-cli#ks-cli-global-options)
+
+* [`ibmcloud ks help`](/docs/openshift?topic=openshift-kubernetes-service-cli#help-cli)
+
 * [Api commands](/docs/openshift?topic=openshift-kubernetes-service-cli#api-cli)
 
     * [`ibmcloud ks api`](/docs/openshift?topic=openshift-kubernetes-service-cli#api-cli)
