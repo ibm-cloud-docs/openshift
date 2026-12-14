@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-11"
 
 keywords: containers, openshift, cli reference, kubernetes cli, {{site.data.keyword.openshiftlong_notm}}
 
@@ -33,8 +33,41 @@ In the command line, you are notified when updates to the `ibmcloud` CLI and plu
     ```
     {: pre}
 
+## Global options
+{: #ks-cli-global-options}
+
+The following options are available for all `ibmcloud ks` commands that run an action. They are not available for the `help` commands. The commands are formatted similar to the following example.
+
+```sh
+ibmcloud ks COMMAND --FLAG
+```
+{: codeblock}
+
+`-h, --help`
+:   Display help information for a command.
+
+`-q`
+:   Do not show the message of the day or update reminders.
 
 
+
+
+
+
+
+## `ibmcloud ks help`
+{: #help-cli}
+
+
+
+Display the list of commands for the `ks` CLI plug-in, or display help information for a specific command.
+
+```sh
+ibmcloud ks help [COMMAND]
+```
+
+`COMMAND`
+:    The name of the command to display help for. If not specified, the list of all `ibmcloud ks` commands is displayed.
 
 
 
@@ -56,12 +89,6 @@ View the current API endpoint.
 ibmcloud ks api [-q]
 ```
 
-#### Command options
-{: #api-options}
-
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -93,6 +120,7 @@ ibmcloud ks api-key help
 ```
 
 
+
 #### Examples
 {: #api-key-help-examples}
 
@@ -115,6 +143,7 @@ View information about the API key owner for a region and resource group.
 ibmcloud ks api-key info [--output OUTPUT] [-q] (--cluster CLUSTER | --region REGION --resource-group GROUP)
 ```
 
+
 #### Command options
 {: #api-key-info-options}
 
@@ -124,9 +153,6 @@ ibmcloud ks api-key info [--output OUTPUT] [-q] (--cluster CLUSTER | --region RE
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region of the API key. Required unless the `--cluster` flag is specified.
@@ -157,6 +183,7 @@ Replace the API key for all clusters in the specified region and targeted resour
 ibmcloud ks api-key reset --region REGION [-f] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #api-key-reset-options}
 
@@ -166,9 +193,6 @@ ibmcloud ks api-key reset --region REGION [-f] [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target.
@@ -202,6 +226,7 @@ Disable the Red Hat Advanced Cluster Management add-on.
 ibmcloud ks cluster addon disable acm --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-acm-options}
 
@@ -211,9 +236,6 @@ ibmcloud ks cluster addon disable acm --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -238,6 +260,7 @@ Disable the ALB OAuth Proxy add-on.
 ibmcloud ks cluster addon disable alb-oauth-proxy --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-alb-oauth-proxy-options}
 
@@ -247,9 +270,6 @@ ibmcloud ks cluster addon disable alb-oauth-proxy --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -274,6 +294,7 @@ Disable the Cluster Autoscaler add-on.
 ibmcloud ks cluster addon disable cluster-autoscaler --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-cluster-autoscaler-options}
 
@@ -283,9 +304,6 @@ ibmcloud ks cluster addon disable cluster-autoscaler --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -310,6 +328,7 @@ Disable the Diagnostics and Debug Tool add-on.
 ibmcloud ks cluster addon disable debug-tool --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-debug-tool-options}
 
@@ -319,9 +338,6 @@ ibmcloud ks cluster addon disable debug-tool --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -349,6 +365,7 @@ Disable the Headlamp add-on.
 ibmcloud ks cluster addon disable headlamp --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-headlamp-options}
 
@@ -358,9 +375,6 @@ ibmcloud ks cluster addon disable headlamp --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -386,6 +400,7 @@ ibmcloud ks cluster addon disable help
 ```
 
 
+
 #### Examples
 {: #cluster-addon-disable-help-examples}
 
@@ -408,6 +423,7 @@ Disable the HPCS Router Operator add-on for OpenShift.
 ibmcloud ks cluster addon disable hpcs-router --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-hpcs-router-options}
 
@@ -417,9 +433,6 @@ ibmcloud ks cluster addon disable hpcs-router --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -447,6 +460,7 @@ Disable the IBM Cloud Storage Operator add-on.
 ibmcloud ks cluster addon disable ibm-storage-operator --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-ibm-storage-operator-options}
 
@@ -456,9 +470,6 @@ ibmcloud ks cluster addon disable ibm-storage-operator --cluster CLUSTER [-f] [-
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -483,6 +494,7 @@ The IBM Cloud Image Key Synchronizer add-on.
 ibmcloud ks cluster addon disable image-key-synchronizer --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-image-key-synchronizer-options}
 
@@ -492,9 +504,6 @@ ibmcloud ks cluster addon disable image-key-synchronizer --cluster CLUSTER [-f] 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -519,6 +528,7 @@ Disable the managed Istio add-on.
 ibmcloud ks cluster addon disable istio --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-istio-options}
 
@@ -528,9 +538,6 @@ ibmcloud ks cluster addon disable istio --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -558,6 +565,7 @@ Disable extra Istio components: Grafana, Jaeger, and Kiali.
 ibmcloud ks cluster addon disable istio-extras --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-istio-extras-options}
 
@@ -567,9 +575,6 @@ ibmcloud ks cluster addon disable istio-extras --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -597,6 +602,7 @@ Disable the Istio BookInfo sample application add-on (deprecated).
 ibmcloud ks cluster addon disable istio-sample-bookinfo --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-istio-sample-bookinfo-options}
 
@@ -606,9 +612,6 @@ ibmcloud ks cluster addon disable istio-sample-bookinfo --cluster CLUSTER [-f] [
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -633,6 +636,7 @@ Disable the Knative serverless framework add-on.
 ibmcloud ks cluster addon disable knative --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-knative-options}
 
@@ -642,9 +646,6 @@ ibmcloud ks cluster addon disable knative --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -669,6 +670,7 @@ Disable the Kubernetes web terminal add-on.
 ibmcloud ks cluster addon disable kube-terminal --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-kube-terminal-options}
 
@@ -678,9 +680,6 @@ ibmcloud ks cluster addon disable kube-terminal --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -705,6 +704,7 @@ The Red Hat OpenShift Data Foundation on IBM Cloud add-on
 ibmcloud ks cluster addon disable openshift-data-foundation --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-openshift-data-foundation-options}
 
@@ -714,9 +714,6 @@ ibmcloud ks cluster addon disable openshift-data-foundation --cluster CLUSTER [-
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -741,6 +738,7 @@ Disable the Static Route add-on.
 ibmcloud ks cluster addon disable static-route --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-static-route-options}
 
@@ -750,9 +748,6 @@ ibmcloud ks cluster addon disable static-route --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -777,6 +772,7 @@ Disable the VPC Block Storage CSI Driver add-on.
 ibmcloud ks cluster addon disable vpc-block-csi-driver --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-disable-vpc-block-csi-driver-options}
 
@@ -786,9 +782,6 @@ ibmcloud ks cluster addon disable vpc-block-csi-driver --cluster CLUSTER [-f] [-
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -813,6 +806,7 @@ Enable the Red Hat Advanced Cluster Management add-on.
 ibmcloud ks cluster addon enable acm --cluster CLUSTER [-f] [--param PARAM] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-acm-options}
 
@@ -825,9 +819,6 @@ ibmcloud ks cluster addon enable acm --cluster CLUSTER [-f] [--param PARAM] [-q]
 
 `--param`
 :    Specify installation options for the add-on. If no parameters are specified, the default values are used. Review the available options with the `ibmcloud ks cluster addon options` command.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -858,15 +849,13 @@ Enable the ALB OAuth Proxy add-on.
 ibmcloud ks cluster addon enable alb-oauth-proxy --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-alb-oauth-proxy-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -897,15 +886,13 @@ Enable the Cluster Autoscaler add-on.
 ibmcloud ks cluster addon enable cluster-autoscaler --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-cluster-autoscaler-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -936,15 +923,13 @@ Enable the Diagnostics and Debug Tool add-on.
 ibmcloud ks cluster addon enable debug-tool --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-debug-tool-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -978,15 +963,13 @@ Enable the Headlamp add-on.
 ibmcloud ks cluster addon enable headlamp --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-headlamp-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1018,6 +1001,7 @@ ibmcloud ks cluster addon enable help
 ```
 
 
+
 #### Examples
 {: #cluster-addon-enable-help-examples}
 
@@ -1040,15 +1024,13 @@ Enable the HPCS Router Operator add-on for OpenShift.
 ibmcloud ks cluster addon enable hpcs-router --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-hpcs-router-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1082,15 +1064,13 @@ Enable the IBM Cloud Storage Operator add-on.
 ibmcloud ks cluster addon enable ibm-storage-operator --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-ibm-storage-operator-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1121,15 +1101,13 @@ The IBM Cloud Image Key Synchronizer add-on.
 ibmcloud ks cluster addon enable image-key-synchronizer --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-image-key-synchronizer-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1160,15 +1138,13 @@ Enable the managed Istio add-on.
 ibmcloud ks cluster addon enable istio --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-istio-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1202,15 +1178,13 @@ Enable extra Istio components: Grafana, Jaeger, and Kiali.
 ibmcloud ks cluster addon enable istio-extras --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-istio-extras-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1244,15 +1218,13 @@ Enable the Istio BookInfo sample application add-on on a cluster (deprecated).
 ibmcloud ks cluster addon enable istio-sample-bookinfo --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-istio-sample-bookinfo-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1283,6 +1255,7 @@ The Red Hat OpenShift Data Foundation on IBM Cloud add-on
 ibmcloud ks cluster addon enable openshift-data-foundation --cluster CLUSTER [-f] [--param PARAM] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-openshift-data-foundation-options}
 
@@ -1295,9 +1268,6 @@ ibmcloud ks cluster addon enable openshift-data-foundation --cluster CLUSTER [-f
 
 `--param`
 :    Specify installation options for the add-on. If no parameters are specified, the default values are used. Review the available options with the `ibmcloud ks cluster addon options` command.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1328,15 +1298,13 @@ Enable the Static Route add-on.
 ibmcloud ks cluster addon enable static-route --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-static-route-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1367,15 +1335,13 @@ Enable the VPC Block Storage CSI Driver add-on.
 ibmcloud ks cluster addon enable vpc-block-csi-driver --cluster CLUSTER [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-enable-vpc-block-csi-driver-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1406,6 +1372,7 @@ View details of an installed add-on.
 ibmcloud ks cluster addon get --addon ADDON --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-get-options}
 
@@ -1418,9 +1385,6 @@ ibmcloud ks cluster addon get --addon ADDON --cluster CLUSTER [--output OUTPUT] 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1446,6 +1410,7 @@ ibmcloud ks cluster addon help
 ```
 
 
+
 #### Examples
 {: #cluster-addon-help-examples}
 
@@ -1468,6 +1433,7 @@ List enabled add-ons.
 ibmcloud ks cluster addon ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-addon-ls-options}
 
@@ -1477,9 +1443,6 @@ ibmcloud ks cluster addon ls --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -1504,6 +1467,7 @@ View installation options for an add-on.
 ibmcloud ks cluster addon options --addon ADDON [--output OUTPUT] [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #cluster-addon-options-options}
 
@@ -1513,9 +1477,6 @@ ibmcloud ks cluster addon options --addon ADDON [--output OUTPUT] [-q] [--versio
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify an add-on version to display options for. If no version is specified, the default version's options are displayed.
@@ -1543,6 +1504,7 @@ Update the Red Hat Advanced Cluster Management add-on.
 ibmcloud ks cluster addon update acm --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-acm-options}
 
@@ -1552,9 +1514,6 @@ ibmcloud ks cluster addon update acm --cluster CLUSTER [-f] [-q] [--version VERS
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1585,6 +1544,7 @@ Update the ALB OAuth Proxy add-on.
 ibmcloud ks cluster addon update alb-oauth-proxy --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-alb-oauth-proxy-options}
 
@@ -1594,9 +1554,6 @@ ibmcloud ks cluster addon update alb-oauth-proxy --cluster CLUSTER [-f] [-q] [--
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1627,6 +1584,7 @@ Update the Cluster Autoscaler add-on.
 ibmcloud ks cluster addon update cluster-autoscaler --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-cluster-autoscaler-options}
 
@@ -1636,9 +1594,6 @@ ibmcloud ks cluster addon update cluster-autoscaler --cluster CLUSTER [-f] [-q] 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1669,6 +1624,7 @@ Update the Diagnostics and Debug Tool add-on.
 ibmcloud ks cluster addon update debug-tool --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-debug-tool-options}
 
@@ -1678,9 +1634,6 @@ ibmcloud ks cluster addon update debug-tool --cluster CLUSTER [-f] [-q] [--versi
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1714,6 +1667,7 @@ Update the Headlamp add-on.
 ibmcloud ks cluster addon update headlamp --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-headlamp-options}
 
@@ -1723,9 +1677,6 @@ ibmcloud ks cluster addon update headlamp --cluster CLUSTER [-f] [-q] [--version
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1757,6 +1708,7 @@ ibmcloud ks cluster addon update help
 ```
 
 
+
 #### Examples
 {: #cluster-addon-update-help-examples}
 
@@ -1779,6 +1731,7 @@ Update the HPCS Router Operator add-on for OpenShift.
 ibmcloud ks cluster addon update hpcs-router --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-hpcs-router-options}
 
@@ -1788,9 +1741,6 @@ ibmcloud ks cluster addon update hpcs-router --cluster CLUSTER [-f] [-q] [--vers
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1824,6 +1774,7 @@ Update the IBM Cloud Storage Operator add-on.
 ibmcloud ks cluster addon update ibm-storage-operator --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-ibm-storage-operator-options}
 
@@ -1833,9 +1784,6 @@ ibmcloud ks cluster addon update ibm-storage-operator --cluster CLUSTER [-f] [-q
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1866,6 +1814,7 @@ Update the Image Key Synchronizer add-on.
 ibmcloud ks cluster addon update image-key-synchronizer --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-image-key-synchronizer-options}
 
@@ -1875,9 +1824,6 @@ ibmcloud ks cluster addon update image-key-synchronizer --cluster CLUSTER [-f] [
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1908,6 +1854,7 @@ Update the managed Istio add-on.
 ibmcloud ks cluster addon update istio --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-istio-options}
 
@@ -1917,9 +1864,6 @@ ibmcloud ks cluster addon update istio --cluster CLUSTER [-f] [-q] [--version VE
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1953,6 +1897,7 @@ Update extra Istio components: Grafana, Jaeger, and Kiali.
 ibmcloud ks cluster addon update istio-extras --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-istio-extras-options}
 
@@ -1962,9 +1907,6 @@ ibmcloud ks cluster addon update istio-extras --cluster CLUSTER [-f] [-q] [--ver
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -1998,6 +1940,7 @@ Update the Istio BookInfo sample application add-on (deprecated).
 ibmcloud ks cluster addon update istio-sample-bookinfo --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-istio-sample-bookinfo-options}
 
@@ -2007,9 +1950,6 @@ ibmcloud ks cluster addon update istio-sample-bookinfo --cluster CLUSTER [-f] [-
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -2040,6 +1980,7 @@ Update the Knative serverless framework add-on.
 ibmcloud ks cluster addon update knative --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-knative-options}
 
@@ -2049,9 +1990,6 @@ ibmcloud ks cluster addon update knative --cluster CLUSTER [-f] [-q] [--version 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -2082,6 +2020,7 @@ Update the Kubernetes web terminal add-on.
 ibmcloud ks cluster addon update kube-terminal --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-kube-terminal-options}
 
@@ -2091,9 +2030,6 @@ ibmcloud ks cluster addon update kube-terminal --cluster CLUSTER [-f] [-q] [--ve
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -2124,6 +2060,7 @@ Update the OpenShift Data Foundation add-on.
 ibmcloud ks cluster addon update openshift-data-foundation --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-openshift-data-foundation-options}
 
@@ -2133,9 +2070,6 @@ ibmcloud ks cluster addon update openshift-data-foundation --cluster CLUSTER [-f
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -2166,6 +2100,7 @@ Update the Static Route add-on.
 ibmcloud ks cluster addon update static-route --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-static-route-options}
 
@@ -2175,9 +2110,6 @@ ibmcloud ks cluster addon update static-route --cluster CLUSTER [-f] [-q] [--ver
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -2208,6 +2140,7 @@ Update the VPC Block Storage CSI Driver add-on.
 ibmcloud ks cluster addon update vpc-block-csi-driver --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
 ```
 
+
 #### Command options
 {: #cluster-addon-update-vpc-block-csi-driver-options}
 
@@ -2217,9 +2150,6 @@ ibmcloud ks cluster addon update vpc-block-csi-driver --cluster CLUSTER [-f] [-q
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the version of the add-on to install. If no version is specified, the default version is installed.
@@ -2250,6 +2180,7 @@ List supported versions for managed add-ons.
 ibmcloud ks cluster addon versions [--addon ADDON] [--offering OFFERING] [--output OUTPUT] [-q] [--show-defaults]
 ```
 
+
 #### Command options
 {: #cluster-addon-versions-options}
 
@@ -2262,9 +2193,6 @@ ibmcloud ks cluster addon versions [--addon ADDON] [--offering OFFERING] [--outp
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-defaults`
 :    Show the default version columns in the output.
@@ -2292,6 +2220,7 @@ Create a CA certificate for your cluster. Then, you must rotate the previous cer
 ibmcloud ks cluster ca create --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-ca-create-options}
 
@@ -2301,9 +2230,6 @@ ibmcloud ks cluster ca create --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2328,6 +2254,7 @@ View the details of a cluster's CA certificate.
 ibmcloud ks cluster ca get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-ca-get-options}
 
@@ -2337,9 +2264,6 @@ ibmcloud ks cluster ca get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2365,6 +2289,7 @@ ibmcloud ks cluster ca help
 ```
 
 
+
 #### Examples
 {: #cluster-ca-help-examples}
 
@@ -2387,6 +2312,7 @@ Rotate the CA certificates of a cluster, which requires that you previously crea
 ibmcloud ks cluster ca rotate --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-ca-rotate-options}
 
@@ -2396,9 +2322,6 @@ ibmcloud ks cluster ca rotate --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2423,15 +2346,13 @@ View the rotation status of CA certificates for a cluster.
 ibmcloud ks cluster ca status --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-ca-status-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2456,6 +2377,7 @@ Download the Kubernetes configuration files and certificates to connect to your 
 ibmcloud ks cluster config --cluster CLUSTER [--admin] [--endpoint ENDPOINT] [--network] [--output OUTPUT] [-q] [--skip-rbac]
 ```
 
+
 #### Command options
 {: #cluster-config-options}
 
@@ -2474,9 +2396,6 @@ ibmcloud ks cluster config --cluster CLUSTER [--admin] [--endpoint ENDPOINT] [--
 
 `--output`
 :    Prints the command output in the provided format and skips `kubeconfig` merges. A zip output does not contain a refresh token. Accepted values: `json`, `yaml`, `zip`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--skip-rbac`
 :    Skip adding RBAC roles. Include this option only if you manage your own Kubernetes RBAC roles. If you use IAM service access roles to manage all your RBAC users, do not include this option.
@@ -2503,6 +2422,7 @@ Create a cluster with worker nodes on classic infrastructure.
 ```sh
 ibmcloud ks cluster create classic --flavor FLAVOR --name NAME --zone ZONE [--disable-disk-encrypt] [--entitlement ENTITLEMENT] [--hardware HARDWARE] [--location LOCATION] [--no-subnet] [--operating-system SYSTEM] [--pod-subnet SUBNET] [--private-service-endpoint] [--private-vlan VLAN] [--public-service-endpoint] [-q] [--service-subnet SUBNET] [--skip-advance-permissions-check] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT] (--private-only | --public-vlan VLAN)
 ```
+
 
 #### Command options
 {: #cluster-create-classic-options}
@@ -2550,9 +2470,6 @@ ibmcloud ks cluster create classic --flavor FLAVOR --name NAME --zone ZONE [--di
 `--public-vlan`
 :    Conditional: Specify the ID of the public VLAN. To see available VLANs, run `ibmcloud ks vlan ls --zone <zone name>`. If you do not have a public VLAN yet, do not specify this option because one will be automatically created for you.
 
-`-q`
-:    Do not show the message of the day or update reminders.
-
 `--service-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for services. The subnet must be at least `/24` or larger. For more info, see [https://ibm.biz/cluster-create-classic](https://ibm.biz/cluster-create-classic). Default value: `172.21.0.0/16`
 
@@ -2598,6 +2515,7 @@ ibmcloud ks cluster create help
 ```
 
 
+
 #### Examples
 {: #cluster-create-help-examples}
 
@@ -2619,6 +2537,7 @@ Create an IBM Cloud Satellite cluster on your own infrastructure.
 ```sh
 ibmcloud ks cluster create satellite --location LOCATION --name NAME --version VERSION [--enable-config-admin] [--entitlement ENTITLEMENT] [--host-label LABEL ...] [--infrastructure-topology TOPOLOGY] [--operating-system SYSTEM] [--pod-network-interface-selection SELECTION] [--pod-subnet SUBNET] [--pull-secret SECRET] [-q] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--workers COUNT] [--zone ZONE]
 ```
+
 
 #### Command options
 {: #cluster-create-satellite-options}
@@ -2653,9 +2572,6 @@ ibmcloud ks cluster create satellite --location LOCATION --name NAME --version V
 
 `--pull-secret`
 :    Specify an existing OpenShift entitlement for this cluster's worker nodes by providing your Red Hat account pull secret.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--service-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for services. The subnet must be at least `/24` or larger. For more info, see [https://ibm.biz/cluster-create-satellite](https://ibm.biz/cluster-create-satellite). Default value: `172.21.0.0/16`
@@ -2698,6 +2614,7 @@ Create a cluster with worker nodes on Virtual Private Cloud (VPC) Gen 1 infrastr
 ibmcloud ks cluster create vpc-classic --flavor FLAVOR --name NAME --subnet-id ID --vpc-id ID --zone ZONE [--disable-public-service-endpoint] [--entitlement ENTITLEMENT] [--operating-system SYSTEM] [--pod-subnet SUBNET] [-q] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT]
 ```
 
+
 #### Command options
 {: #cluster-create-vpc-classic-options}
 
@@ -2719,9 +2636,6 @@ ibmcloud ks cluster create vpc-classic --flavor FLAVOR --name NAME --subnet-id I
 
 `--pod-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for pods. The subnet must be at least `/23` or larger. For more info, see [https://ibm.biz/cluster-create-vpc](https://ibm.biz/cluster-create-vpc)
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--service-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for services. The subnet must be at least `/24` or larger. For more info, see [https://ibm.biz/cluster-create-vpc](https://ibm.biz/cluster-create-vpc). Default value: `172.21.0.0/16`
@@ -2775,6 +2689,7 @@ Create a cluster with worker nodes on Virtual Private Cloud (VPC) Gen 2 infrastr
 ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID --vpc-id ID --zone ZONE [--cluster-security-group GROUP ...] [--cni CNI] [--cos-instance INSTANCE] [--crk CRK] [--disable-outbound-traffic-protection] [--disable-public-service-endpoint] [--entitlement ENTITLEMENT] [--kms-account-id ID] [--kms-instance INSTANCE] [--offering OFFERING] [--operating-system SYSTEM] [--pod-subnet SUBNET] [-q] [--secondary-storage STORAGE] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT]
 ```
 
+
 #### Command options
 {: #cluster-create-vpc-gen2-options}
 
@@ -2820,9 +2735,6 @@ ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID -
 
 `--pod-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for pods. The subnet must be at least `/23` or larger. For more info, see [https://ibm.biz/cluster-create-vpc](https://ibm.biz/cluster-create-vpc)
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--secondary-storage`
 :    The secondary storage option for the flavor. To view the secondary storage options that are available for a flavor, run `ibmcloud ks flavor get --provider vpc-gen2 --zone <zone name>`.
@@ -2879,6 +2791,7 @@ View the details of a cluster.
 ibmcloud ks cluster get --cluster CLUSTER [--output OUTPUT] [-q] [--show-resources]
 ```
 
+
 #### Command options
 {: #cluster-get-options}
 
@@ -2888,9 +2801,6 @@ ibmcloud ks cluster get --cluster CLUSTER [--output OUTPUT] [-q] [--show-resourc
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-resources`
 :    Show additional cluster resources such as add-ons, VLANs, and subnets.
@@ -2919,6 +2829,7 @@ ibmcloud ks cluster help
 ```
 
 
+
 #### Examples
 {: #cluster-help-examples}
 
@@ -2941,15 +2852,13 @@ Disable image security enforcement in your cluster.
 ibmcloud ks cluster image-security disable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-image-security-disable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -2974,6 +2883,7 @@ Enable image security enforcement in your cluster.
 ibmcloud ks cluster image-security enable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-image-security-enable-options}
 
@@ -2983,9 +2893,6 @@ ibmcloud ks cluster image-security enable --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3011,6 +2918,7 @@ ibmcloud ks cluster image-security help
 ```
 
 
+
 #### Examples
 {: #cluster-image-security-help-examples}
 
@@ -3033,6 +2941,7 @@ List all clusters in your IBM Cloud account.
 ibmcloud ks cluster ls [-l LOCATION ...] [--output OUTPUT] [--provider PROVIDER] [-q]
 ```
 
+
 #### Command options
 {: #cluster-ls-options}
 
@@ -3045,9 +2954,6 @@ ibmcloud ks cluster ls [-l LOCATION ...] [--output OUTPUT] [--provider PROVIDER]
 
 `--provider`
 :    Filter the list for a specific infrastructure provider. Accepted values: `classic`, `vpc-classic`, `vpc-gen2`, `satellite`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3072,6 +2978,7 @@ View the audit webhook configuration for a cluster's Kubernetes API server. The 
 ibmcloud ks cluster master audit-webhook get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-audit-webhook-get-options}
 
@@ -3081,9 +2988,6 @@ ibmcloud ks cluster master audit-webhook get --cluster CLUSTER [--output OUTPUT]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3109,6 +3013,7 @@ ibmcloud ks cluster master audit-webhook help
 ```
 
 
+
 #### Examples
 {: #cluster-master-audit-webhook-help-examples}
 
@@ -3131,6 +3036,7 @@ Set the audit webhook configuration for a cluster's Kubernetes API server. The w
 ibmcloud ks cluster master audit-webhook set --cluster CLUSTER [--ca-cert CERT] [--client-cert CERT] [--client-key KEY] [--policy POLICY] [-q] [--remote-server SERVER]
 ```
 
+
 #### Command options
 {: #cluster-master-audit-webhook-set-options}
 
@@ -3149,9 +3055,6 @@ ibmcloud ks cluster master audit-webhook set --cluster CLUSTER [--ca-cert CERT] 
 
 `--policy`
 :    Specify the audit policy type. Accepted values: `default`, `verbose`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--remote-server`
 :    The URL or IP address for the remote logging service.
@@ -3179,15 +3082,13 @@ Remove the audit webhook configuration for a cluster's Kubernetes API server.
 ibmcloud ks cluster master audit-webhook unset --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-audit-webhook-unset-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3212,6 +3113,7 @@ Get the OpenShift web console and OAuth server access type.
 ibmcloud ks cluster master console-oauth-access get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-console-oauth-access-get-options}
 
@@ -3221,9 +3123,6 @@ ibmcloud ks cluster master console-oauth-access get --cluster CLUSTER [--output 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3249,6 +3148,7 @@ ibmcloud ks cluster master console-oauth-access help
 ```
 
 
+
 #### Examples
 {: #cluster-master-console-oauth-access-help-examples}
 
@@ -3271,6 +3171,7 @@ Set the OpenShift web console and OAuth server access type.
 ibmcloud ks cluster master console-oauth-access set --cluster CLUSTER [-f] [-q] [--type TYPE]
 ```
 
+
 #### Command options
 {: #cluster-master-console-oauth-access-set-options}
 
@@ -3280,9 +3181,6 @@ ibmcloud ks cluster master console-oauth-access set --cluster CLUSTER [-f] [-q] 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--type`
 :    Specify the OpenShift web console and OAuth server access type. Accepted values: `vpe-gateway`, `legacy`
@@ -3311,6 +3209,7 @@ ibmcloud ks cluster master help
 ```
 
 
+
 #### Examples
 {: #cluster-master-help-examples}
 
@@ -3333,6 +3232,7 @@ View the PodSecurity admission configuration for a cluster's Kubernetes API serv
 ibmcloud ks cluster master pod-security get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-pod-security-get-options}
 
@@ -3342,9 +3242,6 @@ ibmcloud ks cluster master pod-security get --cluster CLUSTER [--output OUTPUT] 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3370,6 +3267,7 @@ ibmcloud ks cluster master pod-security help
 ```
 
 
+
 #### Examples
 {: #cluster-master-pod-security-help-examples}
 
@@ -3392,15 +3290,13 @@ Disable PodSecurityPolicy for a cluster's Kubernetes API server.
 ibmcloud ks cluster master pod-security policy disable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-pod-security-policy-disable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3425,15 +3321,13 @@ Enable PodSecurityPolicy for a cluster's Kubernetes API server.
 ibmcloud ks cluster master pod-security policy enable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-pod-security-policy-enable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3458,6 +3352,7 @@ View the PodSecurityPolicy configuration for a cluster's Kubernetes API server.
 ibmcloud ks cluster master pod-security policy get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-pod-security-policy-get-options}
 
@@ -3467,9 +3362,6 @@ ibmcloud ks cluster master pod-security policy get --cluster CLUSTER [--output O
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3495,6 +3387,7 @@ ibmcloud ks cluster master pod-security policy help
 ```
 
 
+
 #### Examples
 {: #cluster-master-pod-security-policy-help-examples}
 
@@ -3517,6 +3410,7 @@ Set and enable the PodSecurity admission configuration for a cluster's Kubernete
 ibmcloud ks cluster master pod-security set --cluster CLUSTER [--config-file FILE] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-pod-security-set-options}
 
@@ -3526,9 +3420,6 @@ ibmcloud ks cluster master pod-security set --cluster CLUSTER [--config-file FIL
 
 `--config-file`
 :    The filepath of a custom PodSecurity configuration. If not specified, the Kubernetes defaults are applied. For more information, see https://ibm.biz/BdPtUB
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3553,15 +3444,13 @@ Remove the PodSecurity admission configuration for a cluster's Kubernetes API se
 ibmcloud ks cluster master pod-security unset --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-pod-security-unset-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3589,15 +3478,13 @@ Add subnets to a cluster's private service endpoint allowlist.
 ibmcloud ks cluster master private-service-endpoint allowlist add --cluster CLUSTER (--subnet SUBNET ...) [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-private-service-endpoint-allowlist-add-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    Specify the subnet CIDR.
@@ -3628,6 +3515,7 @@ Disable the allowlist. When disabled, authorized requests to the cluster master 
 ibmcloud ks cluster master private-service-endpoint allowlist disable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-private-service-endpoint-allowlist-disable-options}
 
@@ -3637,9 +3525,6 @@ ibmcloud ks cluster master private-service-endpoint allowlist disable --cluster 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3667,6 +3552,7 @@ Enable the allowlist. When enabled, only authorized requests to the cluster mast
 ibmcloud ks cluster master private-service-endpoint allowlist enable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-private-service-endpoint-allowlist-enable-options}
 
@@ -3676,9 +3562,6 @@ ibmcloud ks cluster master private-service-endpoint allowlist enable --cluster C
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3706,15 +3589,13 @@ Get a cluster's private service endpoint allowlist.
 ibmcloud ks cluster master private-service-endpoint allowlist get --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-private-service-endpoint-allowlist-get-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -3738,6 +3619,7 @@ Show help
 ```sh
 ibmcloud ks cluster master private-service-endpoint allowlist help
 ```
+
 
 
 #### Examples
@@ -3765,6 +3647,7 @@ Remove subnets from a cluster's private service endpoint allowlist.
 ibmcloud ks cluster master private-service-endpoint allowlist rm --cluster CLUSTER (--subnet SUBNET ...) [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-private-service-endpoint-allowlist-rm-options}
 
@@ -3774,9 +3657,6 @@ ibmcloud ks cluster master private-service-endpoint allowlist rm --cluster CLUST
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    Specify the subnet CIDR.
@@ -3804,6 +3684,7 @@ Enable the private service endpoint to make the master privately accessible.
 ibmcloud ks cluster master private-service-endpoint enable --cluster CLUSTER [-f] [-q] [-y]
 ```
 
+
 #### Command options
 {: #cluster-master-private-service-endpoint-enable-options}
 
@@ -3813,9 +3694,6 @@ ibmcloud ks cluster master private-service-endpoint enable --cluster CLUSTER [-f
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-y`
 :    If the feature requires further action, such as reloading workers or refreshing the cluster master, then perform those actions with no user prompts.
@@ -3844,6 +3722,7 @@ ibmcloud ks cluster master private-service-endpoint help
 ```
 
 
+
 #### Examples
 {: #cluster-master-private-service-endpoint-help-examples}
 
@@ -3866,6 +3745,7 @@ Disable the public service endpoint to make the master only privately accessible
 ibmcloud ks cluster master public-service-endpoint disable --cluster CLUSTER [-f] [-q] [-y]
 ```
 
+
 #### Command options
 {: #cluster-master-public-service-endpoint-disable-options}
 
@@ -3875,9 +3755,6 @@ ibmcloud ks cluster master public-service-endpoint disable --cluster CLUSTER [-f
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-y`
 :    If the feature requires further action, such as reloading workers or refreshing the cluster master, then perform those actions with no user prompts.
@@ -3905,6 +3782,7 @@ Enable the public service endpoint to make the master publicly accessible.
 ibmcloud ks cluster master public-service-endpoint enable --cluster CLUSTER [-f] [-q] [-y]
 ```
 
+
 #### Command options
 {: #cluster-master-public-service-endpoint-enable-options}
 
@@ -3914,9 +3792,6 @@ ibmcloud ks cluster master public-service-endpoint enable --cluster CLUSTER [-f]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-y`
 :    If the feature requires further action, such as reloading workers or refreshing the cluster master, then perform those actions with no user prompts.
@@ -3945,6 +3820,7 @@ ibmcloud ks cluster master public-service-endpoint help
 ```
 
 
+
 #### Examples
 {: #cluster-master-public-service-endpoint-help-examples}
 
@@ -3967,15 +3843,13 @@ Restart the cluster master nodes to apply new Kubernetes API configuration chang
 ibmcloud ks cluster master refresh --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-refresh-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4000,15 +3874,13 @@ Add subnets to a Satellite cluster's service endpoint allowlist.
 ibmcloud ks cluster master satellite-service-endpoint allowlist add --cluster CLUSTER (--subnet SUBNET ...) [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-satellite-service-endpoint-allowlist-add-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    Specify the subnet CIDR.
@@ -4038,6 +3910,7 @@ Disable the allowlist for a Satellite cluster. When disabled, authorized request
 ibmcloud ks cluster master satellite-service-endpoint allowlist disable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-satellite-service-endpoint-allowlist-disable-options}
 
@@ -4047,9 +3920,6 @@ ibmcloud ks cluster master satellite-service-endpoint allowlist disable --cluste
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4074,6 +3944,7 @@ Enable the allowlist for a Satellite cluster. When enabled, only authorized requ
 ibmcloud ks cluster master satellite-service-endpoint allowlist enable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-satellite-service-endpoint-allowlist-enable-options}
 
@@ -4083,9 +3954,6 @@ ibmcloud ks cluster master satellite-service-endpoint allowlist enable --cluster
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4110,15 +3978,13 @@ Get a Satellite cluster's service endpoint allowlist.
 ibmcloud ks cluster master satellite-service-endpoint allowlist get --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-satellite-service-endpoint-allowlist-get-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4144,6 +4010,7 @@ ibmcloud ks cluster master satellite-service-endpoint allowlist help
 ```
 
 
+
 #### Examples
 {: #cluster-master-satellite-service-endpoint-allowlist-help-examples}
 
@@ -4166,6 +4033,7 @@ Remove subnets from a Satellite cluster's service endpoint allowlist.
 ibmcloud ks cluster master satellite-service-endpoint allowlist rm --cluster CLUSTER (--subnet SUBNET ...) [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-master-satellite-service-endpoint-allowlist-rm-options}
 
@@ -4175,9 +4043,6 @@ ibmcloud ks cluster master satellite-service-endpoint allowlist rm --cluster CLU
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet`
 :    Specify the subnet CIDR.
@@ -4206,6 +4071,7 @@ ibmcloud ks cluster master satellite-service-endpoint help
 ```
 
 
+
 #### Examples
 {: #cluster-master-satellite-service-endpoint-help-examples}
 
@@ -4228,6 +4094,7 @@ Update the cluster master to the latest or a specified Kubernetes version.
 ibmcloud ks cluster master update --cluster CLUSTER [-f] [--force-update] [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #cluster-master-update-options}
 
@@ -4240,9 +4107,6 @@ ibmcloud ks cluster master update --cluster CLUSTER [-f] [--force-update] [-q] [
 
 `--force-update`
 :    Attempt the update even if the change is greater than two minor versions from the worker node's current version.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the Kubernetes or OpenShift version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
@@ -4270,15 +4134,13 @@ Generate and apply a new image pull secret that stores IAM credentials for the c
 ibmcloud ks cluster pull-secret apply --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #cluster-pull-secret-apply-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4304,6 +4166,7 @@ ibmcloud ks cluster pull-secret help
 ```
 
 
+
 #### Examples
 {: #cluster-pull-secret-help-examples}
 
@@ -4326,6 +4189,7 @@ Delete a cluster. All worker nodes, apps, and containers are permanently deleted
 ibmcloud ks cluster rm --cluster CLUSTER [--delete-openshift-registry-cos-bucket] [--delete-storage] [-f] [-q] [--skip-advance-permissions-check]
 ```
 
+
 #### Command options
 {: #cluster-rm-options}
 
@@ -4341,9 +4205,6 @@ ibmcloud ks cluster rm --cluster CLUSTER [--delete-openshift-registry-cos-bucket
 
 `-f`
 :    Force the command to run without user prompts. The cluster's persistent storage is not deleted unless the `delete-storage` option is also provided. The COS bucket and it's associated service key is not deleted unless the `delete-openshift-registry-cos-bucket` option is also provided.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--skip-advance-permissions-check`
 :    Skip checking for infrastructure permissions before completing this action. Note that if you do not have the correct infrastructure permissions, this action might only partially succeed.
@@ -4371,6 +4232,7 @@ Add an IBM Cloud service to a cluster by binding the service instance to a Kuber
 ibmcloud ks cluster service bind --cluster CLUSTER --namespace NAMESPACE --service SERVICE [-q] (--key KEY | --role ROLE)
 ```
 
+
 #### Command options
 {: #cluster-service-bind-options}
 
@@ -4383,9 +4245,6 @@ ibmcloud ks cluster service bind --cluster CLUSTER --namespace NAMESPACE --servi
 
 `-n`, `--namespace`
 :    Specify the Kubernetes namespace.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--role`
 :    Specify the IAM role for the service key. This flag does not work if you specify an existing key to use or for services that are not IAM-enabled, such as Cloud Foundry services.
@@ -4417,6 +4276,7 @@ ibmcloud ks cluster service help
 ```
 
 
+
 #### Examples
 {: #cluster-service-help-examples}
 
@@ -4439,6 +4299,7 @@ List services bound to a Kubernetes namespace.
 ibmcloud ks cluster service ls --cluster CLUSTER [--output OUTPUT] [-q] (--all-namespaces | --namespace NAMESPACE)
 ```
 
+
 #### Command options
 {: #cluster-service-ls-options}
 
@@ -4454,9 +4315,6 @@ ibmcloud ks cluster service ls --cluster CLUSTER [--output OUTPUT] [-q] (--all-n
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4481,6 +4339,7 @@ Remove an IBM Cloud service from a cluster by unbinding it from a Kubernetes nam
 ibmcloud ks cluster service unbind --cluster CLUSTER --namespace NAMESPACE --service SERVICE [-q]
 ```
 
+
 #### Command options
 {: #cluster-service-unbind-options}
 
@@ -4490,9 +4349,6 @@ ibmcloud ks cluster service unbind --cluster CLUSTER --namespace NAMESPACE --ser
 
 `-n`, `--namespace`
 :    Specify the Kubernetes namespace.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--service`
 :    Specify the name of the service instance. To see a list of available service instances, run `ibmcloud service list` for Cloud Foundry services, or `ibmcloud resource service-instances` for IAM-enabled services.
@@ -4520,15 +4376,13 @@ Make an existing public or private portable subnet in your IBM Cloud infrastruct
 ibmcloud ks cluster subnet add --cluster CLUSTER --subnet-id ID [-q]
 ```
 
+
 #### Command options
 {: #cluster-subnet-add-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet-id`
 :    Specify the subnet ID.
@@ -4556,15 +4410,13 @@ Create a portable subnet on your public or private VLAN and make it available to
 ibmcloud ks cluster subnet create --cluster CLUSTER --size SIZE --vlan VLAN [-q]
 ```
 
+
 #### Command options
 {: #cluster-subnet-create-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--size`
 :    Specify the size of the portable subnet. The size must be one of 8, 16, 32, 64.
@@ -4595,6 +4447,7 @@ Detach an existing public or private portable subnet from a classic cluster.
 ibmcloud ks cluster subnet detach --cluster CLUSTER --subnet-id ID [-f] [-q]
 ```
 
+
 #### Command options
 {: #cluster-subnet-detach-options}
 
@@ -4604,9 +4457,6 @@ ibmcloud ks cluster subnet detach --cluster CLUSTER --subnet-id ID [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet-id`
 :    Specify the subnet ID.
@@ -4633,6 +4483,7 @@ Show help
 ```sh
 ibmcloud ks cluster subnet help
 ```
+
 
 
 #### Examples
@@ -4663,6 +4514,7 @@ If you set up your IBM Cloud account to use different credentials to access the 
 ibmcloud ks credential get --region REGION [--output OUTPUT] [-q]
 ```
 
+
 Aliases: `ibmcloud ks credentials-get`
 
 #### Command options
@@ -4671,9 +4523,6 @@ Aliases: `ibmcloud ks credentials-get`
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target.
@@ -4702,6 +4551,7 @@ ibmcloud ks credential help
 ```
 
 
+
 #### Examples
 {: #credential-help-examples}
 
@@ -4724,6 +4574,7 @@ Set credentials that allow you to access the IBM Cloud classic infrastructure po
 ibmcloud ks credential set classic --infrastructure-api-key KEY --infrastructure-username USERNAME --region REGION [-q]
 ```
 
+
 #### Command options
 {: #credential-set-classic-options}
 
@@ -4733,9 +4584,6 @@ ibmcloud ks credential set classic --infrastructure-api-key KEY --infrastructure
 
 `--infrastructure-username`
 :    The user name of your IBM Cloud classic infrastructure account.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target.
@@ -4767,6 +4615,7 @@ ibmcloud ks credential set help
 ```
 
 
+
 #### Examples
 {: #credential-set-help-examples}
 
@@ -4789,14 +4638,12 @@ Remove the credentials that allow you to access the IBM Cloud classic infrastruc
 ibmcloud ks credential unset --region REGION [-q]
 ```
 
+
 Aliases: `ibmcloud ks credentials-unset`
 
 #### Command options
 {: #credential-unset-options}
 
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target.
@@ -4831,6 +4678,7 @@ ibmcloud ks experimental cluster help
 ```
 
 
+
 #### Examples
 {: #experimental-cluster-help-examples}
 
@@ -4852,6 +4700,7 @@ Show help
 ```sh
 ibmcloud ks experimental cluster master help
 ```
+
 
 
 #### Examples
@@ -4876,6 +4725,7 @@ ibmcloud ks experimental cluster master help
 ibmcloud ks experimental cluster master update-versions --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #experimental-cluster-master-update-versions-options}
 
@@ -4885,9 +4735,6 @@ ibmcloud ks experimental cluster master update-versions --cluster CLUSTER [--out
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -4913,6 +4760,7 @@ ibmcloud ks experimental help
 ```
 
 
+
 #### Examples
 {: #experimental-help-examples}
 
@@ -4935,15 +4783,13 @@ ibmcloud ks experimental help
 ibmcloud ks experimental trusted-profile default get --region REGION --resource-group GROUP [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #experimental-trusted-profile-default-get-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    The region where the resource-group is located.
@@ -4975,6 +4821,7 @@ ibmcloud ks experimental trusted-profile default help
 ```
 
 
+
 #### Examples
 {: #experimental-trusted-profile-default-help-examples}
 
@@ -4997,15 +4844,13 @@ ibmcloud ks experimental trusted-profile default help
 ibmcloud ks experimental trusted-profile default set --region REGION --resource-group GROUP --trusted-profile PROFILE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #experimental-trusted-profile-default-set-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    The region where the resource group is located.
@@ -5042,6 +4887,7 @@ ibmcloud ks experimental trusted-profile default set \
 ibmcloud ks experimental trusted-profile get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #experimental-trusted-profile-get-options}
 
@@ -5051,9 +4897,6 @@ ibmcloud ks experimental trusted-profile get --cluster CLUSTER [--output OUTPUT]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5079,6 +4922,7 @@ ibmcloud ks experimental trusted-profile help
 ```
 
 
+
 #### Examples
 {: #experimental-trusted-profile-help-examples}
 
@@ -5101,6 +4945,7 @@ ibmcloud ks experimental trusted-profile help
 ibmcloud ks experimental trusted-profile set --cluster CLUSTER --trusted-profile PROFILE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #experimental-trusted-profile-set-options}
 
@@ -5110,9 +4955,6 @@ ibmcloud ks experimental trusted-profile set --cluster CLUSTER --trusted-profile
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--trusted-profile`
 :    The trusted profile ID.
@@ -5146,6 +4988,7 @@ Get the information of a flavor for a zone and provider.
 ibmcloud ks flavor get --flavor FLAVOR --provider PROVIDER --zone ZONE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #flavor-get-options}
 
@@ -5158,9 +5001,6 @@ ibmcloud ks flavor get --flavor FLAVOR --provider PROVIDER --zone ZONE [--output
 
 `--provider`
 :    Specify a provider. Available options are `classic`, `vpc-classic` and `vpc-gen2`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    Specify the zone to list available flavors for. To list available zones, run `ibmcloud ks zone ls`.
@@ -5189,6 +5029,7 @@ ibmcloud ks flavor help
 ```
 
 
+
 #### Examples
 {: #flavor-help-examples}
 
@@ -5211,6 +5052,7 @@ List available flavors for a zone.
 ibmcloud ks flavor ls --zone ZONE [--output OUTPUT] [--provider PROVIDER] [-q] [--show-os] [--show-storage]
 ```
 
+
 #### Command options
 {: #flavor-ls-options}
 
@@ -5220,9 +5062,6 @@ ibmcloud ks flavor ls --zone ZONE [--output OUTPUT] [--provider PROVIDER] [-q] [
 
 `--provider`
 :    The provider type to get the flavors for. Accepted values: `classic`, `vpc-classic`, `vpc-gen2`, `satellite`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-os`
 :    List supported operating systems.
@@ -5262,15 +5101,13 @@ Check whether the credentials that allow access to the IBM Cloud classic infrast
 ibmcloud ks infra-permissions get [--output OUTPUT] [-q] [--region REGION]
 ```
 
+
 #### Command options
 {: #infra-permissions-get-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target. If a region is not already targeted, this argument must be specified. To check if a region is targeted, run `ibmcloud target`.
@@ -5297,6 +5134,7 @@ Show help
 ```sh
 ibmcloud ks infra-permissions help
 ```
+
 
 
 #### Examples
@@ -5327,6 +5165,7 @@ See autoscaling status and configuration for Ingress ALBs.
 ibmcloud ks ingress alb autoscale get --alb ALB --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-autoscale-get-options}
 
@@ -5339,9 +5178,6 @@ ibmcloud ks ingress alb autoscale get --alb ALB --cluster CLUSTER [--output OUTP
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5367,6 +5203,7 @@ ibmcloud ks ingress alb autoscale help
 ```
 
 
+
 #### Examples
 {: #ingress-alb-autoscale-help-examples}
 
@@ -5388,6 +5225,7 @@ Configure autoscaling for Ingress ALBs.
 ```sh
 ibmcloud ks ingress alb autoscale set --alb ALB --cluster CLUSTER --max-replicas REPLICAS --min-replicas REPLICAS [--output OUTPUT] [-q] (--cpu-average-utilization PERCENT | --custom-metrics-file FILE)
 ```
+
 
 #### Command options
 {: #ingress-alb-autoscale-set-options}
@@ -5413,9 +5251,6 @@ ibmcloud ks ingress alb autoscale set --alb ALB --cluster CLUSTER --max-replicas
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5445,6 +5280,7 @@ Delete the autoscaling configuration for Ingress ALBs.
 ibmcloud ks ingress alb autoscale unset --alb ALB --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-autoscale-unset-options}
 
@@ -5454,9 +5290,6 @@ ibmcloud ks ingress alb autoscale unset --alb ALB --cluster CLUSTER [-q]
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5481,15 +5314,13 @@ Disable automatic updates of all Ingress ALB pods in a cluster.
 ibmcloud ks ingress alb autoupdate disable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-autoupdate-disable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5514,15 +5345,13 @@ Enable automatic updates of all Ingress ALB pods in a cluster.
 ibmcloud ks ingress alb autoupdate enable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-autoupdate-enable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5547,6 +5376,7 @@ View whether the Ingress ALB pods in a cluster are set to automatically update a
 ibmcloud ks ingress alb autoupdate get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-autoupdate-get-options}
 
@@ -5556,9 +5386,6 @@ ibmcloud ks ingress alb autoupdate get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5584,6 +5411,7 @@ ibmcloud ks ingress alb autoupdate help
 ```
 
 
+
 #### Examples
 {: #ingress-alb-autoupdate-help-examples}
 
@@ -5606,6 +5434,7 @@ Create and enable an Ingress ALB in a classic cluster.
 ibmcloud ks ingress alb create classic --cluster CLUSTER --type TYPE --vlan VLAN --zone ZONE [--ip IP] [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #ingress-alb-create-classic-options}
 
@@ -5615,9 +5444,6 @@ ibmcloud ks ingress alb create classic --cluster CLUSTER --type TYPE --vlan VLAN
 
 `--ip`
 :    Specify a portable public or private IP address that is available on the `vlan` and in the `zone` of the ALB to be created or enabled.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--type`
 :    Specify the type of ALB. Available options: public, private
@@ -5655,6 +5481,7 @@ ibmcloud ks ingress alb create help
 ```
 
 
+
 #### Examples
 {: #ingress-alb-create-help-examples}
 
@@ -5677,15 +5504,13 @@ Create and enable an Ingress ALB in a VPC Gen 2 cluster.
 ibmcloud ks ingress alb create vpc-gen2 --cluster CLUSTER --type TYPE --zone ZONE [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #ingress-alb-create-vpc-gen2-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--type`
 :    Specify the type of ALB. Available options: public, private
@@ -5719,6 +5544,7 @@ Disable an Ingress ALB in a cluster.
 ibmcloud ks ingress alb disable --alb ALB --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-disable-options}
 
@@ -5728,9 +5554,6 @@ ibmcloud ks ingress alb disable --alb ALB --cluster CLUSTER [-q]
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5755,6 +5578,7 @@ Enable an Ingress ALB in a classic cluster.
 ibmcloud ks ingress alb enable classic --alb ALB --cluster CLUSTER [--ip IP] [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #ingress-alb-enable-classic-options}
 
@@ -5767,9 +5591,6 @@ ibmcloud ks ingress alb enable classic --alb ALB --cluster CLUSTER [--ip IP] [-q
 
 `--ip`
 :    Specify a portable public or private IP address that is available on the `vlan` and in the `zone` of the ALB to be created or enabled.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the ALB image version. To see supported image versions, run `ibmcloud ks ingress alb versions`.
@@ -5798,6 +5619,7 @@ ibmcloud ks ingress alb enable help
 ```
 
 
+
 #### Examples
 {: #ingress-alb-enable-help-examples}
 
@@ -5820,6 +5642,7 @@ Enable an Ingress ALB in a VPC Gen 2 cluster.
 ibmcloud ks ingress alb enable vpc-gen2 --alb ALB --cluster CLUSTER [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #ingress-alb-enable-vpc-gen2-options}
 
@@ -5829,9 +5652,6 @@ ibmcloud ks ingress alb enable vpc-gen2 --alb ALB --cluster CLUSTER [-q] [--vers
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the ALB image version. To see supported image versions, run `ibmcloud ks ingress alb versions`.
@@ -5859,6 +5679,7 @@ View the details of an Ingress ALB in a cluster.
 ibmcloud ks ingress alb get --alb ALB --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-get-options}
 
@@ -5871,9 +5692,6 @@ ibmcloud ks ingress alb get --alb ALB --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5898,15 +5716,13 @@ Disable the Ingress health checker.
 ibmcloud ks ingress alb health-checker disable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-health-checker-disable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5931,15 +5747,13 @@ Enable the Ingress health checker.
 ibmcloud ks ingress alb health-checker enable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-health-checker-enable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -5964,6 +5778,7 @@ View status of the Ingress health checker.
 ibmcloud ks ingress alb health-checker get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-health-checker-get-options}
 
@@ -5973,9 +5788,6 @@ ibmcloud ks ingress alb health-checker get --cluster CLUSTER [--output OUTPUT] [
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6001,6 +5813,7 @@ ibmcloud ks ingress alb health-checker help
 ```
 
 
+
 #### Examples
 {: #ingress-alb-health-checker-help-examples}
 
@@ -6022,6 +5835,7 @@ Show help
 ```sh
 ibmcloud ks ingress alb help
 ```
+
 
 
 #### Examples
@@ -6046,6 +5860,7 @@ List all Ingress ALB IDs in a cluster and whether ALB pods are at the latest ver
 ibmcloud ks ingress alb ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-alb-ls-options}
 
@@ -6055,9 +5870,6 @@ ibmcloud ks ingress alb ls --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6082,6 +5894,7 @@ Force a one-time update of the pods for individual or all ALBs in the cluster.
 ibmcloud ks ingress alb update --cluster CLUSTER [--alb ALB ...] [--output OUTPUT] [-q] [--version VERSION]
 ```
 
+
 #### Command options
 {: #ingress-alb-update-options}
 
@@ -6094,9 +5907,6 @@ ibmcloud ks ingress alb update --cluster CLUSTER [--alb ALB ...] [--output OUTPU
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--version`
 :    Specify the ALB image version. To see supported image versions, run `ibmcloud ks ingress alb versions`.
@@ -6124,15 +5934,13 @@ List Ingress ALB image versions that are available.
 ibmcloud ks ingress alb versions [--output OUTPUT] [-q] [--region REGION]
 ```
 
+
 #### Command options
 {: #ingress-alb-versions-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target.
@@ -6159,6 +5967,7 @@ Create an Ingress domain for a cluster.
 ```sh
 ibmcloud ks ingress domain create --cluster CLUSTER [--crn CRN] [--domain DOMAIN] [--domain-provider PROVIDER] [--domain-zone ZONE] [--hostname HOSTNAME] [--ip IP] [--is-default] [--output OUTPUT] [-q] [--secret-namespace NAMESPACE]
 ```
+
 
 #### Command options
 {: #ingress-domain-create-options}
@@ -6191,9 +6000,6 @@ ibmcloud ks ingress domain create --cluster CLUSTER [--crn CRN] [--domain DOMAIN
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
 
-`-q`
-:    Do not show the message of the day or update reminders.
-
 `--secret-namespace`
 :    The namespace that the TLS secret is created in.
 
@@ -6221,6 +6027,7 @@ ibmcloud ks ingress domain default help
 ```
 
 
+
 #### Examples
 {: #ingress-domain-default-help-examples}
 
@@ -6243,6 +6050,7 @@ Change a cluster's default Ingress domain.
 ibmcloud ks ingress domain default replace --cluster CLUSTER --domain DOMAIN [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-default-replace-options}
 
@@ -6252,9 +6060,6 @@ ibmcloud ks ingress domain default replace --cluster CLUSTER --domain DOMAIN [-q
 
 `--domain`
 :    The Ingress domain. To see existing domains, run `ibmcloud ks ingress domain ls`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6279,6 +6084,7 @@ View the details of an Ingress domain.
 ibmcloud ks ingress domain get --cluster CLUSTER --domain DOMAIN [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-get-options}
 
@@ -6291,9 +6097,6 @@ ibmcloud ks ingress domain get --cluster CLUSTER --domain DOMAIN [--output OUTPU
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6319,6 +6122,7 @@ ibmcloud ks ingress domain help
 ```
 
 
+
 #### Examples
 {: #ingress-domain-help-examples}
 
@@ -6341,6 +6145,7 @@ List all Ingress domains for a cluster.
 ibmcloud ks ingress domain ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-ls-options}
 
@@ -6350,9 +6155,6 @@ ibmcloud ks ingress domain ls --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6377,6 +6179,7 @@ Remove an Ingress domain from a cluster.
 ibmcloud ks ingress domain rm --cluster CLUSTER --domain DOMAIN [-f] [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-rm-options}
 
@@ -6389,9 +6192,6 @@ ibmcloud ks ingress domain rm --cluster CLUSTER --domain DOMAIN [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6417,6 +6217,7 @@ ibmcloud ks ingress domain secret help
 ```
 
 
+
 #### Examples
 {: #ingress-domain-secret-help-examples}
 
@@ -6439,6 +6240,7 @@ Regenerate the certificate for an Ingress domain.
 ibmcloud ks ingress domain secret regenerate --cluster CLUSTER --domain DOMAIN [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-secret-regenerate-options}
 
@@ -6451,9 +6253,6 @@ ibmcloud ks ingress domain secret regenerate --cluster CLUSTER --domain DOMAIN [
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6478,6 +6277,7 @@ Delete a secret for an Ingress domain and prevent future renewal of the certific
 ibmcloud ks ingress domain secret rm --cluster CLUSTER --domain DOMAIN [-f] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-secret-rm-options}
 
@@ -6493,9 +6293,6 @@ ibmcloud ks ingress domain secret rm --cluster CLUSTER --domain DOMAIN [-f] [--o
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6520,6 +6317,7 @@ Update an Ingress domain for a cluster. The records passed in will fully replace
 ibmcloud ks ingress domain update --cluster CLUSTER --domain DOMAIN [--hostname HOSTNAME] [--ip IP] [-q]
 ```
 
+
 #### Command options
 {: #ingress-domain-update-options}
 
@@ -6535,9 +6333,6 @@ ibmcloud ks ingress domain update --cluster CLUSTER --domain DOMAIN [--hostname 
 
 `--ip`
 :    The IP addresses to register for the domain.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6563,6 +6358,7 @@ ibmcloud ks ingress help
 ```
 
 
+
 #### Examples
 {: #ingress-help-examples}
 
@@ -6584,6 +6380,7 @@ Show help
 ```sh
 ibmcloud ks ingress instance default help
 ```
+
 
 
 #### Examples
@@ -6608,6 +6405,7 @@ Set a registered IBM Cloud Secrets Manager instance as the default. If an existi
 ibmcloud ks ingress instance default set --cluster CLUSTER --name NAME [-q] [--secret-group GROUP]
 ```
 
+
 #### Command options
 {: #ingress-instance-default-set-options}
 
@@ -6617,9 +6415,6 @@ ibmcloud ks ingress instance default set --cluster CLUSTER --name NAME [-q] [--s
 
 `--name`
 :    The name of the registered IBM Cloud Secret Manager instance.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--secret-group`
 :    Secret Group ID of the IBM Cloud Secret Manager instance where the secrets are persisted.
@@ -6647,6 +6442,7 @@ Unset a registered IBM Cloud Secrets Manager instance from default.
 ibmcloud ks ingress instance default unset --cluster CLUSTER --name NAME [-q]
 ```
 
+
 #### Command options
 {: #ingress-instance-default-unset-options}
 
@@ -6656,9 +6452,6 @@ ibmcloud ks ingress instance default unset --cluster CLUSTER --name NAME [-q]
 
 `--name`
 :    The name of the registered IBM Cloud Secret Manager instance.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6683,6 +6476,7 @@ View details of an IBM Cloud Secrets Manager instance registered to a cluster.
 ibmcloud ks ingress instance get --cluster CLUSTER --name NAME [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-instance-get-options}
 
@@ -6695,9 +6489,6 @@ ibmcloud ks ingress instance get --cluster CLUSTER --name NAME [--output OUTPUT]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6723,6 +6514,7 @@ ibmcloud ks ingress instance help
 ```
 
 
+
 #### Examples
 {: #ingress-instance-help-examples}
 
@@ -6745,6 +6537,7 @@ List IBM Cloud Secrets Manager instances registered to a cluster.
 ibmcloud ks ingress instance ls --cluster CLUSTER [--output OUTPUT] [-q] [--show-deleted]
 ```
 
+
 #### Command options
 {: #ingress-instance-ls-options}
 
@@ -6754,9 +6547,6 @@ ibmcloud ks ingress instance ls --cluster CLUSTER [--output OUTPUT] [-q] [--show
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-deleted`
 :    Show IBM Cloud Secret Manager instances that were unregistered from the cluster.
@@ -6784,6 +6574,7 @@ Register an IBM Cloud Secrets Manager instance to a cluster.
 ibmcloud ks ingress instance register --cluster CLUSTER --crn CRN [--is-default] [-q] [--secret-group GROUP]
 ```
 
+
 #### Command options
 {: #ingress-instance-register-options}
 
@@ -6796,9 +6587,6 @@ ibmcloud ks ingress instance register --cluster CLUSTER --crn CRN [--is-default]
 
 `--is-default`
 :    Set the IBM Cloud Secrets Manager instance as the default. If an existing default instance exists, it is unset.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--secret-group`
 :    Secret Group ID of the IBM Cloud Secret Manager instance where the secrets are persisted.
@@ -6826,6 +6614,7 @@ Unregister an IBM Cloud Secrets Manager instance from a cluster.
 ibmcloud ks ingress instance unregister --cluster CLUSTER --name NAME [-q]
 ```
 
+
 #### Command options
 {: #ingress-instance-unregister-options}
 
@@ -6835,9 +6624,6 @@ ibmcloud ks ingress instance unregister --cluster CLUSTER --name NAME [-q]
 
 `--name`
 :    The name of the registered IBM Cloud Secret Manager instance.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6863,6 +6649,7 @@ ibmcloud ks ingress load-balancer backend help
 ```
 
 
+
 #### Examples
 {: #ingress-load-balancer-backend-help-examples}
 
@@ -6885,6 +6672,7 @@ Set the private and/or public backend for the VPC ALB load balancer that exposes
 ibmcloud ks ingress load-balancer backend set --cluster CLUSTER [--private-backend BACKEND] [--public-backend BACKEND] [-q]
 ```
 
+
 #### Command options
 {: #ingress-load-balancer-backend-set-options}
 
@@ -6897,9 +6685,6 @@ ibmcloud ks ingress load-balancer backend set --cluster CLUSTER [--private-backe
 
 `--public-backend`
 :    Backend for public load balancer
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6924,6 +6709,7 @@ Get the configuration of load balancers that expose Ingress ALBs in your cluster
 ibmcloud ks ingress load-balancer get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-load-balancer-get-options}
 
@@ -6933,9 +6719,6 @@ ibmcloud ks ingress load-balancer get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -6961,6 +6744,7 @@ ibmcloud ks ingress load-balancer help
 ```
 
 
+
 #### Examples
 {: #ingress-load-balancer-help-examples}
 
@@ -6983,6 +6767,7 @@ Disable the PROXY protocol on Ingress ALBs.
 ibmcloud ks ingress load-balancer proxy-protocol disable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #ingress-load-balancer-proxy-protocol-disable-options}
 
@@ -6992,9 +6777,6 @@ ibmcloud ks ingress load-balancer proxy-protocol disable --cluster CLUSTER [-f] 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7019,6 +6801,7 @@ Enable the PROXY protocol so that client connection information is passed in req
 ibmcloud ks ingress load-balancer proxy-protocol enable --cluster CLUSTER [--cidr CIDR ...] [-f] [-q]
 ```
 
+
 #### Command options
 {: #ingress-load-balancer-proxy-protocol-enable-options}
 
@@ -7031,9 +6814,6 @@ ibmcloud ks ingress load-balancer proxy-protocol enable --cluster CLUSTER [--cid
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7059,6 +6839,7 @@ ibmcloud ks ingress load-balancer proxy-protocol help
 ```
 
 
+
 #### Examples
 {: #ingress-load-balancer-proxy-protocol-help-examples}
 
@@ -7081,6 +6862,7 @@ Create an Ingress secret in a cluster for a secret stored in IBM Cloud Secret Ma
 ibmcloud ks ingress secret create --cluster CLUSTER --name NAME [--cert-crn CRN] [--field FIELD] [--namespace NAMESPACE] [--persist] [-q] [--type TYPE]
 ```
 
+
 #### Command options
 {: #ingress-secret-create-options}
 
@@ -7102,9 +6884,6 @@ ibmcloud ks ingress secret create --cluster CLUSTER --name NAME [--cert-crn CRN]
 
 `--persist`
 :    Persist the secret in the cluster so that it cannot be deleted.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--type`
 :    The Ingress secret type. Can be TLS or Opaque. If no option is specified, TLS is applied by default.
@@ -7132,6 +6911,7 @@ Add fields to an existing Ingress secret.
 ibmcloud ks ingress secret field add --cluster CLUSTER --name NAME --namespace NAMESPACE [--field FIELD] [-q]
 ```
 
+
 #### Command options
 {: #ingress-secret-field-add-options}
 
@@ -7147,9 +6927,6 @@ ibmcloud ks ingress secret field add --cluster CLUSTER --name NAME --namespace N
 
 `--name`
 :    A name for the Ingress secret that is created in the cluster.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7175,6 +6952,7 @@ ibmcloud ks ingress secret field help
 ```
 
 
+
 #### Examples
 {: #ingress-secret-field-help-examples}
 
@@ -7197,6 +6975,7 @@ View the fields of an Ingress secret.
 ibmcloud ks ingress secret field ls --cluster CLUSTER --name NAME --namespace NAMESPACE [--output OUTPUT] [-q] [--show-crn]
 ```
 
+
 #### Command options
 {: #ingress-secret-field-ls-options}
 
@@ -7212,9 +6991,6 @@ ibmcloud ks ingress secret field ls --cluster CLUSTER --name NAME --namespace NA
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-crn`
 :    Show CRN value of secret.
@@ -7242,6 +7018,7 @@ Remove fields from an existing Ingress secret.
 ibmcloud ks ingress secret field rm --cluster CLUSTER --name NAME --namespace NAMESPACE [--field-name NAME] [-q]
 ```
 
+
 #### Command options
 {: #ingress-secret-field-rm-options}
 
@@ -7257,9 +7034,6 @@ ibmcloud ks ingress secret field rm --cluster CLUSTER --name NAME --namespace NA
 
 `--name`
 :    A name for the Ingress secret that is created in the cluster.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7284,6 +7058,7 @@ View the details of an Ingress secret.
 ibmcloud ks ingress secret get --cluster CLUSTER --name NAME --namespace NAMESPACE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-secret-get-options}
 
@@ -7299,9 +7074,6 @@ ibmcloud ks ingress secret get --cluster CLUSTER --name NAME --namespace NAMESPA
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7327,6 +7099,7 @@ ibmcloud ks ingress secret help
 ```
 
 
+
 #### Examples
 {: #ingress-secret-help-examples}
 
@@ -7349,6 +7122,7 @@ List all Ingress secrets in a cluster.
 ibmcloud ks ingress secret ls --cluster CLUSTER [--output OUTPUT] [-q] [--show-crn] [--show-deleted]
 ```
 
+
 #### Command options
 {: #ingress-secret-ls-options}
 
@@ -7358,9 +7132,6 @@ ibmcloud ks ingress secret ls --cluster CLUSTER [--output OUTPUT] [-q] [--show-c
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-crn`
 :    Show CRN value of secret.
@@ -7391,6 +7162,7 @@ Remove an Ingress secret from a cluster.
 ibmcloud ks ingress secret rm --cluster CLUSTER --name NAME --namespace NAMESPACE [-q]
 ```
 
+
 #### Command options
 {: #ingress-secret-rm-options}
 
@@ -7403,9 +7175,6 @@ ibmcloud ks ingress secret rm --cluster CLUSTER --name NAME --namespace NAMESPAC
 
 `--name`
 :    A name for the Ingress secret that is created in the cluster.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7430,6 +7199,7 @@ Update an existing Ingress secret.
 ibmcloud ks ingress secret update --cluster CLUSTER --name NAME --namespace NAMESPACE [--cert-crn CRN] [-q]
 ```
 
+
 #### Command options
 {: #ingress-secret-update-options}
 
@@ -7445,9 +7215,6 @@ ibmcloud ks ingress secret update --cluster CLUSTER --name NAME --namespace NAME
 
 `--name`
 :    A name for the Ingress secret that is created in the cluster.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7473,6 +7240,7 @@ ibmcloud ks ingress security help
 ```
 
 
+
 #### Examples
 {: #ingress-security-help-examples}
 
@@ -7495,6 +7263,7 @@ Disable the usage of port 80 in your cluster.
 ibmcloud ks ingress security port80 disable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #ingress-security-port80-disable-options}
 
@@ -7504,9 +7273,6 @@ ibmcloud ks ingress security port80 disable --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7531,6 +7297,7 @@ Enable the usage of port 80 in your cluster.
 ibmcloud ks ingress security port80 enable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #ingress-security-port80-enable-options}
 
@@ -7540,9 +7307,6 @@ ibmcloud ks ingress security port80 enable --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7567,6 +7331,7 @@ Get the security configuration of port 80 in your cluster.
 ibmcloud ks ingress security port80 get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-security-port80-get-options}
 
@@ -7576,9 +7341,6 @@ ibmcloud ks ingress security port80 get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7604,6 +7366,7 @@ ibmcloud ks ingress security port80 help
 ```
 
 
+
 #### Examples
 {: #ingress-security-port80-help-examples}
 
@@ -7626,6 +7389,7 @@ Disable status reporting for Ingress components in a cluster.
 ibmcloud ks ingress status-report disable --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-status-report-disable-options}
 
@@ -7635,9 +7399,6 @@ ibmcloud ks ingress status-report disable --cluster CLUSTER [--output OUTPUT] [-
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7662,6 +7423,7 @@ Enable status reporting for Ingress components in a cluster.
 ibmcloud ks ingress status-report enable --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-status-report-enable-options}
 
@@ -7671,9 +7433,6 @@ ibmcloud ks ingress status-report enable --cluster CLUSTER [--output OUTPUT] [-q
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7698,6 +7457,7 @@ Get the status report for Ingress components in a cluster.
 ibmcloud ks ingress status-report get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-status-report-get-options}
 
@@ -7707,9 +7467,6 @@ ibmcloud ks ingress status-report get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7735,6 +7492,7 @@ ibmcloud ks ingress status-report help
 ```
 
 
+
 #### Examples
 {: #ingress-status-report-help-examples}
 
@@ -7757,6 +7515,7 @@ Suppress warnings from Ingress status reports for a cluster.
 ibmcloud ks ingress status-report ignored-errors add --cluster CLUSTER (--code CODE ...) [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-status-report-ignored-errors-add-options}
 
@@ -7769,9 +7528,6 @@ ibmcloud ks ingress status-report ignored-errors add --cluster CLUSTER (--code C
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7797,6 +7553,7 @@ ibmcloud ks ingress status-report ignored-errors help
 ```
 
 
+
 #### Examples
 {: #ingress-status-report-ignored-errors-help-examples}
 
@@ -7819,6 +7576,7 @@ List warnings that are currently ignored by Ingress status for a cluster.
 ibmcloud ks ingress status-report ignored-errors ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-status-report-ignored-errors-ls-options}
 
@@ -7828,9 +7586,6 @@ ibmcloud ks ingress status-report ignored-errors ls --cluster CLUSTER [--output 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7855,6 +7610,7 @@ Remove warnings that are currently ignored by Ingress status for a cluster.
 ibmcloud ks ingress status-report ignored-errors rm --cluster CLUSTER (--code CODE ...) [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #ingress-status-report-ignored-errors-rm-options}
 
@@ -7867,9 +7623,6 @@ ibmcloud ks ingress status-report ignored-errors rm --cluster CLUSTER (--code CO
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7901,6 +7654,7 @@ ibmcloud ks kms crk help
 ```
 
 
+
 #### Examples
 {: #kms-crk-help-examples}
 
@@ -7923,6 +7677,7 @@ List available root keys for a Key Management Service instance.
 ibmcloud ks kms crk ls --instance-id ID [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #kms-crk-ls-options}
 
@@ -7932,9 +7687,6 @@ ibmcloud ks kms crk ls --instance-id ID [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -7959,6 +7711,7 @@ Enable a key management service (KMS) in your cluster to encrypt your secrets.
 ibmcloud ks kms enable --cluster CLUSTER --crk CRK --instance-id ID [--kms-account-id ID] [--public-endpoint] [-q]
 ```
 
+
 #### Command options
 {: #kms-enable-options}
 
@@ -7977,9 +7730,6 @@ ibmcloud ks kms enable --cluster CLUSTER --crk CRK --instance-id ID [--kms-accou
 
 `--public-endpoint`
 :    Specify this option to use the KMS public service endpoint. Otherwise the KMS private service endpoint is used.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8005,6 +7755,7 @@ ibmcloud ks kms help
 ```
 
 
+
 #### Examples
 {: #kms-help-examples}
 
@@ -8026,6 +7777,7 @@ Show help
 ```sh
 ibmcloud ks kms instance help
 ```
+
 
 
 #### Examples
@@ -8050,15 +7802,13 @@ List available Key Management Service instances.
 ibmcloud ks kms instance ls [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #kms-instance-ls-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8089,6 +7839,7 @@ List supported IBM Cloud Kubernetes Service locations.
 ibmcloud ks locations
 ```
 
+
 #### Command options
 {: #locations-options}
 
@@ -8098,9 +7849,6 @@ ibmcloud ks locations
 
 `--provider`
 :    Filter the list for a specific infrastructure provider. Accepted values: `classic`, `vpc-classic`, `vpc-gen2`, `satellite`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-flavors`
 :    Show the available worker node flavors in the zone for VPC.
@@ -8134,15 +7882,13 @@ Disable automatic updates of all Fluentd pods in a cluster.
 ibmcloud ks logging autoupdate disable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #logging-autoupdate-disable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8167,15 +7913,13 @@ Enable automatic updates of all Fluentd pods in a cluster.
 ibmcloud ks logging autoupdate enable --cluster CLUSTER [-q]
 ```
 
+
 #### Command options
 {: #logging-autoupdate-enable-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8200,6 +7944,7 @@ View whether your Fluentd pods are set to automatically update in a cluster.
 ibmcloud ks logging autoupdate get --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #logging-autoupdate-get-options}
 
@@ -8209,9 +7954,6 @@ ibmcloud ks logging autoupdate get --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8237,6 +7979,7 @@ ibmcloud ks logging autoupdate help
 ```
 
 
+
 #### Examples
 {: #logging-autoupdate-help-examples}
 
@@ -8258,6 +8001,7 @@ Create a logging configuration. If you are using a Dedicated account, you must l
 ```sh
 ibmcloud ks logging config create --cluster CLUSTER --logsource LOGSOURCE --type TYPE [--force-update] [--hostname HOSTNAME] [--output OUTPUT] [--port PORT] [-q] (--ca-cert CERT --syslog-protocol PROTOCOL --verify-mode MODE | --org ORG --skip-validation --space SPACE) (--namespace NAMESPACE | -C CONTAINER -p PATH)
 ```
+
 
 #### Command options
 {: #logging-config-create-options}
@@ -8295,9 +8039,6 @@ ibmcloud ks logging config create --cluster CLUSTER --logsource LOGSOURCE --type
 
 `--port`
 :    The port of the log collector. If you do not specify a port, the default port for the ingestion endpoint is used for `ibm` (deprecated) and `514` is used for `syslog`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--skip-validation`
 :    Skips validation of the org and space names when they are specified. This can result in a broken logging config if the values are invalid but will take less time to process.
@@ -8344,6 +8085,7 @@ View log forwarding configurations for a cluster.
 ibmcloud ks logging config get --cluster CLUSTER [--logsource LOGSOURCE] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #logging-config-get-options}
 
@@ -8356,9 +8098,6 @@ ibmcloud ks logging config get --cluster CLUSTER [--logsource LOGSOURCE] [--outp
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8384,6 +8123,7 @@ ibmcloud ks logging config help
 ```
 
 
+
 #### Examples
 {: #logging-config-help-examples}
 
@@ -8406,6 +8146,7 @@ Delete a log forwarding configuration from a cluster.
 ibmcloud ks logging config rm --cluster CLUSTER [--force-update] [-q] (--all | --id ID | --namespace NAMESPACE)
 ```
 
+
 #### Command options
 {: #logging-config-rm-options}
 
@@ -8424,9 +8165,6 @@ ibmcloud ks logging config rm --cluster CLUSTER [--force-update] [-q] (--all | -
 
 `-n`, `--namespace`
 :    The namespace you want to remove the log forwarding configuration from. If there is more than one config for the same namespace, use the `--id <logging configuration ID>` flag instead.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8450,6 +8188,7 @@ Update a log forwarding configuration for a cluster.
 ```sh
 ibmcloud ks logging config update --cluster CLUSTER --id ID --logsource LOGSOURCE --type TYPE [--force-update] [--hostname HOSTNAME] [--output OUTPUT] [--port PORT] [-q] (--ca-cert CERT --syslog-protocol PROTOCOL --verify-mode MODE | --org ORG --skip-validation --space SPACE) (--namespace NAMESPACE | -C CONTAINER -p PATH)
 ```
+
 
 #### Command options
 {: #logging-config-update-options}
@@ -8490,9 +8229,6 @@ ibmcloud ks logging config update --cluster CLUSTER --id ID --logsource LOGSOURC
 
 `--port`
 :    The port of the log collector. If you do not specify a port, the default port for the ingestion endpoint is used for `ibm` (deprecated) and `514` is used for `syslog`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--skip-validation`
 :    Skips validation of the org and space names when they are specified. This can result in a broken logging config if the values are invalid but will take less time to process.
@@ -8540,6 +8276,7 @@ Create a filter to exclude log lines from forwarding.
 ibmcloud ks logging filter create --cluster CLUSTER [--container CONTAINER] [--force-update] [--lc LOGGING-CONFIG ...] [--level LEVEL] [--namespace NAMESPACE] [--output OUTPUT] [-q] [--type TYPE] (--message MESSAGE | --regex-message MESSAGE)
 ```
 
+
 #### Command options
 {: #logging-filter-create-options}
 
@@ -8567,9 +8304,6 @@ ibmcloud ks logging filter create --cluster CLUSTER [--container CONTAINER] [--f
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--regex-message`
 :    Filters out any logs that contain a specified message regex pattern in the log. The message is matched as a regular expression. Example: The pattern "hello [0-9]" would apply to "hello 1", "hello 2", "hello 9"
@@ -8600,6 +8334,7 @@ View a logging filter configuration.
 ibmcloud ks logging filter get --cluster CLUSTER [--id ID] [--output OUTPUT] [-q] [--show-covering-filters] [--show-matching-configs]
 ```
 
+
 #### Command options
 {: #logging-filter-get-options}
 
@@ -8612,9 +8347,6 @@ ibmcloud ks logging filter get --cluster CLUSTER [--id ID] [--output OUTPUT] [-q
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-covering-filters`
 :    Show the logging filters that render previous filters obsolete.
@@ -8646,6 +8378,7 @@ ibmcloud ks logging filter help
 ```
 
 
+
 #### Examples
 {: #logging-filter-help-examples}
 
@@ -8668,6 +8401,7 @@ Delete a logging filter.
 ibmcloud ks logging filter rm --cluster CLUSTER [--force-update] [-q] (--all | --id ID)
 ```
 
+
 #### Command options
 {: #logging-filter-rm-options}
 
@@ -8683,9 +8417,6 @@ ibmcloud ks logging filter rm --cluster CLUSTER [--force-update] [-q] (--all | -
 
 `--id`
 :    Specify the ID of the logging filter.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8709,6 +8440,7 @@ Update a logging filter.
 ```sh
 ibmcloud ks logging filter update --cluster CLUSTER --id ID [--container CONTAINER] [--force-update] [--lc LOGGING-CONFIG ...] [--level LEVEL] [--namespace NAMESPACE] [--output OUTPUT] [-q] [--type TYPE] (--message MESSAGE | --regex-message MESSAGE)
 ```
+
 
 #### Command options
 {: #logging-filter-update-options}
@@ -8741,9 +8473,6 @@ ibmcloud ks logging filter update --cluster CLUSTER --id ID [--container CONTAIN
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
 
-`-q`
-:    Do not show the message of the day or update reminders.
-
 `--regex-message`
 :    Filters out any logs that contain a specified message regex pattern in the log. The message is matched as a regular expression. Example: The pattern "hello [0-9]" would apply to "hello 1", "hello 2", "hello 9"
 
@@ -8774,6 +8503,7 @@ ibmcloud ks logging help
 ```
 
 
+
 #### Examples
 {: #logging-help-examples}
 
@@ -8796,6 +8526,7 @@ Refresh the logging configuration for a cluster.
 ibmcloud ks logging refresh --cluster CLUSTER [--force-update] [-q]
 ```
 
+
 #### Command options
 {: #logging-refresh-options}
 
@@ -8805,9 +8536,6 @@ ibmcloud ks logging refresh --cluster CLUSTER [--force-update] [-q]
 
 `--force-update`
 :    Force an update of the Fluentd pods in the cluster to the latest version.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8838,12 +8566,6 @@ View the current user messages.
 ibmcloud ks messages [-q]
 ```
 
-#### Command options
-{: #messages-options}
-
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8874,6 +8596,7 @@ Add an NLB IP to an existing host name that you created with `ibmcloud ks nlb-dn
 ibmcloud ks nlb-dns add --cluster CLUSTER (--ip IP ...) --nlb-host HOST [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-add-options}
 
@@ -8889,9 +8612,6 @@ ibmcloud ks nlb-dns add --cluster CLUSTER (--ip IP ...) --nlb-host HOST [--outpu
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -8916,6 +8636,7 @@ Create a DNS host name to register one or more NLB IPs in a classic cluster.
 ibmcloud ks nlb-dns create classic --cluster CLUSTER (--ip IP ...) [--output OUTPUT] [-q] [--secret-namespace NAMESPACE]
 ```
 
+
 #### Command options
 {: #nlb-dns-create-classic-options}
 
@@ -8928,9 +8649,6 @@ ibmcloud ks nlb-dns create classic --cluster CLUSTER (--ip IP ...) [--output OUT
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--secret-namespace`
 :    The namespace that the SSL secret is created in. If this flag is not specified, the secret is created in `default.`
@@ -8959,6 +8677,7 @@ ibmcloud ks nlb-dns create help
 ```
 
 
+
 #### Examples
 {: #nlb-dns-create-help-examples}
 
@@ -8981,6 +8700,7 @@ Create a DNS record to register a load balancer host name or load balancer IP ad
 ibmcloud ks nlb-dns create vpc-gen2 --cluster CLUSTER [--output OUTPUT] [-q] [--secret-namespace NAMESPACE] (--ip IP | --lb-host HOST)
 ```
 
+
 #### Command options
 {: #nlb-dns-create-vpc-gen2-options}
 
@@ -8996,9 +8716,6 @@ ibmcloud ks nlb-dns create vpc-gen2 --cluster CLUSTER [--output OUTPUT] [-q] [--
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--secret-namespace`
 :    The namespace that the SSL secret is created in. If this flag is not specified, the secret is created in `default.`
@@ -9026,6 +8743,7 @@ View the details of a registered NLB host name in a cluster.
 ibmcloud ks nlb-dns get --cluster CLUSTER --nlb-subdomain SUBDOMAIN [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-get-options}
 
@@ -9038,9 +8756,6 @@ ibmcloud ks nlb-dns get --cluster CLUSTER --nlb-subdomain SUBDOMAIN [--output OU
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9066,6 +8781,7 @@ ibmcloud ks nlb-dns help
 ```
 
 
+
 #### Examples
 {: #nlb-dns-help-examples}
 
@@ -9088,6 +8804,7 @@ List the registered NLB host names and IP addresses in a cluster.
 ibmcloud ks nlb-dns ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-ls-options}
 
@@ -9097,9 +8814,6 @@ ibmcloud ks nlb-dns ls --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9123,6 +8837,7 @@ Configure a health check monitor for an existing NLB host name in a cluster. To 
 ```sh
 ibmcloud ks nlb-dns monitor configure --cluster CLUSTER --nlb-host HOST [--enable] [--header HEADER ...] [--interval INTERVAL] [--output OUTPUT] [--path PATH] [--port PORT] [-q] [--timeout TIMEOUT] [--type TYPE]
 ```
+
 
 #### Command options
 {: #nlb-dns-monitor-configure-options}
@@ -9151,9 +8866,6 @@ ibmcloud ks nlb-dns monitor configure --cluster CLUSTER --nlb-host HOST [--enabl
 
 `--port`
 :    The port number to connect to for the health check. When type is TCP, this flag is required. When type is HTTP or HTTPS, use this flag only for ports other than 80 for HTTP or 443 for HTTPS. HTTP default: `80`. HTTPS default: `443`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--timeout`
 :    The timeout, in seconds, before the IP is considered unhealthy. Must be in the range [1, 60]. Default: `5`
@@ -9184,6 +8896,7 @@ Disable an existing health check monitor for a NLB host name in a cluster..
 ibmcloud ks nlb-dns monitor disable --cluster CLUSTER --nlb-host HOST [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-monitor-disable-options}
 
@@ -9196,9 +8909,6 @@ ibmcloud ks nlb-dns monitor disable --cluster CLUSTER --nlb-host HOST [--output 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9223,6 +8933,7 @@ Enable a health check monitor for an NLB host name in a cluster. Note: You must 
 ibmcloud ks nlb-dns monitor enable --cluster CLUSTER --nlb-host HOST [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-monitor-enable-options}
 
@@ -9235,9 +8946,6 @@ ibmcloud ks nlb-dns monitor enable --cluster CLUSTER --nlb-host HOST [--output O
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9262,6 +8970,7 @@ View the settings for an existing health check monitor.
 ibmcloud ks nlb-dns monitor get --cluster CLUSTER --nlb-host HOST [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-monitor-get-options}
 
@@ -9274,9 +8983,6 @@ ibmcloud ks nlb-dns monitor get --cluster CLUSTER --nlb-host HOST [--output OUTP
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9302,6 +9008,7 @@ ibmcloud ks nlb-dns monitor help
 ```
 
 
+
 #### Examples
 {: #nlb-dns-monitor-help-examples}
 
@@ -9324,6 +9031,7 @@ List the health check monitor settings for each NLB host name in a cluster.
 ibmcloud ks nlb-dns monitor ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-monitor-ls-options}
 
@@ -9333,9 +9041,6 @@ ibmcloud ks nlb-dns monitor ls --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9360,6 +9065,7 @@ Update an existing DNS host name by replacing the load balancer hostname associa
 ibmcloud ks nlb-dns replace --cluster CLUSTER --lb-host HOST --nlb-subdomain SUBDOMAIN [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-replace-options}
 
@@ -9375,9 +9081,6 @@ ibmcloud ks nlb-dns replace --cluster CLUSTER --lb-host HOST --nlb-subdomain SUB
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9402,6 +9105,7 @@ Remove an NLB IP address from an NLB host name. If you remove all IPs from a hos
 ibmcloud ks nlb-dns rm classic --cluster CLUSTER --ip IP --nlb-host HOST [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-rm-classic-options}
 
@@ -9417,9 +9121,6 @@ ibmcloud ks nlb-dns rm classic --cluster CLUSTER --ip IP --nlb-host HOST [--outp
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9445,6 +9146,7 @@ ibmcloud ks nlb-dns rm help
 ```
 
 
+
 #### Examples
 {: #nlb-dns-rm-help-examples}
 
@@ -9467,6 +9169,7 @@ Remove a load balancer host name or IP address from a DNS record in a VPC cluste
 ibmcloud ks nlb-dns rm vpc-gen2 --cluster CLUSTER --nlb-subdomain SUBDOMAIN [--ip IP] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-rm-vpc-gen2-options}
 
@@ -9482,9 +9185,6 @@ ibmcloud ks nlb-dns rm vpc-gen2 --cluster CLUSTER --nlb-subdomain SUBDOMAIN [--i
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9510,6 +9210,7 @@ ibmcloud ks nlb-dns secret help
 ```
 
 
+
 #### Examples
 {: #nlb-dns-secret-help-examples}
 
@@ -9532,6 +9233,7 @@ Regenerate the certificate and secret for an NLB subdomain.
 ibmcloud ks nlb-dns secret regenerate --cluster CLUSTER --nlb-subdomain SUBDOMAIN [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-secret-regenerate-options}
 
@@ -9544,9 +9246,6 @@ ibmcloud ks nlb-dns secret regenerate --cluster CLUSTER --nlb-subdomain SUBDOMAI
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9571,6 +9270,7 @@ Delete a secret from an NLB subdomain and prevent future renewal of the certific
 ibmcloud ks nlb-dns secret rm --cluster CLUSTER --nlb-subdomain SUBDOMAIN [-f] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #nlb-dns-secret-rm-options}
 
@@ -9586,9 +9286,6 @@ ibmcloud ks nlb-dns secret rm --cluster CLUSTER --nlb-subdomain SUBDOMAIN [-f] [
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9620,6 +9317,7 @@ ibmcloud ks quota help
 ```
 
 
+
 #### Examples
 {: #quota-help-examples}
 
@@ -9642,6 +9340,7 @@ List all quota and limits for cluster-related resources in your IBM Cloud accoun
 ibmcloud ks quota ls [--output OUTPUT] [--provider PROVIDER] [-q]
 ```
 
+
 #### Command options
 {: #quota-ls-options}
 
@@ -9651,9 +9350,6 @@ ibmcloud ks quota ls [--output OUTPUT] [--provider PROVIDER] [-q]
 
 `--provider`
 :    Filter the list for a specific infrastructure provider. Accepted values: `classic`, `vpc-classic`, `vpc-gen2`, `satellite`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9685,6 +9381,7 @@ ibmcloud ks script help
 ```
 
 
+
 #### Examples
 {: #script-help-examples}
 
@@ -9707,15 +9404,13 @@ Rewrite scripts that call IBM Cloud Kubernetes Service plug-in commands. Legacy-
 ibmcloud ks script update [--in-place] FILE [FILE ...]
 ```
 
+
 #### Command options
 {: #script-update-options}
 
 
 `--in-place`
 :    Rewrite the source file with the updated command structure.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -9747,6 +9442,7 @@ ibmcloud ks security-group help
 ```
 
 
+
 #### Examples
 {: #security-group-help-examples}
 
@@ -9769,6 +9465,7 @@ List all security groups associated with a cluster.
 ibmcloud ks security-group ls --cluster CLUSTER [--attached-to ATTACHED] [--managed-by MANAGER] [--output OUTPUT] [-q] [--scope SCOPE]
 ```
 
+
 #### Command options
 {: #security-group-ls-options}
 
@@ -9784,9 +9481,6 @@ ibmcloud ks security-group ls --cluster CLUSTER [--attached-to ATTACHED] [--mana
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--scope`
 :    Specify `cluster` to return security groups scoped to the cluster.  Specify `vpc` to return security groups scoped to the entire VPC. Accepted values: `cluster`, `vpc`
@@ -9814,6 +9508,7 @@ Deletes all existing security group rules, and reapplies default rules.
 ibmcloud ks security-group reset --cluster CLUSTER --security-group GROUP [-f] [-q]
 ```
 
+
 #### Command options
 {: #security-group-reset-options}
 
@@ -9823,9 +9518,6 @@ ibmcloud ks security-group reset --cluster CLUSTER --security-group GROUP [-f] [
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--security-group`, `--sg`
 :    Specify security group ID.
@@ -9853,15 +9545,13 @@ Reapplies default security group rules that do not exist. Does not delete any pr
 ibmcloud ks security-group sync --cluster CLUSTER --security-group GROUP [-q]
 ```
 
+
 #### Command options
 {: #security-group-sync-options}
 
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--security-group`, `--sg`
 :    Specify security group ID.
@@ -9898,6 +9588,7 @@ Attach a storage volume to a worker node.
 ibmcloud ks storage attachment create --cluster CLUSTER --volume VOLUME --worker WORKER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-attachment-create-options}
 
@@ -9907,9 +9598,6 @@ ibmcloud ks storage attachment create --cluster CLUSTER --volume VOLUME --worker
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--volume`
 :    Specify the volume ID. To list available volumes, run `ibmcloud ks storage volume ls`.
@@ -9943,6 +9631,7 @@ Get the details of a volume attachment in a cluster.
 ibmcloud ks storage attachment get --attachment ATTACHMENT --cluster CLUSTER --worker WORKER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-attachment-get-options}
 
@@ -9955,9 +9644,6 @@ ibmcloud ks storage attachment get --attachment ATTACHMENT --cluster CLUSTER --w
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    Specify the worker ID. To list available workers, run `ibmcloud ks workers`.
@@ -9986,6 +9672,7 @@ ibmcloud ks storage attachment help
 ```
 
 
+
 #### Examples
 {: #storage-attachment-help-examples}
 
@@ -10011,6 +9698,7 @@ List all storage volume attachments of a worker in a cluster.
 ibmcloud ks storage attachment ls --cluster CLUSTER --worker WORKER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-attachment-ls-options}
 
@@ -10020,9 +9708,6 @@ ibmcloud ks storage attachment ls --cluster CLUSTER --worker WORKER [--output OU
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    Specify the worker ID. To list available workers, run `ibmcloud ks workers`.
@@ -10053,6 +9738,7 @@ Delete a volume attachment from a worker node.
 ibmcloud ks storage attachment rm --attachment ATTACHMENT --cluster CLUSTER --worker WORKER [-q]
 ```
 
+
 #### Command options
 {: #storage-attachment-rm-options}
 
@@ -10062,9 +9748,6 @@ ibmcloud ks storage attachment rm --attachment ATTACHMENT --cluster CLUSTER --wo
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    Specify the worker ID. To list available workers, run `ibmcloud ks workers`.
@@ -10093,6 +9776,7 @@ ibmcloud ks storage help
 ```
 
 
+
 #### Examples
 {: #storage-help-examples}
 
@@ -10118,15 +9802,13 @@ Get the details of a volume.
 ibmcloud ks storage volume get --volume VOLUME [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #storage-volume-get-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--volume`
 :    Specify the volume ID. To list available volumes, run `ibmcloud ks storage volume ls`.
@@ -10155,6 +9837,7 @@ ibmcloud ks storage volume help
 ```
 
 
+
 #### Examples
 {: #storage-volume-help-examples}
 
@@ -10180,6 +9863,7 @@ List the details of volumes.
 ibmcloud ks storage volume ls [--cluster CLUSTER] [--output OUTPUT] [--provider PROVIDER] [-q] [--zone ZONE]
 ```
 
+
 #### Command options
 {: #storage-volume-ls-options}
 
@@ -10192,9 +9876,6 @@ ibmcloud ks storage volume ls [--cluster CLUSTER] [--output OUTPUT] [--provider 
 
 `--provider`
 :    Filter the list for a specific infrastructure provider. Accepted values: `classic`, `vpc-classic`, `vpc-gen2`, `satellite`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    A zone to filter for. To list available zones, run `ibmcloud ks locations`.
@@ -10228,6 +9909,7 @@ List available portable subnets in your IBM Cloud infrastructure account.
 ibmcloud ks subnets --provider PROVIDER [-l LOCATION ...] [--output OUTPUT] [-q] [--vpc-id ID] [--zone ZONE]
 ```
 
+
 #### Command options
 {: #subnets-options}
 
@@ -10240,9 +9922,6 @@ ibmcloud ks subnets --provider PROVIDER [-l LOCATION ...] [--output OUTPUT] [-q]
 
 `--provider`
 :    Filter the list for a specific infrastructure provider. Available options: classic, vpc-classic, vpc-gen2
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--vpc-id`
 :    Required for provider types `vpc-classic` and `vpc-gen2`: The ID of the VPC to list subnets for. To list VPC IDs, run `ibmcloud ks vpcs`.
@@ -10279,15 +9958,13 @@ List all the container platform versions that are available for IBM Cloud Kubern
 ibmcloud ks versions [--output OUTPUT] [-q] [--show-version VERSION]
 ```
 
+
 #### Command options
 {: #versions-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-version`
 :    Show only the versions for the specified container platform. Accepted values: `OpenShift`, `Kubernetes`
@@ -10322,6 +9999,7 @@ ibmcloud ks vlan help
 ```
 
 
+
 #### Examples
 {: #vlan-help-examples}
 
@@ -10344,15 +10022,13 @@ List available public and private VLANs for a zone.
 ibmcloud ks vlan ls --zone ZONE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #vlan-ls-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.
@@ -10380,15 +10056,13 @@ View the VLAN spanning status for your IBM Cloud classic infrastructure account.
 ibmcloud ks vlan spanning get [--output OUTPUT] [-q] [--region REGION]
 ```
 
+
 #### Command options
 {: #vlan-spanning-get-options}
 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region`
 :    Specify the region to target. If a region is not already targeted, this argument must be specified. To check if a region is targeted, run `ibmcloud target`.
@@ -10415,6 +10089,7 @@ Show help
 ```sh
 ibmcloud ks vlan spanning help
 ```
+
 
 
 #### Examples
@@ -10445,6 +10120,7 @@ Attach a Virtual Network Interface to a bare metal worker node or cluster.
 ibmcloud ks vni attach baremetal --vlan VLAN --vni VNI [--auto-delete] [--output OUTPUT] [-q] (--cluster-id ID | --worker WORKER)
 ```
 
+
 #### Command options
 {: #vni-attach-baremetal-options}
 
@@ -10457,9 +10133,6 @@ ibmcloud ks vni attach baremetal --vlan VLAN --vni VNI [--auto-delete] [--output
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--vlan`
 :    The VLAN ID for the bare metal node attachment. Must be unique for each VPC subnet. Multiple VNIs from the same subnet can reuse the VLAN ID. Valid range: 1-500.
@@ -10494,6 +10167,7 @@ ibmcloud ks vni attach help
 ```
 
 
+
 #### Examples
 {: #vni-attach-help-examples}
 
@@ -10516,6 +10190,7 @@ Attach a Virtual Network Interface to a virtual worker node.
 ibmcloud ks vni attach virtual --vni VNI --worker WORKER [--auto-delete] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #vni-attach-virtual-options}
 
@@ -10525,9 +10200,6 @@ ibmcloud ks vni attach virtual --vni VNI --worker WORKER [--auto-delete] [--outp
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--vni`
 :    The ID of the Virtual Network Interface to attach. You must specify VNIs without any current target resource. To list all the VNIs, run `ibmcloud is vnis`. To check if a specific VNI is already attached to a resource, check for the "Target" field in 'ibmcloud is vni <VNI_ID>.
@@ -10558,6 +10230,7 @@ Detach a Virtual Network Interface from a worker node or cluster.
 ibmcloud ks vni detach --vni VNI [-f] [--output OUTPUT] [-q] (--cluster-id ID | --worker WORKER)
 ```
 
+
 #### Command options
 {: #vni-detach-options}
 
@@ -10570,9 +10243,6 @@ ibmcloud ks vni detach --vni VNI [-f] [--output OUTPUT] [-q] (--cluster-id ID | 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--vni`
 :    The ID of the Virtual Network Interface to detach.
@@ -10604,6 +10274,7 @@ ibmcloud ks vni help
 ```
 
 
+
 #### Examples
 {: #vni-help-examples}
 
@@ -10626,6 +10297,7 @@ List Virtual Network Interfaces attached to a cluster or worker node.
 ibmcloud ks vni ls [--after AFTER] [--first FIRST] [--output OUTPUT] [-q] (--cluster-id ID | --worker WORKER)
 ```
 
+
 #### Command options
 {: #vni-ls-options}
 
@@ -10641,9 +10313,6 @@ ibmcloud ks vni ls [--after AFTER] [--first FIRST] [--output OUTPUT] [-q] (--clu
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    The ID of the worker node.
@@ -10678,6 +10347,7 @@ ibmcloud ks vpc help
 ```
 
 
+
 #### Examples
 {: #vpc-help-examples}
 
@@ -10700,6 +10370,7 @@ List all VPCs in the targeted resource group. If no resource group is targeted, 
 ibmcloud ks vpc ls [--output OUTPUT] [--provider PROVIDER] [-q]
 ```
 
+
 #### Command options
 {: #vpc-ls-options}
 
@@ -10709,9 +10380,6 @@ ibmcloud ks vpc ls [--output OUTPUT] [--provider PROVIDER] [-q]
 
 `--provider`
 :    The VPC infrastructure provider type. The only supported value is `vpc-gen2`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -10736,6 +10404,7 @@ Disable outbound traffic protection for a Secure By Default VPC cluster.
 ibmcloud ks vpc outbound-traffic-protection disable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #vpc-outbound-traffic-protection-disable-options}
 
@@ -10745,9 +10414,6 @@ ibmcloud ks vpc outbound-traffic-protection disable --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -10772,6 +10438,7 @@ Enable outbound traffic protection for a Secure By Default VPC cluster.
 ibmcloud ks vpc outbound-traffic-protection enable --cluster CLUSTER [-f] [-q]
 ```
 
+
 #### Command options
 {: #vpc-outbound-traffic-protection-enable-options}
 
@@ -10781,9 +10448,6 @@ ibmcloud ks vpc outbound-traffic-protection enable --cluster CLUSTER [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -10809,6 +10473,7 @@ ibmcloud ks vpc outbound-traffic-protection help
 ```
 
 
+
 #### Examples
 {: #vpc-outbound-traffic-protection-help-examples}
 
@@ -10831,6 +10496,7 @@ Enable Secure By Default VPC Networking for a VPC cluster using legacy Security 
 ibmcloud ks vpc secure-by-default enable --cluster CLUSTER [--disable-outbound-traffic-protection] [-f] [-q]
 ```
 
+
 #### Command options
 {: #vpc-secure-by-default-enable-options}
 
@@ -10843,9 +10509,6 @@ ibmcloud ks vpc secure-by-default enable --cluster CLUSTER [--disable-outbound-t
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -10869,6 +10532,7 @@ Show help
 ```sh
 ibmcloud ks vpc secure-by-default help
 ```
+
 
 
 #### Examples
@@ -10899,6 +10563,7 @@ Register a webhook in a cluster.
 ibmcloud ks webhook-create --cluster CLUSTER --type TYPE --url URL [--level LEVEL] [-q]
 ```
 
+
 #### Command options
 {: #webhook-create-options}
 
@@ -10908,9 +10573,6 @@ ibmcloud ks webhook-create --cluster CLUSTER --type TYPE --url URL [--level LEVE
 
 `--level`
 :    Set the notification level. Accepted values are `Normal` or `Warning`. The default is `Warning`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--type`
 :    The type of webhook that you want to use. Currently `slack` is supported.
@@ -10947,6 +10609,7 @@ View the details of a worker node.
 ibmcloud ks worker get --cluster CLUSTER --worker WORKER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #worker-get-options}
 
@@ -10956,9 +10619,6 @@ ibmcloud ks worker get --cluster CLUSTER --worker WORKER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    Specify the worker ID. To list available workers, run `ibmcloud ks workers`.
@@ -10987,6 +10647,7 @@ ibmcloud ks worker help
 ```
 
 
+
 #### Examples
 {: #worker-help-examples}
 
@@ -11009,6 +10670,7 @@ List all worker nodes in a cluster.
 ibmcloud ks worker ls --cluster CLUSTER [--output OUTPUT] [-q] [--show-delete-reason] [--show-deleted] [--show-pools] [--worker-pool POOL]
 ```
 
+
 #### Command options
 {: #worker-ls-options}
 
@@ -11021,9 +10683,6 @@ ibmcloud ks worker ls --cluster CLUSTER [--output OUTPUT] [-q] [--show-delete-re
 
 `-p`, `--worker-pool`
 :    Show only worker nodes that belong to the worker pool you specify.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--show-delete-reason`
 :    Show the reason for worker node deletion.
@@ -11057,6 +10716,7 @@ Restart a worker node.
 ibmcloud ks worker reboot --cluster CLUSTER (--worker WORKER ...) [-f] [--hard] [-q] [--skip-master-health]
 ```
 
+
 #### Command options
 {: #worker-reboot-options}
 
@@ -11069,9 +10729,6 @@ ibmcloud ks worker reboot --cluster CLUSTER (--worker WORKER ...) [-f] [--hard] 
 
 `--hard`
 :    Force a hard restart of a worker node by cutting off power to the worker node. Use this option if the worker node is unresponsive or the worker node has a Docker hang.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--skip-master-health`
 :    Skips checking of master health before initiating action.
@@ -11102,15 +10759,13 @@ Delete the data, reimage, and reinstall Kubernetes with the latest patch version
 ibmcloud ks worker reload (--worker WORKER ...) [-f] [-q] [--skip-master-health]
 ```
 
+
 #### Command options
 {: #worker-reload-options}
 
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--skip-master-health`
 :    Skips checking of master health before initiating action.
@@ -11141,6 +10796,7 @@ Delete a worker node and replace it with a new worker node in the same worker po
 ibmcloud ks worker replace --cluster CLUSTER --worker WORKER [-f] [-q] [--update]
 ```
 
+
 #### Command options
 {: #worker-replace-options}
 
@@ -11150,9 +10806,6 @@ ibmcloud ks worker replace --cluster CLUSTER --worker WORKER [-f] [-q] [--update
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--update`
 :    Update the worker node to the same major and minor version of the master and the latest patch. Also updates the operating system if the worker pool operating system has been updated.
@@ -11183,6 +10836,7 @@ Remove a worker node from a cluster.
 ibmcloud ks worker rm --cluster CLUSTER (--worker WORKER ...) [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-rm-options}
 
@@ -11192,9 +10846,6 @@ ibmcloud ks worker rm --cluster CLUSTER (--worker WORKER ...) [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    Specify one or more worker IDs.
@@ -11222,6 +10873,7 @@ Update one or more worker nodes in a classic cluster to a new Kubernetes version
 ibmcloud ks worker update --cluster CLUSTER (--worker WORKER ...) [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-update-options}
 
@@ -11231,9 +10883,6 @@ ibmcloud ks worker update --cluster CLUSTER (--worker WORKER ...) [-f] [-q]
 
 `-f`
 :    Force the command to run without user prompts.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `-w`, `--worker`
 :    Specify one or more worker IDs.
@@ -11267,6 +10916,7 @@ Add a worker pool to a classic cluster. No worker nodes are created until zones 
 ibmcloud ks worker-pool create classic --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--disable-disk-encrypt] [--entitlement ENTITLEMENT] [--hardware HARDWARE] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-create-classic-options}
 
@@ -11297,9 +10947,6 @@ ibmcloud ks worker-pool create classic --cluster CLUSTER --flavor FLAVOR --name 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--size-per-zone`
 :    Specify the desired number of workers per zone in this worker pool.
@@ -11332,6 +10979,7 @@ ibmcloud ks worker-pool create help
 ```
 
 
+
 #### Examples
 {: #worker-pool-create-help-examples}
 
@@ -11353,6 +11001,7 @@ Add a worker pool to an IBM Cloud Satellite cluster. No worker nodes are created
 ```sh
 ibmcloud ks worker-pool create satellite --cluster CLUSTER (--host-label LABEL ...) --name NAME --size-per-zone SIZE --zone ZONE [--entitlement ENTITLEMENT] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q]
 ```
+
 
 #### Command options
 {: #worker-pool-create-satellite-options}
@@ -11378,9 +11027,6 @@ ibmcloud ks worker-pool create satellite --cluster CLUSTER (--host-label LABEL .
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--size-per-zone`
 :    Specify the desired number of workers per zone in this worker pool.
@@ -11416,6 +11062,7 @@ Add a worker pool to a VPC Gen 1 cluster. No worker nodes are created until zone
 ibmcloud ks worker-pool create vpc-classic --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--entitlement ENTITLEMENT] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q] [--vpc-id ID]
 ```
 
+
 #### Command options
 {: #worker-pool-create-vpc-classic-options}
 
@@ -11440,9 +11087,6 @@ ibmcloud ks worker-pool create vpc-classic --cluster CLUSTER --flavor FLAVOR --n
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--size-per-zone`
 :    Specify the desired number of workers per zone in this worker pool.
@@ -11476,6 +11120,7 @@ Add a worker pool to a VPC Gen 2 cluster. No worker nodes are created until zone
 ```sh
 ibmcloud ks worker-pool create vpc-gen2 --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--crk CRK] [--disable-disk-encrypt] [--entitlement ENTITLEMENT] [--kms-account-id ID] [--kms-instance INSTANCE] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q] [--secondary-storage STORAGE] [--security-group GROUP ...] [--vpc-id ID]
 ```
+
 
 #### Command options
 {: #worker-pool-create-vpc-gen2-options}
@@ -11513,9 +11158,6 @@ ibmcloud ks worker-pool create vpc-gen2 --cluster CLUSTER --flavor FLAVOR --name
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--secondary-storage`
 :    The secondary storage option for the flavor. To view the secondary storage options that are available for a flavor, run `ibmcloud ks flavor get --provider vpc-gen2 --zone <zone name>`.
@@ -11556,6 +11198,7 @@ List the details of a worker pool.
 ibmcloud ks worker-pool get --cluster CLUSTER --worker-pool POOL [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-get-options}
 
@@ -11568,9 +11211,6 @@ ibmcloud ks worker-pool get --cluster CLUSTER --worker-pool POOL [--output OUTPU
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11596,6 +11236,7 @@ ibmcloud ks worker-pool help
 ```
 
 
+
 #### Examples
 {: #worker-pool-help-examples}
 
@@ -11617,6 +11258,7 @@ Show help
 ```sh
 ibmcloud ks worker-pool label help
 ```
+
 
 
 #### Examples
@@ -11641,6 +11283,7 @@ Remove all custom Kubernetes labels from all worker nodes in a worker pool.
 ibmcloud ks worker-pool label rm --cluster CLUSTER --worker-pool POOL [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-label-rm-options}
 
@@ -11653,9 +11296,6 @@ ibmcloud ks worker-pool label rm --cluster CLUSTER --worker-pool POOL [-f] [-q]
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11680,6 +11320,7 @@ Set custom Kubernetes labels for all worker nodes in a worker pool.
 ibmcloud ks worker-pool label set --cluster CLUSTER (--label LABEL ...) --worker-pool POOL [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-label-set-options}
 
@@ -11695,9 +11336,6 @@ ibmcloud ks worker-pool label set --cluster CLUSTER (--label LABEL ...) --worker
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11722,6 +11360,7 @@ List all worker pools in a cluster.
 ibmcloud ks worker-pool ls --cluster CLUSTER [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-ls-options}
 
@@ -11731,9 +11370,6 @@ ibmcloud ks worker-pool ls --cluster CLUSTER [--output OUTPUT] [-q]
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11759,6 +11395,7 @@ ibmcloud ks worker-pool operating-system help
 ```
 
 
+
 #### Examples
 {: #worker-pool-operating-system-help-examples}
 
@@ -11781,6 +11418,7 @@ Set the operating system. After you set the operating system, you must update yo
 ibmcloud ks worker-pool operating-system set --cluster CLUSTER --operating-system SYSTEM --worker-pool POOL [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-operating-system-set-options}
 
@@ -11793,9 +11431,6 @@ ibmcloud ks worker-pool operating-system set --cluster CLUSTER --operating-syste
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11823,6 +11458,7 @@ Rebalance a worker pool in a cluster. Rebalancing adds and removes worker nodes 
 ibmcloud ks worker-pool rebalance --cluster CLUSTER --worker-pool POOL [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-rebalance-options}
 
@@ -11835,9 +11471,6 @@ ibmcloud ks worker-pool rebalance --cluster CLUSTER --worker-pool POOL [-f] [-q]
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11862,6 +11495,7 @@ Resize the worker pool to the number of workers per zone that you specify.
 ibmcloud ks worker-pool resize --cluster CLUSTER --size-per-zone SIZE --worker-pool POOL [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-resize-options}
 
@@ -11871,9 +11505,6 @@ ibmcloud ks worker-pool resize --cluster CLUSTER --size-per-zone SIZE --worker-p
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--size-per-zone`
 :    Specify the desired number of workers per zone in this worker pool.
@@ -11901,6 +11532,7 @@ Remove a worker pool from a cluster.
 ibmcloud ks worker-pool rm --cluster CLUSTER --worker-pool POOL [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-rm-options}
 
@@ -11913,9 +11545,6 @@ ibmcloud ks worker-pool rm --cluster CLUSTER --worker-pool POOL [-f] [-q]
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -11941,6 +11570,7 @@ ibmcloud ks worker-pool taint help
 ```
 
 
+
 #### Examples
 {: #worker-pool-taint-help-examples}
 
@@ -11963,6 +11593,7 @@ Remove all Kubernetes taints from all worker nodes in a worker pool.
 ibmcloud ks worker-pool taint rm --cluster CLUSTER --worker-pool POOL [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-taint-rm-options}
 
@@ -11975,9 +11606,6 @@ ibmcloud ks worker-pool taint rm --cluster CLUSTER --worker-pool POOL [-f] [-q]
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -12002,6 +11630,7 @@ Set Kubernetes taints for all worker nodes in a worker pool. Taints prevent pods
 ibmcloud ks worker-pool taint set --cluster CLUSTER (--taint TAINT ...) --worker-pool POOL [-f] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-taint-set-options}
 
@@ -12014,9 +11643,6 @@ ibmcloud ks worker-pool taint set --cluster CLUSTER (--taint TAINT ...) --worker
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--taint`
 :    Sets taints on all the workers in the worker pool. Specify the Kubernetes taint in the format `key=value:effect`. The `key=value` is a pair such as `env=prod` that you use to manage the worker node taint and matching pod tolerations. The `effect` is a Kubernetes taint effect such as `NoSchedule` that describes how the taint works.
@@ -12044,6 +11670,7 @@ View the zones attached to a worker pool.
 ibmcloud ks worker-pool zones --cluster CLUSTER --worker-pool POOL [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #worker-pool-zones-options}
 
@@ -12056,9 +11683,6 @@ ibmcloud ks worker-pool zones --cluster CLUSTER --worker-pool POOL [--output OUT
 
 `-p`, `--worker-pool`
 :    Specify a worker pool.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 
 #### Examples
@@ -12089,6 +11713,7 @@ Add a zone to one or more worker pools in a classic cluster.
 ibmcloud ks zone add classic --cluster CLUSTER (--worker-pool POOL ...) --zone ZONE [--output OUTPUT] [--private-vlan VLAN] [-q] (--private-only | --public-vlan VLAN)
 ```
 
+
 #### Command options
 {: #zone-add-classic-options}
 
@@ -12110,9 +11735,6 @@ ibmcloud ks zone add classic --cluster CLUSTER (--worker-pool POOL ...) --zone Z
 
 `--public-vlan`
 :    Specify the ID of the public VLAN. To see available VLANs, run '.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.
@@ -12141,6 +11763,7 @@ ibmcloud ks zone add help
 ```
 
 
+
 #### Examples
 {: #zone-add-help-examples}
 
@@ -12163,6 +11786,7 @@ Add a zone to one or more worker pools in a Satellite cluster.
 ibmcloud ks zone add satellite --cluster CLUSTER (--worker-pool POOL ...) --zone ZONE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #zone-add-satellite-options}
 
@@ -12175,9 +11799,6 @@ ibmcloud ks zone add satellite --cluster CLUSTER (--worker-pool POOL ...) --zone
 
 `-p`, `--worker-pool`
 :    The name of the worker pool to modify. To specify multiple worker pools, use multiple flags, such as `-p pool1 -p pool2`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.
@@ -12205,6 +11826,7 @@ Add a zone to one or more worker pools in a VPC Gen 1 cluster.
 ibmcloud ks zone add vpc-classic --cluster CLUSTER --subnet-id ID --worker-pool POOL --zone ZONE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #zone-add-vpc-classic-options}
 
@@ -12214,9 +11836,6 @@ ibmcloud ks zone add vpc-classic --cluster CLUSTER --subnet-id ID --worker-pool 
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet-id`
 :    The VPC subnet to assign the cluster. To list available subnets, run `ibmcloud ks subnets --provider vpc-classic --vpc-id <vpc-id> --zone <vpc-zone>`.
@@ -12250,6 +11869,7 @@ Add a zone to one or more worker pools in a VPC Gen 2 cluster.
 ibmcloud ks zone add vpc-gen2 --cluster CLUSTER --subnet-id ID --worker-pool POOL --zone ZONE [--output OUTPUT] [-q]
 ```
 
+
 #### Command options
 {: #zone-add-vpc-gen2-options}
 
@@ -12259,9 +11879,6 @@ ibmcloud ks zone add vpc-gen2 --cluster CLUSTER --subnet-id ID --worker-pool POO
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--subnet-id`
 :    The VPC subnet to assign the cluster. To list available subnets, run `ibmcloud ks subnets --provider vpc-gen2 --vpc-id <vpc-id> --zone <vpc-zone>`.
@@ -12296,6 +11913,7 @@ ibmcloud ks zone help
 ```
 
 
+
 #### Examples
 {: #zone-help-examples}
 
@@ -12318,6 +11936,7 @@ List all availability zones in a region.
 ibmcloud ks zone ls --provider PROVIDER [-l LOCATION ...] [--output OUTPUT] [-q] [--region-only] [--show-flavors]
 ```
 
+
 #### Command options
 {: #zone-ls-options}
 
@@ -12330,9 +11949,6 @@ ibmcloud ks zone ls --provider PROVIDER [-l LOCATION ...] [--output OUTPUT] [-q]
 
 `--provider`
 :    Filter the list for a specific infrastructure provider. Available options: classic, vpc-classic, vpc-gen2, satellite
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--region-only`
 :    Show only regional data centers.
@@ -12363,6 +11979,7 @@ Set the network metadata in a specific zone for the given worker pools in a clas
 ibmcloud ks zone network-set --cluster CLUSTER --private-vlan VLAN (--worker-pool POOL ...) --zone ZONE [-f] [-q] (--private-only | --public-vlan VLAN)
 ```
 
+
 #### Command options
 {: #zone-network-set-options}
 
@@ -12384,9 +12001,6 @@ ibmcloud ks zone network-set --cluster CLUSTER --private-vlan VLAN (--worker-poo
 
 `--public-vlan`
 :    Specify the ID of the public VLAN. To see available VLANs, run '.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.
@@ -12419,6 +12033,7 @@ Remove a zone from one or more worker pools in a cluster.
 ibmcloud ks zone rm --cluster CLUSTER (--worker-pool POOL ...) --zone ZONE [-f] [-q]
 ```
 
+
 #### Command options
 {: #zone-rm-options}
 
@@ -12431,9 +12046,6 @@ ibmcloud ks zone rm --cluster CLUSTER (--worker-pool POOL ...) --zone ZONE [-f] 
 
 `-p`, `--worker-pool`
 :    The name of the worker pool to modify. To specify multiple worker pools, use multiple flags, such as `-p pool1 -p pool2`.
-
-`-q`
-:    Do not show the message of the day or update reminders.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-14"
 
 
 keywords: change log, version history, OpenShift AI
@@ -40,6 +40,7 @@ ibmcloud oc cluster addon versions
 
 | Add-on version | Supported OpenShift versions |
 |---|---|
+| `421` | `>=4.21.0 <4.23.0` |
 | `420` | `>=4.20.0 <4.22.0` |
 | `419` | `>=4.19.0 <4.22.0` |
 | `418` | `>=4.18.0 <4.20.0` |

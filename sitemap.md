@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-14"
 
 
 keywords: openshift
@@ -583,9 +583,23 @@ subcollection: openshift
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
 
-    * IBM Object CSI Driver cluster add-on patch updates.
+    * [14 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1426)
 
-    * OpenShift Virtualization cluster add-on patch updates.
+        * Cluster autoscaler cluster add-on patch updates.
+
+    * [12 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1226)
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
+
+    * [11 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1126)
+
+        * IBM Object CSI Driver cluster add-on patch updates.
+
+        * CLI version 1.0.907 is available.
+
+        * OpenShift Virtualization cluster add-on patch updates.
 
     * [10 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1026)
 
@@ -870,6 +884,8 @@ subcollection: openshift
         * CLI version 1.0.829 is available.
 
         * VPC Block CSI Driver cluster add-on patch updates.
+
+        * OpenShift Data Foundation cluster add-on patch updates.
 
     * [18 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1826)
 
@@ -7871,6 +7887,10 @@ subcollection: openshift
 
 [{{site.data.keyword.containerlong_notm}} CLI plug-in reference](/docs/openshift?topic=openshift-kubernetes-service-cli#kubernetes-service-cli)
 
+* [Global options](/docs/openshift?topic=openshift-kubernetes-service-cli#ks-cli-global-options)
+
+* [`ibmcloud ks help`](/docs/openshift?topic=openshift-kubernetes-service-cli#help-cli)
+
 * [Api commands](/docs/openshift?topic=openshift-kubernetes-service-cli#api-cli)
 
     * [`ibmcloud ks api`](/docs/openshift?topic=openshift-kubernetes-service-cli#api-cli)
@@ -8593,6 +8613,8 @@ subcollection: openshift
 
 [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog#cs_cli_changelog)
 
+* [Version v1.0.907](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01907)
+
 * [Version v1.0.905](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01905)
 
 * [Version v1.0.904](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01904)
@@ -9025,6 +9047,8 @@ subcollection: openshift
 
 * [Version 2.0.0](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-2.0.0)
 
+    * [14 December 2026, Version 2.0.0 - v200-24-0_388364591](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-24-0_388364591)
+
     * [09 November 2026, Version 2.0.0 - v200-23-0_383663343](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-23-0_383663343)
 
     * [05 November 2026, Version 2.0.0 - v200-22-0_380357599](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-22-0_380357599)
@@ -9060,6 +9084,8 @@ subcollection: openshift
     * [02 December 2025, Version 2.0.0 - v200-2_302959219](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-2_302959219)
 
 * [Version 1.2.4](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-1.2.4)
+
+    * [14 December 2026, Version 1.2.4 - v124-20-0_388383121](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v124-20-0_388383121)
 
     * [09 November 2026, Version 1.2.4 - v124-19-0_383663199](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v124-19-0_383663199)
 
@@ -9349,6 +9375,8 @@ subcollection: openshift
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
 
+    * [12 December 2026, Version 1.0 - v1.0.72_388064304](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1072_388064304)
+
     * [01 December 2026, Version 1.0 - v1.0.71_386093802](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1071_386093802)
 
     * [09 November 2026, Version 1.0 - v1.0.69_383028708](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1069_383028708)
@@ -9571,7 +9599,19 @@ subcollection: openshift
 
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-supported-versions)
 
+* [Version 4.22.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.22.0)
+
+    * [10 December 2026, Version 4.22.0 - 4.22.6](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4226)
+
+    * [07 November 2026, Version 4.22.0 - 4.22.5](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4225)
+
+    * [19 August 2026, Version 4.22.0 - 4.22.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4221)
+
 * [Version 4.21.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.21.0)
+
+    * [10 December 2026, Version 4.21.0 - 4.21.16](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42116)
+
+    * [07 November 2026, Version 4.21.0 - 4.21.15](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42115)
 
     * [22 October 2026, Version 4.21.0 - 4.21.14](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42114)
 
@@ -9590,6 +9630,10 @@ subcollection: openshift
     * [11 May 2026, Version 4.21.0 - 4.21.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4211)
 
 * [Version 4.20.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.20.0)
+
+    * [10 December 2026, Version 4.20.0 - 4.20.17](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42017)
+
+    * [07 November 2026, Version 4.20.0 - 4.20.16](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42016)
 
     * [22 October 2026, Version 4.20.0 - 4.20.15](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42015)
 
@@ -9612,6 +9656,10 @@ subcollection: openshift
     * [05 March 2026, Version 4.20.0 - 4.20.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4201)
 
 * [Version 4.19.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.19.0)
+
+    * [10 December 2026, Version 4.19.0 - 4.19.23](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41923)
+
+    * [07 November 2026, Version 4.19.0 - 4.19.22](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41922)
 
     * [22 October 2026, Version 4.19.0 - 4.19.21](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41921)
 
@@ -9638,6 +9686,10 @@ subcollection: openshift
     * [09 October 2025, Version 4.19.0 - 4.19.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4191)
 
 * [Version 4.18.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.18.0)
+
+    * [10 December 2026, Version 4.18.0 - 4.18.26](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41826)
+
+    * [07 November 2026, Version 4.18.0 - 4.18.25](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41825)
 
     * [22 October 2026, Version 4.18.0 - 4.18.24](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41824)
 
@@ -9668,6 +9720,10 @@ subcollection: openshift
     * [18 June 2025, Version 4.18.0 - 4.18.2](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4182)
 
 * [Version 4.17.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.17.0)
+
+    * [10 December 2026, Version 4.17.0 - 4.17.31](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41731)
+
+    * [07 November 2026, Version 4.17.0 - 4.17.30](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41730)
 
     * [22 October 2026, Version 4.17.0 - 4.17.29](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41729)
 
@@ -9700,6 +9756,8 @@ subcollection: openshift
     * [04 February 2025, Version 4.17.0 - 4.17.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4171)
 
 * [Version 4.16.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.16.0)
+
+    * [07 November 2026, Version 4.16.0 - 4.16.37](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41637)
 
     * [22 October 2026, Version 4.16.0 - 4.16.36](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41636)
 
@@ -10068,6 +10126,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [12 December 2026, Version 2.0 - v2.0.65_388064980](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2065_388064980)
 
     * [01 December 2026, Version 2.0 - v2.0.64_386093580](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2064_386093580)
 

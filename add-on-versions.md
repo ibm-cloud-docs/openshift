@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2022, 2026
-lastupdated: "2026-10-19"
+lastupdated: "2026-12-14"
 
 keywords: openshift, add-ons, cluster addon
 
@@ -45,8 +45,8 @@ OpenShift AI `419`
 OpenShift AI `420`
 :   Supported OpenShift versions: `>=4.20.0 <4.22.0`
 
-OpenShift Data Foundation `4.16.0`
-:   Supported OpenShift versions: `>=4.16.0 <4.18.0`
+OpenShift AI `421`
+:   Supported OpenShift versions: `>=4.21.0 <4.23.0`
 
 OpenShift Data Foundation `4.17.0`
 :   Supported OpenShift versions: `>=4.17.0 <4.19.0`
