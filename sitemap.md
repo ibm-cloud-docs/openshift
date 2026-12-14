@@ -587,6 +587,8 @@ subcollection: openshift
 
         * Cluster autoscaler cluster add-on patch updates.
 
+        * Openshift AI cluster add-on patch updates.
+
     * [12 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1226)
 
         * IBM Storage Operator cluster add-on patch updates.
@@ -9485,6 +9487,8 @@ subcollection: openshift
 
 * [Version 420](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-420)
 
+    * [14 December 2026, Version 420 - 420.0.7_389339316](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42007_389339316)
+
     * [10 November 2026, Version 420 - 420.0.5_383998933](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42005_383998933)
 
     * [28 October 2026, Version 420 - 420.0.5_380560911](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42005_380560911)
@@ -9498,6 +9502,8 @@ subcollection: openshift
     * [08 July 2026, Version 420 - 420.0.0_349689605](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42000_349689605)
 
 * [Version 419](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-419)
+
+    * [14 December 2026, Version 419 - 419.1.6_389339285](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41916_389339285)
 
     * [10 November 2026, Version 419 - 419.1.5_383999138](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41915_383999138)
 
@@ -9519,6 +9525,8 @@ subcollection: openshift
 
 * [Version 418](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-418)
 
+    * [14 December 2026, Version 418 - 418.1.8_389339069](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41818_389339069)
+
     * [10 November 2026, Version 418 - 418.1.7_383999661](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41817_383999661)
 
     * [28 October 2026, Version 418 - 418.1.6_380560874](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41816_380560874)
@@ -9538,6 +9546,8 @@ subcollection: openshift
     * [11 November 2025, Version 418 - v418.0.0_295927267](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-v41800_295927267)
 
 * [Version 417](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-417)
+
+    * [14 December 2026, Version 417 - 417.1.8_389289933](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41718_389289933)
 
     * [10 November 2026, Version 417 - 417.1.7_383998828](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41717_383998828)
 
@@ -10416,11 +10426,11 @@ subcollection: openshift
 * [Washington DC (`wdc`)](/docs/openshift?topic=openshift-classic-flavors#washington-dc-wdc)
 
 
-## Monitoring status best practices
-{: #sitemap_monitoring_status_best_practices}
+## Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows
+{: #sitemap_monitoring_status_and_maintenance_windows}
 
 
-[Monitoring status best practices](/docs/openshift?topic=openshift-best-practices#best-practices)
+[Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows](/docs/openshift?topic=openshift-best-practices#best-practices)
 
 * [Check for upcoming maintenance windows](/docs/openshift?topic=openshift-best-practices#monbp-checmaintwin)
 
