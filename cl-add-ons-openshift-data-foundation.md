@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-14"
 
 
 keywords: change log, version history, OpenShift Data Foundation
@@ -46,7 +46,6 @@ ibmcloud oc cluster addon versions
 | `4.19.0` | `>=4.19.0 <4.21.0` |
 | `4.18.0` | `>=4.18.0 <4.20.0` |
 | `4.17.0` | `>=4.17.0 <4.19.0` |
-| `4.16.0` | `>=4.16.0 <4.18.0` |
 {: caption="Supported OpenShift Data Foundation add-on versions" caption-side="bottom"}
 
 
@@ -54,8 +53,51 @@ Review the version history for OpenShift Data Foundation.
 {: shortdesc}
 
 
+## Version 4.22.0
+{: #cl-add-ons-openshift-data-foundation-4.22.0}
+
+
+### 10 December 2026, Version 4.22.0 - 4.22.6
+{: #cl-add-ons-openshift-data-foundation-4226}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
+- VA fixes 
+
+
+### 07 November 2026, Version 4.22.0 - 4.22.5
+{: #cl-add-ons-openshift-data-foundation-4225}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
+
+
+### 19 August 2026, Version 4.22.0 - 4.22.1
+{: #cl-add-ons-openshift-data-foundation-4221}
+
+- Updates Go to version `1.26.9`.
+- Initial release.
+
+
 ## Version 4.21.0
 {: #cl-add-ons-openshift-data-foundation-4.21.0}
+
+
+### 10 December 2026, Version 4.21.0 - 4.21.16
+{: #cl-add-ons-openshift-data-foundation-42116}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
+- VA fixes 
+
+
+### 07 November 2026, Version 4.21.0 - 4.21.15
+{: #cl-add-ons-openshift-data-foundation-42115}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
 
 
 ### 22 October 2026, Version 4.21.0 - 4.21.14
@@ -123,6 +165,22 @@ Review the version history for OpenShift Data Foundation.
 
 ## Version 4.20.0
 {: #cl-add-ons-openshift-data-foundation-4.20.0}
+
+
+### 10 December 2026, Version 4.20.0 - 4.20.17
+{: #cl-add-ons-openshift-data-foundation-42017}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
+- VA fixes 
+
+
+### 07 November 2026, Version 4.20.0 - 4.20.16
+{: #cl-add-ons-openshift-data-foundation-42016}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
 
 
 ### 22 October 2026, Version 4.20.0 - 4.20.15
@@ -206,6 +264,22 @@ Review the version history for OpenShift Data Foundation.
 
 ## Version 4.19.0
 {: #cl-add-ons-openshift-data-foundation-4.19.0}
+
+
+### 10 December 2026, Version 4.19.0 - 4.19.23
+{: #cl-add-ons-openshift-data-foundation-41923}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
+- VA fixes 
+
+
+### 07 November 2026, Version 4.19.0 - 4.19.22
+{: #cl-add-ons-openshift-data-foundation-41922}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
 
 
 ### 22 October 2026, Version 4.19.0 - 4.19.21
@@ -304,6 +378,22 @@ Review the version history for OpenShift Data Foundation.
 
 ## Version 4.18.0
 {: #cl-add-ons-openshift-data-foundation-4.18.0}
+
+
+### 10 December 2026, Version 4.18.0 - 4.18.26
+{: #cl-add-ons-openshift-data-foundation-41826}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
+- VA fixes 
+
+
+### 07 November 2026, Version 4.18.0 - 4.18.25
+{: #cl-add-ons-openshift-data-foundation-41825}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
 
 
 ### 22 October 2026, Version 4.18.0 - 4.18.24
@@ -417,6 +507,22 @@ Review the version history for OpenShift Data Foundation.
 
 ## Version 4.17.0
 {: #cl-add-ons-openshift-data-foundation-4.17.0}
+
+
+### 10 December 2026, Version 4.17.0 - 4.17.31
+{: #cl-add-ons-openshift-data-foundation-41731}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-11856](https://nvd.nist.gov/vuln/detail/cve-2026-11856){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-8458](https://nvd.nist.gov/vuln/detail/cve-2026-8458){: external}, [CVE-2026-8924](https://nvd.nist.gov/vuln/detail/cve-2026-8924){: external}, [CVE-2026-3784](https://nvd.nist.gov/vuln/detail/cve-2026-3784){: external}, [CVE-2026-5545](https://nvd.nist.gov/vuln/detail/cve-2026-5545){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, and [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}.
+- Updates Go to version `1.26.11`.
+- VA fixes 
+
+
+### 07 November 2026, Version 4.17.0 - 4.17.30
+{: #cl-add-ons-openshift-data-foundation-41730}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
 
 
 ### 22 October 2026, Version 4.17.0 - 4.17.29
@@ -536,6 +642,14 @@ Review the version history for OpenShift Data Foundation.
 
 ## Version 4.16.0
 {: #cl-add-ons-openshift-data-foundation-4.16.0}
+
+
+### 07 November 2026, Version 4.16.0 - 4.16.37
+{: #cl-add-ons-openshift-data-foundation-41637}
+
+- Resolves the following CVEs: [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}, [CVE-2026-116585](https://nvd.nist.gov/vuln/detail/cve-2026-116585){: external}, and [CVE-2026-116586](https://nvd.nist.gov/vuln/detail/cve-2026-116586){: external}.
+- Updates Go to version `1.26.10`.
+- VA fixes 
 
 
 ### 22 October 2026, Version 4.16.0 - 4.16.36
