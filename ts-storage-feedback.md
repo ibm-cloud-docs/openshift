@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift
+keywords: openshift, storage, support, feedback, file storage, block storage, cloud object storage, portworx
 
 subcollection: openshift
 
@@ -23,7 +23,7 @@ content-type: troubleshoot
 {: #getting_help_storage}
 {: support}
 
-Troubleshoot feedback and issues related to storage in your cluster.
+Find support options, open support cases, and provide feedback for persistent storage issues in your {{site.data.keyword.cloud_notm}} cluster.
 {: shortdesc}
 
 If you still experience issues with persistent storage in your cluster, review the following options to receive further support or ask questions.

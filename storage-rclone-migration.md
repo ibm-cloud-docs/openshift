@@ -1,16 +1,16 @@
 ---
 
 copyright: 
-  years: 2024, 2025
-lastupdated: "2025-12-03"
+  years: 2024, 2026
+lastupdated: "2026-12-15"
 
 
-keywords: openshift, rclone, migrate
+keywords: openshift, rclone, migrate, cloud object storage, cos migration, cross account migration, object storage transfer, backup cos
 
 subcollection: openshift
 
 content-type: tutorial
-services: containers, cloud-object-storage 
+services: containers, cloud-object-storage
 account-plan: paid
 completion-time: 2h
 
@@ -28,7 +28,8 @@ completion-time: 2h
 
 [Classic infrastructure]{: tag-classic-inf} [Virtual Private Cloud]{: tag-vpc}
 
-In this tutorial, you'll migrate a COS app and data from an {{site.data.keyword.containerlong_notm}} cluster in one account, to a {{site.data.keyword.openshiftlong_notm}} cluster in a separate account.
+Learn how to migrate your Cloud Object Storage apps and bucket data between separate IBM Cloud accounts and clusters by using Rclone in this tutorial.
+{: shortdesc}
 
 
 ## Prerequisites

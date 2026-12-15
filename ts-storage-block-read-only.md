@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift
+keywords: openshift, storage, block storage, read-only volume, mountvolume setup failed, persistent volume claim, crashloopbackoff
 
 subcollection: openshift
 
@@ -22,7 +22,7 @@ content-type: troubleshoot
 # Why does block storage change to read-only?
 {: #readonly_block}
 
-Troubleshoot block storage volumes that become read-only.
+Troubleshoot and resolve MountVolume read-only errors when block storage volumes change to read-only mode after a network interruption in your cluster.
 {: shortdesc}
 
 
