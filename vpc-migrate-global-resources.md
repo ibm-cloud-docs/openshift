@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-15"
 
 keywords: openshift, classic, vpc, migrate, global resources, IAM policies, add-ons, clusterMigrationStatus
 
@@ -40,6 +40,28 @@ The migration service runs the following sub-operations automatically after clus
 | **Global resources migration** | Migrates the NodeLocal DNS Cache ConfigMap, the CoreDNS and DNS Operator configuration, the Kubernetes Metrics Server ConfigMap, the Ingress controller configuration, and MTU settings. |
 {: caption="Automatic migration sub-operations" caption-side="bottom"}
 
+
+
+
+**Ingress Controllers (OpenShift clusters only)**: The migration service migrates the Ingress Controllers that you created in the Classic cluster to the VPC cluster only if they use an {{site.data.keyword.cloud_notm}}-managed domain in the format `<cluster_name>-<globally_unique_account_HASH>-0000.<region>.containers.appdomain.cloud`. Ingress Controllers that use a custom domain are not migrated. After you switch your custom domains from the Classic cluster to the VPC cluster, you must create a custom Ingress Controller in the VPC cluster. For more information, see [Migrate custom domain Ingress Controllers](#vpc-migrate-global-custom-ingress).
+
+
+
+## Migrate custom domain Ingress Controllers
+{: #vpc-migrate-global-custom-ingress}
+
+Ingress Controllers that use a custom domain are not migrated automatically. Re-create each of these Ingress Controllers in the VPC cluster after you switch your custom domains from the Classic cluster to the VPC cluster.
+
+1. List the Ingress Controllers in the Classic cluster. Note the configuration or YAML of each Ingress Controller that uses a custom domain.
+
+   ```sh
+   oc get ingresscontroller -n openshift-ingress-operator
+   ```
+   {: pre}
+
+2. In the VPC cluster, create a custom Ingress Controller with the custom domain in the `openshift-ingress-operator` namespace. Base the configuration on the YAML of the corresponding Ingress Controller in the Classic cluster.
+
+3. Associate the hostname of the new Ingress Controller with your custom domain. For steps on creating and setting up a domain, see [Setting up a domain for your cluster](/docs/openshift?topic=openshift-ingress-domains).
 
 
 ## Monitor migration status

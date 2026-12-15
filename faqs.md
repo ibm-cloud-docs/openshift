@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-15"
 
 
 keywords: openshift, ocp, compliance, security standards, faq, openshift pricing, ocp pricing, openshift charges, ocp charges, openshift price, ocp price, openshift billing, ocp billing, openshift costs, ocp costs
@@ -602,6 +602,48 @@ If the workers are already stuck, complete the following steps.
     oc patch mutatingwebhookconfiguration mutating-webhook-configuration --type='json' -p='[{"op":"replace","path":"/webhooks/0/failurePolicy","value":"Fail"}]'
     ```
     {: pre}
+
+## Why can't I create pods after I upgrade the OpenShift sandboxed containers operator to version 1.14?
+{: #conf-cont-114-webhook-policy}
+
+Operator version 1.14 expects an OVN-Kubernetes network and blocks the webhook traffic on Calico clusters, which is the default for {{site.data.keyword.openshiftlong_notm}}. After the upgrade, every pod create fails with an error similar to the following.
+
+```sh
+Error from server (InternalError): Internal error occurred: failed calling webhook "mwebhook.peerpods.io": failed to call webhook: Post "https://peer-pods-webhook-svc.openshift-sandboxed-containers-operator.svc:443/mutate-v1-pod?timeout=10s": http: server gave HTTP response to HTTPS client
+```
+{: screen}
+
+To fix the problem on a Calico cluster, allow the `kube-system` namespace to reach the webhook. Apply the following network policy. It takes effect immediately, and the operator doesn't remove it. If your cluster still runs operator version 1.13.1 or earlier, apply it before you upgrade.
+
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: peer-pods-webhook-allow-apiserver-kube-system
+  namespace: openshift-sandboxed-containers-operator
+spec:
+  podSelector:
+    matchLabels:
+      app: peer-pods-webhook
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: kube-system
+    ports:
+    - protocol: TCP
+      port: 9443
+```
+{: codeblock}
+
+Save the policy as `webhook-policy.yaml`, apply it with `oc apply -f webhook-policy.yaml`, and verify with `oc run webhook-test --image=registry.access.redhat.com/ubi9/ubi-minimal -n default --dry-run=server`. The output is `pod/webhook-test created (server dry run)`.
+
+Peer pods that were running during the upgrade lose their connection to the pod VM. Delete them and create them again.
+
+IBM is working with Red Hat to support more than one network plugin in the operator.
+
 
 ## How much do confidential containers cost?
 {: #conf-cont-cost}
