@@ -30,6 +30,7 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 {: #openshift-dec26}
 
 
+
 ### 15 December 2026
 {: #openshift-dec1526}
 {: release-note}
