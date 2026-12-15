@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-15"
 
 
 keywords: planning, storage, cluster, container storage, cloud storage, kubernetes service, openshift
@@ -82,7 +82,7 @@ Use the following table to quickly compare all available storage options and fin
 | --- | --- | --- | --- | --- | --- | --- |
 | {{site.data.keyword.filestorage_short}} | Classic | No | RWX, ROX, RWO | At rest | Shared file access in a single zone | [Set up {{site.data.keyword.filestorage_short}}](/docs/openshift?topic=openshift-file_storage) |
 | {{site.data.keyword.blockstorageshort}} | Classic | No | RWO | At rest | High-performance single-pod workloads in a single zone | [Set up {{site.data.keyword.blockstorageshort}}](/docs/openshift?topic=openshift-block_storage) |
-| {{site.data.keyword.filestorage_vpc_short}} | VPC | No (dp2 profile); Yes (RFS profile, Beta) | RWX, RWO | At rest (default); customer-managed at rest and in transit available | Shared file access, stateful workloads requiring RWX | [Set up {{site.data.keyword.filestorage_vpc_short}}](/docs/openshift?topic=openshift-storage-file-vpc-install) |
+| {{site.data.keyword.filestorage_vpc_short}} | VPC | No (dp2 profile); Yes (RFS profile) | RWX, RWO | At rest (default); customer-managed at rest and in transit available | Shared file access, stateful workloads requiring RWX | [Set up {{site.data.keyword.filestorage_vpc_short}}](/docs/openshift?topic=openshift-storage-file-vpc-install) |
 | {{site.data.keyword.block_storage_is_short}} | VPC | No | RWO | At rest (default); customer-managed at rest available | Databases, high-performance single-pod workloads | [Set up {{site.data.keyword.block_storage_is_short}}](/docs/openshift?topic=openshift-vpc-block) |
 | {{site.data.keyword.cos_full_notm}} | Classic, VPC, Satellite | Yes | RWX, ROX | In transit and at rest | Geographically distributed data, backups, static content | [Set up {{site.data.keyword.cos_full_notm}}](/docs/openshift?topic=openshift-storage-cos-understand) |
 | Portworx | Classic, VPC, Satellite | Yes | RWX, RWO | At rest and in transit (BYOK supported) | Stateful apps, databases, multizone clusters | [Set up Portworx](/docs/openshift?topic=openshift-storage_portworx_about) |
@@ -99,7 +99,7 @@ Use the following table to quickly compare all available storage options and fin
 
 Use the following guidance to narrow down your options based on your workload requirements.
 
-- **If you need shared file access across multiple pods or worker nodes,** use {{site.data.keyword.filestorage_vpc_short}} (VPC) or {{site.data.keyword.filestorage_short}} (Classic). Both support ReadWriteMany (RWX) access mode. For VPC workloads that need cross-zone resiliency, you can use the regional file share (RFS) profile, which is available in Beta for allowlisted accounts only. For more information about RFS performance tiers and capacity limits, see [Regional file shares overview](/docs/vpc?topic=vpc-file-storage-vpc-about#regional-file-storage-overview).
+- **If you need shared file access across multiple pods or worker nodes,** use {{site.data.keyword.filestorage_vpc_short}} (VPC) or {{site.data.keyword.filestorage_short}} (Classic). Both support ReadWriteMany (RWX) access mode. For VPC workloads that need cross-zone resiliency, you can use the regional file share (RFS) profile. For more information about RFS performance tiers and capacity limits, see [Regional file shares overview](/docs/vpc?topic=vpc-file-storage-vpc-about#regional-file-storage-overview).
 - **If you need dedicated, high-performance storage for a single pod** such as a self-managed database, use {{site.data.keyword.block_storage_is_short}} (VPC) or {{site.data.keyword.blockstorageshort}} (Classic). Block storage provides predictable IOPS and strong consistency, but is limited to ReadWriteOnce (RWO).
 - **If you need to store large amounts of unstructured or semi-structured data** such as backups, media files, or static web content, use {{site.data.keyword.cos_full_notm}}. It scales automatically, is accessible across zones and regions, and supports both a file system mount and REST API access.
 - **If you need persistent, highly available storage across multiple zones for stateful Kubernetes apps,** use Portworx or OpenShift Data Foundation. Both support multizone replication and all three Kubernetes access modes. OpenShift Data Foundation is available on OpenShift clusters only.
@@ -193,7 +193,7 @@ If you have a single zone cluster, you can choose between the following options 
 | Performance | Predictable due to assigned IOPS and size. IOPS are shared between pods that concurrently access the same volume. |
 | Consistency | Strong |
 | Durability | High |
-| Resiliency | Medium for the dp2 profile (zone-specific). High for the RFS profile (cross-zone), which is available in Beta for allowlisted accounts only. |
+| Resiliency | Medium for the dp2 profile (zone-specific). High for the RFS profile (cross-zone). |
 | Availability | Medium as specific to a data center. |
 | Scalability | Difficult to extend beyond the data center. You can't change an existing storage tier. |
 | Encryption | IBM-managed encryption at rest by default. Also supports [customer-managed encryption at rest](/docs/openshift?topic=openshift-storage-file-vpc-apps#storage-file-kms) and [encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit). |

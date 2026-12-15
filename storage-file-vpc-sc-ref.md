@@ -24,8 +24,7 @@ The available storage classes correspond to the predefined {{site.data.keyword.f
 - All classes are elastic network interface (ENI) enabled.
 - All classes support cross-zone mounting.
 
-Second-generation regional file share (`rfs`) storage classes are available in Beta for allowlisted account only. For more information, see [Regional file shares overview](/docs/vpc?topic=vpc-file-storage-vpc-about#regional-file-storage-overview). Second-generation regional file shares offer more flexibility for specifying capacity and performance along with regional availability. Encryption in transit for regional file share is not supported by the VPC File CSI Driver add-on.
-{: beta}
+Second-generation regional file share (`rfs`) storage classes offer more flexibility for specifying capacity and performance along with regional availability. For more information, see [Regional file shares overview](/docs/vpc?topic=vpc-file-storage-vpc-about#regional-file-storage-overview).
 
 Regional file share classes can be a better choice for workloads that prioritize durability, availability, or symmetric access across zones over low latency.
 - Volume size can range between 1 GiB to 32,000 GiB.
@@ -34,9 +33,9 @@ Regional file share classes can be a better choice for workloads that prioritize
 
 | Name | Description | Generation |
 | --- | --- | --- |
-| ibmc-vpc-file-regional | Regional availability, `Delete` reclaim policy, and `Immediate` binding | Second generation (Beta)| 
-| ibmc-vpc-file-regional-max-bandwidth | Regional availability, `Delete` reclaim policy, and `Immediate` binding | Second generation  (Beta)| 
-| ibmc-vpc-file-regional-max-bandwidth-sds | Regional availability, `Delete` reclaim policy, and `WaitForFirstConsumer` biding | Second generation  (Beta)|
+| ibmc-vpc-file-regional | Regional availability, `Delete` reclaim policy, and `Immediate` binding | Second generation |
+| ibmc-vpc-file-regional-max-bandwidth | Regional availability, `Delete` reclaim policy, and `Immediate` binding | Second generation |
+| ibmc-vpc-file-regional-max-bandwidth-sds | Regional availability, `Delete` reclaim policy, and `WaitForFirstConsumer` binding | Second generation |
 | ibmc-vpc-file-1000-iops | 1000 IOPs and `Immediate` binding. | First generation | 
 | ibmc-vpc-file-3000-iops | 3000 IOPs and `Immediate` binding. | First generation | 
 | ibmc-vpc-file-500-iops | 500 IOPs `Immediate` binding | First generation | 
