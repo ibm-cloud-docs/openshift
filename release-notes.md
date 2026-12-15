@@ -29,6 +29,16 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 ## December 2026
 {: #openshift-dec26}
 
+
+### 15 December 2026
+{: #openshift-dec1526}
+{: release-note}
+
+Openshift AI cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai).
+
+
+
 ### 14 December 2026
 {: #openshift-dec1426}
 {: release-note}

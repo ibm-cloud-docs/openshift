@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-15"
 
 
 keywords: change log, version history, OpenShift AI
@@ -50,6 +50,20 @@ ibmcloud oc cluster addon versions
 
 Review the version history for OpenShift AI.
 {: shortdesc}
+
+
+## Version 421
+{: #cl-add-ons-openshift-ai-421}
+
+
+### 15 December 2026, Version 421 - 421.0.0_TBD
+{: #cl-add-ons-openshift-ai-42100_TBD}
+
+- Updates Go to version `1.27.4`.
+- Installs Red Hat `openshift-ai` operator version `3.5.4`.
+- Optionally installs NFD operator based on latest version available for channel `stable`.
+- Optionally installs NVIDIA GPU operator based on latest version available for channel `stable`.
+- Optionally installs Pipeline operator based on latest version available for channel `latest`.
 
 
 ## Version 420

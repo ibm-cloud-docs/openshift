@@ -583,6 +583,10 @@ subcollection: openshift
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
 
+    * [15 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1526)
+
+        * Openshift AI cluster add-on patch updates.
+
     * [14 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1426)
 
         * Cluster autoscaler cluster add-on patch updates.
@@ -9504,6 +9508,10 @@ subcollection: openshift
 [OpenShift AI add-on version change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai)
 
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-supported-versions)
+
+* [Version 421](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-421)
+
+    * [15 December 2026, Version 421 - 421.0.0_TBD](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42100_TBD)
 
 * [Version 420](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-420)
 
