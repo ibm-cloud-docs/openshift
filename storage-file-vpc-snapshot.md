@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-04-15"
+lastupdated: "2026-12-15"
 
 
 keywords: openshift, containers, file storage for vpc, snapshots, create snapshot
@@ -26,8 +26,6 @@ subcollection: openshift
 For more information about {{site.data.keyword.filestorage_vpc_short}}, see [About {{site.data.keyword.filestorage_vpc_short}}](/docs/vpc?topic=vpc-file-storage-vpc-about).
 
 
-Snapshots support for the {{site.data.keyword.filestorage_vpc_short}} add-on is currently in Beta.
-{: beta}
 
 If the PVC (file share) is deleted, then all the corresponding snapshots owned by the file share are deleted. In this case CSI volume snapshots remain, but the backend snapshots in VPC will not exists. Therefore, you must delete volumes by using `oc delete vs <snapshot-name>`.
 {: note}

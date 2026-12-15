@@ -3492,7 +3492,11 @@ subcollection: openshift
 
 * [Setting the trusted profile for a cluster or resource group](/docs/openshift?topic=openshift-configure-trusted-profile&interface=api#tp-set-cluster-rg)
 
-* [Limitations and considerations](/docs/openshift?topic=openshift-configure-trusted-profile&interface=api#tp-limitations)
+    * [Setting a trusted profile in the console](/docs/openshift?topic=openshift-configure-trusted-profile&interface=ui#tp-set-ui)
+
+    * [Setting a trusted profile from the CLI](/docs/openshift?topic=openshift-configure-trusted-profile&interface=cli#tp-set-cli)
+
+* [Limitations and considerations](/docs/openshift?topic=openshift-configure-trusted-profile&interface=cli#tp-limitations)
 
 [Understanding Classic infrastructure credentials](/docs/openshift?topic=openshift-classic-credentials#classic-credentials)
 
@@ -6882,9 +6886,13 @@ subcollection: openshift
 
 * [Enabling Telemetry](/docs/openshift?topic=openshift-telemetry#telemetry_enable)
 
-* [Disabling Telemetry](/docs/openshift?topic=openshift-telemetry#oc_disable_telemetry_reports)
+    * [Enabling Telemetry during cluster creation in the console](/docs/openshift?topic=openshift-telemetry&interface=ui#telemetry-enable-ui)
 
-* [Checking if Telemetry is enabled for a cluster](/docs/openshift?topic=openshift-telemetry#telemetry_check)
+    * [Enabling Telemetry for an existing cluster in the CLI](/docs/openshift?topic=openshift-telemetry&interface=cli#telemetry-enable-cli)
+
+* [Disabling Telemetry](/docs/openshift?topic=openshift-telemetry&interface=cli#oc_disable_telemetry_reports)
+
+* [Checking if Telemetry is enabled for a cluster](/docs/openshift?topic=openshift-telemetry&interface=cli#telemetry_check)
 
 [{{site.data.keyword.logs_full_notm}} events](/docs/openshift?topic=openshift-at_events_ref#at_events_ref)
 

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-15"
 
 
 keywords: telemetry, remote health, remote monitoring, cluster data, health data
@@ -23,25 +23,47 @@ Telemetry is a remote health monitoring feature that collects anonymized aggrega
 ## Enabling Telemetry
 {: #telemetry_enable}
 
-To enable Telemetry, update your pull secret by adding your OpenShift access token to allow remote health reporting. The exact steps to follow depend on your cluster version and when the cluster was created. If you are not sure if your cluster has Telemetry enabled already, see [Checking if Telemetry is enabled for a cluster](#telemetry_check).
+You can enable Telemetry during cluster creation in the {{site.data.keyword.cloud_notm}} console, or after cluster creation by updating the cluster pull secret in the CLI.
 
+### Enabling Telemetry during cluster creation in the console
+{: #telemetry-enable-ui}
+{: ui}
 
-**For version 4.13 or earlier, or version 4.14 clusters that were created before 29 Feb 2024**: If your cluster was created before 29 Feb 2024, [open a support ticket](/docs/openshift?topic=openshift-allowlist-request) and indicate that you want to enable Telemetry in your cluster. When the ticket is resolved, continue with the following steps. 
+When you create a cluster on VPC, Classic, or {{site.data.keyword.redhat_openshift_notm}} Virtualization Service (ROVS) infrastructure in the {{site.data.keyword.cloud_notm}} console, you can provide your Red Hat pull secret to enable Telemetry forwarding.
+
+1. Log in to the [{{site.data.keyword.redhat_openshift_notm}} console](https://console.redhat.com/openshift){: external}.
+2. Navigate to **Resources** > **Downloads** > **Tokens** > **Pull Secret** and download your pull secret as a JSON file or copy the pull secret content.
+3. In the [{{site.data.keyword.cloud_notm}} clusters console](https://cloud.ibm.com/kubernetes/clusters), click **Create cluster** and select **Red Hat OpenShift on IBM Cloud**.
+4. Configure your cluster infrastructure (VPC, Classic, or ROVS), location, and OpenShift version.
+5. In the **Telemetry** section (located below the OpenShift version selection), toggle on **Enable telemetry**.
+6. Upload your downloaded Red Hat pull secret JSON file, or paste the pull secret content into the field.
+7. Complete your cluster configuration and click **Create**.
+
+When you create a {{site.data.keyword.satelliteshort}} cluster, specifying your Red Hat pull secret in the Red Hat-managed licensing section also enables Telemetry insights in OpenShift Cluster Manager.
+{: note}
+
+### Enabling Telemetry for an existing cluster in the CLI
+{: #telemetry-enable-cli}
+{: cli}
+
+To enable Telemetry on an existing cluster, update your pull secret by adding your OpenShift access token to allow remote health reporting. The exact steps to follow depend on your cluster version and when the cluster was created. If you are not sure if your cluster has Telemetry enabled already, see [Checking if Telemetry is enabled for a cluster](#telemetry_check).
+
+**For version 4.13 or earlier, or version 4.14 clusters that were created before 29 Feb 2024**: If your cluster was created before 29 Feb 2024, [open a support ticket](/docs/openshift?topic=openshift-allowlist-request) and indicate that you want to enable Telemetry in your cluster. When the ticket is resolved, continue with the following steps.
 
 **For version 4.14 clusters created on or after 29 Feb 2024**: Continue with the following steps.
 
 1. Log in to the [{{site.data.keyword.redhat_openshift_notm}} console](https://console.redhat.com/openshift){: external}.
-1. Navigate to **Resources** > **Downloads** > **Tokens** > **Pull Secret** and download the pull secret as a JSON file. Save this file as `pull-secret-rh.json`.
+2. Navigate to **Resources** > **Downloads** > **Tokens** > **Pull Secret** and download the pull secret as a JSON file. Save this file as `pull-secret-rh.json`.
 
-1. [Access your cluster in the CLI](/docs/openshift?topic=openshift-access_cluster).
+3. [Access your cluster in the CLI](/docs/openshift?topic=openshift-access_cluster).
 
-1. Get your current cluster pull secret and save it to a JSON file named `pull-secret-original.json`.
+4. Get your current cluster pull secret and save it to a JSON file named `pull-secret-original.json`.
     ```sh
     oc get secrets pull-secret -n openshift-config -o template='{{index .data ".dockerconfigjson"}}' | base64 -d > pull-secret-original.json
     ```
     {: pre}
 
-1. Merge the Red Hat pull secret (`pull-secret-rh.json`) you downloaded in step 2 with the cluster pull secret (`pull-secret-original.json`) you retrieved in step 4. The merged file contains the `auths` entries from both files and is used in the next step. Run the following command to create a merged file named `pull-secret-merged.json`.
+5. Merge the Red Hat pull secret (`pull-secret-rh.json`) you downloaded in step 2 with the cluster pull secret (`pull-secret-original.json`) you retrieved in step 4. The merged file contains the `auths` entries from both files and is used in the next step. Run the following command to create a merged file named `pull-secret-merged.json`.
     ```sh
     jq -s '.[0] * .[1]' pull-secret-original.json pull-secret-rh.json > pull-secret-merged.json
     ```
@@ -50,14 +72,14 @@ To enable Telemetry, update your pull secret by adding your OpenShift access tok
     If `jq` is not installed, install it from [jq downloads](https://jqlang.org/download/){: external} before you run this command.
     {: note}
 
-1. Update the secret on your cluster with the merged pull secret.
+6. Update the secret on your cluster with the merged pull secret.
 
     ```sh
     oc set data secret/pull-secret -n openshift-config --from-file=.dockerconfigjson=./pull-secret-merged.json
     ```
     {: pre}
 
-1. Verify that the existing pull secret is updated. Look for the `auths` section that contains the access token.
+7. Verify that the existing pull secret is updated. Look for the `auths` section that contains the access token.
     ```sh
     oc get secret pull-secret -n openshift-config --output="jsonpath={.data.\.dockerconfigjson}" | base64 --decode
     ```
@@ -77,9 +99,9 @@ To enable Telemetry, update your pull secret by adding your OpenShift access tok
     ```
     {: codeblock}
 
-1. For classic infrastructure, [reload all worker nodes in your cluster](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-reload-cli). For VPC infrastructure, [replace all worker nodes in your cluster](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-replace-cli).
+8. For classic infrastructure, [reload all worker nodes in your cluster](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-reload-cli). For VPC infrastructure, [replace all worker nodes in your cluster](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-replace-cli).
 
-1. Open the [{{site.data.keyword.redhat_openshift_notm}} console](https://console.redhat.com/openshift){: external} and navigate to the **Clusters** page. Telemetry is enabled when your cluster type is `RHOIC`. Note that it might take a few minutes for the changes to reflect in the console. If you want to verify Telemetry enablement in the CLI, see [Checking if Telemetry is enabled for a cluster](#telemetry_check).
+9. Open the [{{site.data.keyword.redhat_openshift_notm}} console](https://console.redhat.com/openshift){: external} and navigate to the **Clusters** page. Telemetry is enabled when your cluster type is `RHOIC`. Note that it might take a few minutes for the changes to reflect in the console. If you want to verify Telemetry enablement in the CLI, see [Checking if Telemetry is enabled for a cluster](#telemetry_check).
 
 
 ## Disabling Telemetry

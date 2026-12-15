@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-15"
 
 
-keywords: kubernetes, openshift
+keywords: kubernetes, openshift, vpc, cluster creation, no vpc available, resource group, api key, console error, vpc permissions
 
 subcollection: openshift
 
@@ -23,7 +23,7 @@ content-type: troubleshoot
 {: #ts_no_vpc}
 {: support}
 
-Troubleshoot issues when your cluster does not have a VPC network configured.
+Troubleshoot and resolve the "No VPC is available" error when creating a VPC cluster in the console due to missing resource group API key permissions.
 {: shortdesc}
 
 **Infrastructure provider**: VPC

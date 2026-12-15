@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-10"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift
+keywords: openshift, storage, persistent volume claim, pvc, file storage, nfs, write permissions, mount pvc
 
 subcollection: openshift
 
@@ -25,8 +25,7 @@ content-type: troubleshoot
 
 [Classic infrastructure]{: tag-classic-inf}
 
-
-When you mount a PVC to your pod, you might experience errors when accessing or writing to the PVC.
+Troubleshoot and resolve errors when your containerized app cannot access or write to persistent volume claims (PVCs) backed by file storage.
 {: shortdesc}
 
 1. List the pods in your cluster and review the status of the pod.

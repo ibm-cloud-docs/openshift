@@ -2,10 +2,10 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift, essvc
+keywords: openshift, ingress, alb, essvc, secrets manager, crn mismatch, ingress status
 
 subcollection: openshift
 
@@ -24,7 +24,7 @@ content-type: troubleshoot
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [{{site.data.keyword.satelliteshort}}]{: tag-satellite}
 
-Troubleshoot Ingress ESSVC (Exposed Service Set Virtual Cluster) errors.
+Resolve Ingress ESSVC (Exposed Service Set Virtual Cluster) errors when secrets in multiple namespaces reference different Secrets Manager CRNs.
 {: shortdesc}
 
 

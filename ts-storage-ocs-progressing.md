@@ -2,20 +2,25 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift, storage
+keywords: openshift, storage, odf, ocs, openshift data foundation, noobaa, progressing status, storage cluster troubleshooting
 
 subcollection: openshift
 content-type: troubleshoot
 
 ---
 
+{{site.data.keyword.attribute-definition-list}}
+
 
 # Why is the status of my OpenShift Data Foundation storage cluster stuck at `Progressing`?
 {: #ocs-ts-error-progressing}
 {: support}
+
+Troubleshoot and resolve issues when your OpenShift Data Foundation storage cluster or NooBaa status is stuck in the Progressing state.
+{: shortdesc}
 
 
 When you run `oc describe noobaa` or `oc describe ocscluster <ocscluster_name>`, the status is stuck at `Progressing`.

@@ -1,10 +1,10 @@
 ---
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-15"
 
 
-keywords: load balancer, vpc, vpc load balancer, lb, persistent
+keywords: load balancer, vpc, vpc load balancer, lb, persistent, nlb, alb, vpc cluster, manage load balancer, move load balancer
 
 subcollection: openshift
 
@@ -15,27 +15,25 @@ subcollection: openshift
 # Managing VPC load balancers
 {: #vpclb_manage}
 
-Make changes to your existing VPC load balancers.
+Manage, configure, and persist VPC load balancers across cluster deletions or move persistent VPC load balancers between clusters in the same VPC.
 {: shortdesc}
 
-Do not rename any VPC NLBs or ALBs. Renaming a VPC load balancer creates an error for the Kubernetes `LoadBalancer` service, which might disrupt your workload. 
+Do not rename any VPC NLBs or ALBs. Renaming a VPC load balancer creates an error for the Kubernetes `LoadBalancer` service, which might disrupt your workload.
 {: important}
 
 ## Persistent VPC load balancers
 {: #vpc_lb_persist}
 
-By default, VPC load balancers are deleted when the cluster they are associated with is deleted. However, when you create a `LoadBalancer` service definition, you can make your load balancer persistent so that it remains available even after your cluster is deleted. A persistent VPC load balancer can be applied to a different cluster after its previous cluster is deleted. 
-{: shortdesc}
+By default, VPC load balancers are deleted when the cluster they are associated with is deleted. However, when you create a `LoadBalancer` service definition, you can make your load balancer persistent so that it remains available even after your cluster is deleted. A persistent VPC load balancer can be applied to a different cluster after its previous cluster is deleted.
 
-VPC load balancer names are formatted as `kube-<cluster_ID>-<kubernetes_lb_service_UID>` by default. When a cluster is deleted, this name format specifies the associated load balancers that are then also deleted. To make sure that your load balancer is not deleted when you delete a cluster, include the `service.kubernetes.io/ibm-load-balancer-cloud-provider-vpc-lb-name` annotation in your `LoadBalancer` service definition to give your load balancer a unique name. The load balancer name must be unique within your VPC, and can include only lowercase alphanumeric characters and hyphens (`-`). The annotation can be applied to all VPC load balancer types. 
+VPC load balancer names are formatted as `kube-<cluster_ID>-<kubernetes_lb_service_UID>` by default. When a cluster is deleted, this name format specifies the associated load balancers that are then also deleted. To make sure that your load balancer is not deleted when you delete a cluster, include the `service.kubernetes.io/ibm-load-balancer-cloud-provider-vpc-lb-name` annotation in your `LoadBalancer` service definition to give your load balancer a unique name. The load balancer name must be unique within your VPC, and can include only lowercase alphanumeric characters and hyphens (`-`). The annotation can be applied to all VPC load balancer types.
 
-You are responsible for deleting persistent VPC load balancers when they are no longer needed. To delete a persistent VPC load balancer, delete the Kubernetes `LoadBalancer` service definition that the VPC load balancer is associated with. 
+You are responsible for deleting persistent VPC load balancers when they are no longer needed. To delete a persistent VPC load balancer, delete the Kubernetes `LoadBalancer` service definition that the VPC load balancer is associated with.
 
 ## Moving a VPC load balancer from one cluster to another
 {: #vpc_lb_move}
 
 [Persistent VPC load balancers](#vpc_lb_persist) can be detached from one VPC cluster and then attached to another. The new cluster must be within the same VPC as the original cluster.
-{: shortdesc}
 
 ### Detaching a VPC load balancer from a cluster
 {: #vpc_lb_move_detach}
