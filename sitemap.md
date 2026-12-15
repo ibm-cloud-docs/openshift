@@ -10553,6 +10553,8 @@ subcollection: openshift
 
 * [Why are my worker nodes `NotReady` after I replace or restart all workers?](/docs/openshift?topic=openshift-faqs#conf-cont-replace-workers)
 
+* [Why can't I create pods after I upgrade the OpenShift sandboxed containers operator to version 1.14?](/docs/openshift?topic=openshift-faqs#conf-cont-114-webhook-policy)
+
 * [How much do confidential containers cost?](/docs/openshift?topic=openshift-faqs#conf-cont-cost)
 
 * [Can I build my own CVM (`podvm`) for confidential containers?](/docs/openshift?topic=openshift-faqs#conf-cont-cvm)
