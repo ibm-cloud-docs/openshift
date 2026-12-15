@@ -2737,7 +2737,7 @@ ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID -
 :    Specify a custom subnet CIDR to provide private IP addresses for pods. The subnet must be at least `/23` or larger. For more info, see [https://ibm.biz/cluster-create-vpc](https://ibm.biz/cluster-create-vpc)
 
 `--pull-secret-file`
-:    OpenShift clusters only. Specify the path to a file that contains your container image pull secret in JSON format. The pull secret can be set only when you create the cluster. This pull secret can be used to enable remote health monitoring via OpenShift telemetry. For more details on OpenShift telemetry, see `ibm.biz/telemetry`
+:    OpenShift clusters only. Specify the path to a file that contains your container image pull secret in JSON format. The pull secret can be set only when you create the cluster. This pull secret can be used to enable remote health monitoring via OpenShift telemetry. For more details on OpenShift telemetry, see [https://ibm.biz/telemetry](https://ibm.biz/telemetry)
 
 `--secondary-storage`
 :    The secondary storage option for the flavor. To view the secondary storage options that are available for a flavor, run `ibmcloud ks flavor get --provider vpc-gen2 --zone <zone name>`.

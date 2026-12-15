@@ -984,11 +984,11 @@ VPC File CSI Driver cluster add-on patch updates.
 
 
 
+
+
 ### 4 August 2026
 {: #openshift-aug0426}
 {: release-note}
-
-
 
 ACM cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-acm).
