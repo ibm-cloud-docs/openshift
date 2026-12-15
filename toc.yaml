@@ -494,12 +494,12 @@ toc:
               topics:
               - topic: virt-plan.md
                 navtitle: Planning your deployment
-              - topic: virt-storage-setup.md
-                navtitle: Setting up storage
               - topic: oc-virtualization.md
                 navtitle: Installing the operator
               - topic: virt-vpc-file-vm-create.md
                 navtitle: Creating VMs with VPC File Storage
+          - topic: virt-storage-setup.md
+            navtitle: Setting up storage
           - topic: vni-virtualization.md
             navtitle: Managing virtual network interfaces
           - topic: odf-virt-performance.md

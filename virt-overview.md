@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-09-29"
+lastupdated: "2026-12-15"
 
 keywords: openshift, virtualization, virtual machines, vms, bare metal
 
@@ -33,7 +33,7 @@ OpenShift Virtualization uses KubeVirt technology to enable virtual machine mana
 
 OpenShift Virtualization on IBM Cloud provides enterprise-grade virtualization features integrated with your Kubernetes environment.
 
-**Live migration** moves running VMs between nodes without downtime, allowing you to perform maintenance or rebalance workloads within the same zone. **VM templates** provide pre-configured templates for common operating systems, accelerating deployment. With **snapshots and cloning** (available with ODF storage), you can create VM snapshots and clones for backup, testing, or rapid deployment. **Multi-zone deployment** enables you to deploy across multiple zones for high availability, and **IBM Cloud integration** ensures your VMs work seamlessly with IBM Cloud services for monitoring, logging, and security.
+**Live migration** moves running VMs between nodes without downtime, allowing you to perform maintenance or rebalance workloads within the same zone. **VM templates** provide pre-configured templates for common operating systems, accelerating deployment. With **snapshots and cloning**, you can create VM snapshots and clones for backup, testing, or rapid deployment. **Multi-zone deployment** enables you to deploy across multiple zones for high availability, and **IBM Cloud integration** ensures your VMs work seamlessly with IBM Cloud services for monitoring, logging, and security.
 
 **Flexible networking** options let you connect VMs to pod networks for standard Kubernetes networking, or use Virtual Network Interfaces (VNIs) in OpenShift 4.21+ for direct VPC network connectivity with floating IP addresses and network preservation during live migration.
 
@@ -122,7 +122,7 @@ Flavors with the `d` and `de` suffixes include additional local SSD storage, whi
 | Storage | Performance | Snapshots | Cloning | Best for |
 |---------|-------------|-----------|---------|----------|
 | OpenShift Data Foundation | High | Yes | Yes | Production, high I/O workloads |
-| VPC File Storage | Moderate | No | No | Development, cost-sensitive |
+| VPC File Storage | Moderate | Yes | Yes | Development, cost-sensitive, or managed shared storage |
 | IBM Storage Fusion | High | Yes | Yes | Enterprise with backup needs |
 {: caption="Storage options for OpenShift Virtualization" caption-side="bottom"}
 
