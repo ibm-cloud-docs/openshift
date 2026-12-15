@@ -6569,46 +6569,6 @@ subcollection: openshift
 
 * [Next steps](/docs/openshift?topic=openshift-virt-plan#virt-plan-next-steps)
 
-[Setting up storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-setup)
-
-* [Before you begin](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-prereqs)
-
-* [Setting up OpenShift Data Foundation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf)
-
-    * [Prerequisites for ODF](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-prereqs)
-
-    * [Installing ODF from the console](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-ui)
-
-    * [Installing ODF from the CLI](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-cli)
-
-    * [Verifying ODF installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-verify)
-
-* [Option 2: Setting up VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file)
-
-    * [Prerequisites for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-prereqs)
-
-    * [Step 1: Disable VPC Block Storage as default](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-disable-block)
-
-    * [Step 2: Install the VPC File CSI driver](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-install)
-
-    * [Step 3: Set a default storage class](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-default)
-
-    * [Step 4: Configure storage profiles for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-profiles)
-
-    * [Verifying VPC File Storage installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-verify)
-
-* [Storage comparison](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-comparison)
-
-* [Troubleshooting storage setup](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-troubleshoot)
-
-    * [ODF installation fails](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-odf-fail)
-
-    * [VPC File Storage PVCs remain pending](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-vpc-pending)
-
-    * [Storage profiles not updated](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-profiles)
-
-* [Next steps](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-next-steps)
-
 [Installing the operator](/docs/openshift?topic=openshift-oc-virtualization#oc-virtualization)
 
 * [Before you begin](/docs/openshift?topic=openshift-oc-virtualization#virt-install-prereqs)
@@ -6652,6 +6612,52 @@ subcollection: openshift
 * [Troubleshooting](/docs/openshift?topic=openshift-virt-vpc-file-vm-create#virt-vpc-file-vm-create-troubleshooting)
 
 * [Next steps](/docs/openshift?topic=openshift-virt-vpc-file-vm-create#virt-vpc-file-vm-create-next)
+
+[Setting up storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-setup)
+
+* [Before you begin](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-prereqs)
+
+* [Setting up OpenShift Data Foundation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf)
+
+    * [Prerequisites for ODF](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-prereqs)
+
+    * [Installing ODF from the console](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-ui)
+
+    * [Installing ODF from the CLI](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-cli)
+
+    * [Verifying ODF installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-verify)
+
+* [Option 2: Setting up VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file)
+
+    * [Why and when to use File Storage for VPC](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-why-when)
+
+    * [Prerequisites for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-prereqs)
+
+    * [Step 1: Disable VPC Block Storage as default](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-disable-block)
+
+    * [Step 2: Install the VPC File CSI driver](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-install)
+
+    * [Step 3: Set a default storage class](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-default)
+
+    * [Step 4: Configure storage profiles for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-profiles)
+
+    * [Step 5: Configure the default VolumeSnapshotClass](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-snapshotclass)
+
+    * [Step 6: Verifying VPC File Storage installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-verify)
+
+    * [Planning considerations and best practices](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-best-practices)
+
+* [Storage comparison](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-comparison)
+
+* [Troubleshooting storage setup](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-troubleshoot)
+
+    * [ODF installation fails](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-odf-fail)
+
+    * [VPC File Storage PVCs remain pending](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-vpc-pending)
+
+    * [Storage profiles not updated](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-profiles)
+
+* [Next steps](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-next-steps)
 
 [Managing virtual network interfaces](/docs/openshift?topic=openshift-vni-virtualization#vni-virtualization)
 

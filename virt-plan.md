@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-06-26"
+lastupdated: "2026-12-15"
 
 keywords: openshift, virtualization, planning, prerequisites, bare metal
 
@@ -67,20 +67,20 @@ OpenShift Virtualization requires storage that supports ReadWriteMany (RWX) acce
 | High availability (multi-zone) | Recommended | Not recommended |
 | High read/write workloads | Recommended | Possible with high IOPS classes |
 | Low read/write or non-production | Costly | Recommended |
-| Snapshot and cloning support | Supported | Not supported |
+| Snapshot and cloning support | Supported | Supported (VolumeSnapshots and snapshot/host cloning) |
 | Live migration | Supported | Supported |
 | Cost | Higher | Lower |
-{: caption="Storage solution comparison"}
+{: caption="Storage solution comparison" caption-side="bottom"}
 
 ### Storage options
 {: #virt-storage-options}
 
 OpenShift Data Foundation (ODF)
-:   ODF is best suited for production environments with high I/O requirements and when you need snapshot or cloning support. ODF requires bare metal with local NVME storage, at least 3 nodes, and 3 or more zones for high availability. For more information, see [Understanding ODF](/docs/openshift?topic=openshift-ocs-storage-prep).
+:   ODF is best suited for production environments with high I/O requirements. ODF requires bare metal with local NVME storage, at least 3 nodes, and 3 or more zones for high availability. For more information, see [Understanding ODF](/docs/openshift?topic=openshift-ocs-storage-prep).
 
 
 VPC File Storage
-:   VPC File storage is ideal for development environments, cost-sensitive deployments, and workloads with low to moderate I/O requirements. You can use any bare metal flavor with VPC File Storage, and you need the VPC File CSI driver. Note that VPC File Storage does not support snapshots or cloning. For best performance, use the `ibmc-vpc-file-1000-iops` or `ibmc-vpc-file-6000-iops` storage classes. For more information, see [VPC File Storage profiles](/docs/vpc?topic=vpc-file-storage-profiles).
+:   VPC File storage is ideal for development environments, cost-sensitive deployments, workloads with low to moderate I/O requirements, or environments where managed shared storage is preferred. You can use any bare metal flavor with VPC File Storage and the VPC File CSI driver. VPC File Storage supports volume snapshots and snapshot-based or host-assisted cloning. For setup instructions and detailed best practices, see [Setting up storage for OpenShift Virtualization](/docs/openshift?topic=openshift-virt-storage-setup) and the [File Storage for VPC with OpenShift Virtualization solution guide](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
 
 
 ## Planning your networking setup

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-15"
 
 keywords: openshift, virtualization, storage, odf, vpc file, openshift data foundation
 
@@ -181,18 +181,45 @@ For more information about deploying ODF, see [Deploying OpenShift Data Foundati
 ## Option 2: Setting up VPC File Storage
 {: #virt-storage-vpc-file}
 
-{{site.data.keyword.filestorage_vpc_short}} is a cost-effective option for non-production workloads or environments with lower I/O requirements.
+{{site.data.keyword.filestorage_vpc_short}} delivers persistent, network-attached NFS storage for virtual machines on OpenShift Virtualization. It allows VMs to share storage across worker nodes with `ReadWriteMany` (RWX) access mode and live migration support.
 
-
-This section applies only to manual OpenShift Virtualization deployments. If you're using [OpenShift Virtualization Service](/docs/openshift?topic=openshift-rovs-getting-started), storage is pre-configured and you don't need to follow these steps.
+This section applies to manual OpenShift Virtualization deployments. If you use [OpenShift Virtualization Service](/docs/openshift?topic=openshift-rovs-getting-started), storage is pre-configured with ODF.
 {: note}
 
+For the complete end-to-end setup guide, including boot volume management, cloning workflows, and advanced configurations, see the [File Storage for VPC with OpenShift Virtualization solution guide](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
+
+### Why and when to use File Storage for VPC
+{: #virt-storage-vpc-file-why-when}
+
+Why use {{site.data.keyword.filestorage_vpc_short}}:
+
+Managed service
+:   {{site.data.keyword.cloud_notm}} provisions and manages the underlying file shares. You do not need to manage storage daemons or dedicate local NVMe drives on worker nodes.
+
+Flexible performance and cost
+:   Storage classes correspond to IOPS tiers, allowing you to assign appropriate performance levels to each VM disk and pay only for provisioned capacity and IOPS.
+
+Data protection
+:   Supports Kubernetes `VolumeSnapshots` and zone-to-zone file share replication.
+
+When to choose {{site.data.keyword.filestorage_vpc_short}}:
+
+- You want fully managed shared storage without running a Ceph storage cluster.
+- You deploy on bare metal worker nodes that do not have secondary local NVMe drives (flavors without the `d` or `de` suffix).
+- Your workloads have moderate I/O requirements, or you want cost-optimized tiers for non-production environments.
+
+Review the following limitations before you deploy:
+
+- Encryption in transit is not supported for NFS storage.
+- Raw CSI-level PVC cloning (`csi-clone`) is not supported. OpenShift Virtualization clones VM disks by using snapshot-based cloning or host-assisted copy cloning instead.
+- Thin provisioning and Red Hat Advanced Cluster Management (ACM) disaster recovery are not supported.
 
 ### Prerequisites for VPC File Storage
 {: #virt-storage-vpc-file-prereqs}
 
-- Any supported bare metal flavor
-- VPC infrastructure
+- Any supported bare metal worker node flavor running Red Hat CoreOS (RHCOS).
+- Outbound traffic protection disabled on the cluster to pull required images.
+- Cluster administrator access.
 
 ### Step 1: Disable VPC Block Storage as default
 {: #virt-storage-vpc-file-disable-block}
@@ -250,29 +277,28 @@ This section applies only to manual OpenShift Virtualization deployments. If you
    ```
    {: pre}
 
-2. Choose an appropriate storage class based on your workload:
-   - `ibmc-vpc-file-1000-iops`: For moderate workloads (40 GB - 2000 IOPS)
-   - `ibmc-vpc-file-6000-iops`: For higher workloads (100 GB - 6000 IOPS)
-   - `ibmc-vpc-file-metro-1000-iops`: For multi-zone deployments
+2. Select an appropriate storage class based on your workload:
+   - `ibmc-vpc-file-ocpvirt-1000-iops` or `ibmc-vpc-file-ocpvirt-3000-iops`: Pre-defined storage classes for OpenShift Virtualization.
+   - `ibmc-vpc-file-1000-iops` or `ibmc-vpc-file-3000-iops`: For general virtual machine disks (`Delete` reclaim policy).
+   - `ibmc-vpc-file-retain-500-iops`: For boot volume golden images or production VM disks where you want to prevent automatic deletion (`Retain` reclaim policy).
+   - `ibmc-vpc-file-metro-1000-iops`: Uses `WaitForFirstConsumer` binding for multi-zone deployments.
 
-3. Edit the VPC File CSI driver configmap.
+   For a complete list of storage classes, see [Storage classes for OpenShift Virtualization](/docs/openshift?topic=openshift-storage-file-vpc-sc-ref#storage-file-vpc-sc-ocpvirt).
+
+3. Set your chosen storage class as the cluster default by editing the configmap:
    ```sh
    oc edit cm addon-vpc-file-csi-driver-configmap -n kube-system
    ```
    {: pre}
 
-4. Set the `SET_DEFAULT_STORAGE_CLASS` field to your chosen storage class.
+4. Set the `SET_DEFAULT_STORAGE_CLASS` field to your chosen storage class (for example, `ibmc-vpc-file-1000-iops`).
    ```yaml
    data:
-     SET_DEFAULT_STORAGE_CLASS: "ibmc-vpc-file-metro-1000-iops"
+     SET_DEFAULT_STORAGE_CLASS: "ibmc-vpc-file-1000-iops"
    ```
    {: codeblock}
 
-5. Save and exit the editor.
-
-6. Wait a few minutes for the changes to take effect.
-
-7. Verify the default storage class.
+5. Save and exit the editor, and verify the default storage class:
    ```sh
    oc get storageclass | grep "(default)"
    ```
@@ -281,15 +307,9 @@ This section applies only to manual OpenShift Virtualization deployments. If you
 ### Step 4: Configure storage profiles for VPC File Storage
 {: #virt-storage-vpc-file-profiles}
 
-After installing the OpenShift Virtualization Operator, you must configure storage profiles for VPC File Storage because the Container Disk Importer (CDI) does not automatically recognize VPC File Storage properties.
+In OpenShift Virtualization 4.21.17 or later and 4.22.7 or later, the Containerized Data Importer (CDI) automatically configures `StorageProfiles` for `vpc.file.csi.ibm.io` with `ReadWriteMany` access mode and `Filesystem` volume mode.
 
-This step must be completed after installing the OpenShift Virtualization Operator.
-{: important}
-
-#### Option 1: Patch all VPC File storage profiles (recommended)
-{: #virt-storage-vpc-file-patch-all}
-
-Use this utility command to patch all storage profiles for the VPC File CSI provisioner:
+If you use an earlier version of OpenShift Virtualization, manually patch the storage profiles after installing the OpenShift Virtualization Operator:
 
 ```sh
 for sp in $(oc get storageprofile.cdi.kubevirt.io -o json | jq -r '.items[] | select(.status.provisioner == "vpc.file.csi.ibm.io") | .metadata.name'); do
@@ -307,57 +327,26 @@ done
 ```
 {: pre}
 
-#### Option 2: Manually edit a specific storage profile
-{: #virt-storage-vpc-file-patch-manual}
+### Step 5: Configure the default VolumeSnapshotClass
+{: #virt-storage-vpc-file-snapshotclass}
 
-1. List available storage profiles.
-   ```sh
-   oc get storageprofile
-   ```
-   {: pre}
+Before you provision virtual machines or use snapshot-based cloning with {{site.data.keyword.filestorage_vpc_short}}, configure the default `VolumeSnapshotClass`:
 
-2. Edit the storage profile for your default storage class.
-   ```sh
-   oc edit storageprofile <storage-profile-name>
-   ```
-   {: pre}
+```sh
+oc patch volumesnapshotclass ibmc-vpc-file-csi-snapclass -p '{"metadata": {"annotations": {"snapshot.storage.kubernetes.io/is-default-class": "true"}}}'
+```
+{: pre}
 
-3. Add the following configuration under `spec`:
-   ```yaml
-   spec:
-     claimPropertySets:
-     - accessModes:
-       - ReadWriteMany
-       volumeMode: Filesystem
-   ```
-   {: codeblock}
-
-4. Save and exit the editor.
-
-5. Verify the storage profile is updated.
-   ```sh
-   oc get storageprofile <storage-profile-name> -o yaml
-   ```
-   {: pre}
-
-For more information about storage profiles, see [Customizing the storage profile](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/virtualization/storage#virt-customizing-storage-profile_virt-configuring-storage-profile){: external}.
-
-### Verifying VPC File Storage installation
+### Step 6: Verifying VPC File Storage installation
 {: #virt-storage-vpc-file-verify}
 
-1. Verify the VPC File CSI driver pods are running.
+1. Verify that the VPC File CSI driver pods are running.
    ```sh
    oc get pods -n kube-system | grep vpc-file
    ```
    {: pre}
 
-2. Confirm the default storage class is set correctly.
-   ```sh
-   oc get storageclass | grep "(default)"
-   ```
-   {: pre}
-
-3. Test storage provisioning by creating a test PVC.
+2. Test storage provisioning by creating a test PVC.
    ```yaml
    apiVersion: v1
    kind: PersistentVolumeClaim
@@ -368,21 +357,25 @@ For more information about storage profiles, see [Customizing the storage profil
      - ReadWriteMany
      resources:
        requests:
-         storage: 10Gi
+         storage: 20Gi
    ```
    {: codeblock}
 
-4. Verify the PVC is bound.
+3. Verify the PVC is bound, then delete it.
    ```sh
    oc get pvc test-pvc
-   ```
-   {: pre}
-
-5. Delete the test PVC.
-   ```sh
    oc delete pvc test-pvc
    ```
    {: pre}
+
+### Planning considerations and best practices
+{: #virt-storage-vpc-file-best-practices}
+
+Review the following operational best practices when planning virtual machine storage on {{site.data.keyword.filestorage_vpc_short}}:
+
+- **Cloning strategies**: OpenShift Virtualization supports snapshot-based cloning (fastest, keeps data in storage backend) and host-assisted copy cloning (copies data over the cluster network, useful for cross-storage-class copies). For configuration details and scenarios, see [Clone strategy for File Storage for VPC](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization#clone-strategy-vpc-file).
+- **IOPS and capacity sizing**: Sizing must satisfy the minimum capacity required for the selected IOPS tier (for example, 3000 IOPS requires at least 80 GiB). PVC requests with invalid combinations fail with `shares_profile_capacity_iops_invalid`. For the sizing matrix, see [IOPS and capacity relationship for zonal file shares](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization#iops-capacity).
+- **Volume cleanup with Retain reclaim policy**: Storage classes with a `Retain` reclaim policy preserve file shares after PVC deletion. When using `Retain` classes, administrators must clean up released `PersistentVolumes` and their backend file shares manually. For guidance, see [Storage class selection](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization#storageclass-selection).
 
 
 ## Storage comparison
@@ -390,14 +383,15 @@ For more information about storage profiles, see [Customizing the storage profil
 
 | Feature | OpenShift Data Foundation | VPC File Storage |
 |---------|---------------------------|------------------|
-| Performance | High (local disks) | Moderate (network storage) |
-| Snapshots | Supported | Not supported |
-| Cloning | Supported | Not supported |
-| Live migration | Supported | Supported |
-| Multi-zone HA | Supported (3+ zones) | Supported (lower throughput) |
-| Cost | Higher | Lower |
-| Best for | Production workloads | Non-production workloads |
-{: caption="Storage solution comparison"}
+| Performance | High (local NVMe disks) | Moderate to high (network storage with selectable IOPS) |
+| Snapshots | Supported (`VolumeSnapshots`) | Supported (`VolumeSnapshots` via CSI driver) |
+| Cloning | Supported (CSI clone and snapshot) | Supported (Snapshot-based and host-assisted copy) |
+| Live migration | Supported (`ReadWriteMany`) | Supported (`ReadWriteMany`) |
+| Multi-zone HA | Supported (3+ zones) | Supported (`WaitForFirstConsumer` binding) |
+| Storage management | Self-managed Ceph cluster | Fully managed by {{site.data.keyword.cloud_notm}} |
+| Cost model | Included with node hardware / ODF licensing | Pay-as-you-go capacity and IOPS |
+| Best for | Intensive I/O and production database VMs | Managed shared storage, cost-optimized tiers, and general VM workloads |
+{: caption="Storage solution comparison" caption-side="bottom"}
 
 ## Troubleshooting storage setup
 {: #virt-storage-troubleshoot}
@@ -418,20 +412,19 @@ If ODF installation fails, check the following:
 
 If PVCs remain in a pending state:
 
-- Verify the VPC File CSI driver add-on is installed and healthy
-- Check that the default storage class is set correctly
-- Ensure storage profiles are configured with RWX access mode
-- Review CSI driver logs: `oc logs -n kube-system -l app=ibm-vpc-file-csi-controller`
+- Verify that the VPC File CSI driver add-on is installed and healthy.
+- Check that the requested capacity satisfies the minimum size for the IOPS tier. Sizing mismatches fail with `shares_profile_capacity_iops_invalid`.
+- Ensure storage profiles are configured with `ReadWriteMany` access mode and `Filesystem` volume mode.
+- Review CSI driver logs: `oc logs -n kube-system -l app=ibm-vpc-file-csi-controller`.
 
 ### Storage profiles not updated
 {: #virt-storage-ts-profiles}
 
-If storage profiles are not showing the correct configuration:
+If storage profiles do not show the correct configuration:
 
-- Ensure the OpenShift Virtualization Operator is installed
-- Wait for storage profiles to be created automatically
-- Manually patch storage profiles using the commands provided
-- Verify the provisioner name matches `vpc.file.csi.ibm.io`
+- Ensure the OpenShift Virtualization Operator is installed.
+- In OpenShift 4.21.17+ or 4.22.7+, storage profiles for `vpc.file.csi.ibm.io` are updated automatically.
+- On earlier versions, manually patch storage profiles by using the script in [Step 4](#virt-storage-vpc-file-profiles).
 
 
 ## Next steps
@@ -440,5 +433,6 @@ If storage profiles are not showing the correct configuration:
 After setting up storage:
 
 1. [Install the OpenShift Virtualization Operator](/docs/openshift?topic=openshift-oc-virtualization)
-2. [Create and manage virtual machines](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/virtualization/index){: external}
-3. [Configure virtual network interfaces (optional)](/docs/openshift?topic=openshift-vni-virtualization)
+2. [File Storage for VPC with OpenShift Virtualization solution guide](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization)
+3. [Creating virtual machines with VPC File Storage](/docs/openshift?topic=openshift-virt-vpc-file-vm-create)
+4. [Tuning ODF performance for virtualization](/docs/openshift?topic=openshift-odf-virt-performance)

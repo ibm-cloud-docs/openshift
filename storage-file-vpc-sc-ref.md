@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-15"
 
 
 keywords: openshift, file storage, storage class reference, eni
@@ -64,10 +64,13 @@ oc get sc CLASS
 ## Storage classes for OpenShift Virtualization
 {: #storage-file-vpc-sc-ocpvirt}
 
-The following storage classes are supported for {{site.data.keyword.openshiftshort}} Virtualization. For an overview of {{site.data.keyword.openshiftshort}} Virtualization, see [Getting started with {{site.data.keyword.openshiftshort}} Virtualization](https://cloud.ibm.com/docs/openshift?topic=openshift-virt-overview). For details about using {{site.data.keyword.filestorage_vpc_short}} with virtualization, see [File Storage for VPC with virtualization](https://cloud.ibm.com/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
+Use the following storage classes for virtual machine (VM) disks in {{site.data.keyword.openshiftshort}} Virtualization. For an overview of {{site.data.keyword.openshiftshort}} Virtualization, see [OpenShift Virtualization on IBM Cloud](/docs/openshift?topic=openshift-virt-overview).
+
+Review the guidance for using {{site.data.keyword.filestorage_vpc_short}} with virtual machines before you provision VM disks. It covers requirements, configuration, and limitations. See [File Storage for VPC with {{site.data.keyword.openshiftshort}} Virtualization](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
+{: important}
 
 | Name | Description | Generation |
 | --- | --- | --- |
-| ibmc-vpc-file-ocpvirt-1000-iops | 1000 IOPs, `Immediate` binding and `Delete` reclaim policy. Also supported for {{site.data.keyword.openshiftshort}} Virtualization use cases and has round-off capability. | First generation |
-| ibmc-vpc-file-ocpvirt-3000-iops | 3000 IOPs, `Immediate` binding and `Delete` reclaim policy. Also supported for {{site.data.keyword.openshiftshort}} Virtualization use cases and has round-off capability. | First generation |
+| ibmc-vpc-file-ocpvirt-1000-iops | 1000 IOPS, `Immediate` binding, `Delete` reclaim policy, and round-off capability. | First generation |
+| ibmc-vpc-file-ocpvirt-3000-iops | 3000 IOPS, `Immediate` binding, `Delete` reclaim policy, and round-off capability. | First generation |
 {: caption="Storage classes for OpenShift Virtualization" caption-side="bottom"}
