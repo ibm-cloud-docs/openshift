@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-15"
 
 
 keywords: openshift
@@ -3214,6 +3214,8 @@ subcollection: openshift
 * [Before you begin](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-prereqs)
 
 * [What is migrated automatically](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-auto)
+
+* [Migrate custom domain Ingress Controllers](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-custom-ingress)
 
 * [Monitor migration status](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-monitor)
 
