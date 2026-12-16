@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-16"
 
 
 keywords: change log, version history, VPC File CSI Driver
@@ -211,7 +211,7 @@ Review the version history for VPC File CSI Driver.
 - Updates Go to version `1.25.12`.
 - Fixed incorrect UID/GID assignment for PVCs restored from a snapshot; ownership is now inherited from the source snapshot. 
 - Fixed silent PVC mount failures (e.g., NFS exit status 32) that caused Kubelet to mount the local disk instead of failing the mount. 
-- [Beta] Encryption in Transit (EIT) support for RFS profile-based storage classes for IKS/ROKS clusters. For experimental use only.
+- [Beta] Encryption in Transit (EIT) support for RFS profile-based storage classes. For experimental use only.
 - EIT (Encryption in Transit) support for DP2 profile-based storage classes for ROKS clusters with RHCOS-based worker nodes.
 - `armada-storage-secret v1.3.59`
 - `csi-provisioner v6.2.0`
