@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-15"
 
 
 keywords: change log, version history, OpenShift AI
@@ -40,6 +40,7 @@ ibmcloud oc cluster addon versions
 
 | Add-on version | Supported OpenShift versions |
 |---|---|
+| `421` | `>=4.21.0 <4.23.0` |
 | `420` | `>=4.20.0 <4.22.0` |
 | `419` | `>=4.19.0 <4.22.0` |
 | `418` | `>=4.18.0 <4.20.0` |
@@ -51,14 +52,35 @@ Review the version history for OpenShift AI.
 {: shortdesc}
 
 
+## Version 421
+{: #cl-add-ons-openshift-ai-421}
+
+
+### 15 December 2026, Version 421 - 421.0.0_TBD
+{: #cl-add-ons-openshift-ai-42100_TBD}
+
+- Updates Go to version `1.27.4`.
+- Installs Red Hat `openshift-ai` operator version `3.5.4`.
+- Optionally installs NFD operator based on latest version available for channel `stable`.
+- Optionally installs NVIDIA GPU operator based on latest version available for channel `stable`.
+- Optionally installs Pipeline operator based on latest version available for channel `latest`.
+
+
 ## Version 420
 {: #cl-add-ons-openshift-ai-420}
 
 
-### 10 November 2026, Version 420 - 420.0.5_383998933
-{: #cl-add-ons-openshift-ai-42005_383998933}
+### 14 December 2026, Version 420 - 420.0.7_389339316
+{: #cl-add-ons-openshift-ai-42007_389339316}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2025-23267](https://nvd.nist.gov/vuln/detail/cve-2025-23267){: external}, [CVE-2025-23266](https://nvd.nist.gov/vuln/detail/cve-2025-23266){: external}, [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
+- Updates Go to version `1.27.4`.
+
+
+### 10 November 2026, Version 420 - 420.0.5_383998933
+{: #cl-add-ons-openshift-ai-42005_383998933}
 
 - Resolves the following CVEs: [CVE-2026-97031](https://nvd.nist.gov/vuln/detail/cve-2026-97031){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78669](https://nvd.nist.gov/vuln/detail/cve-2026-78669){: external}, [CVE-2026-94440](https://nvd.nist.gov/vuln/detail/cve-2026-94440){: external}, [CVE-2026-56866](https://nvd.nist.gov/vuln/detail/cve-2026-56866){: external}, [CVE-2026-94439](https://nvd.nist.gov/vuln/detail/cve-2026-94439){: external}, [CVE-2026-94448](https://nvd.nist.gov/vuln/detail/cve-2026-94448){: external}, [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-114406](https://nvd.nist.gov/vuln/detail/cve-2026-114406){: external}, [CVE-2026-97030](https://nvd.nist.gov/vuln/detail/cve-2026-97030){: external}, and [CVE-2026-97032](https://nvd.nist.gov/vuln/detail/cve-2026-97032){: external}.
 - Updates Go to version `1.27.3`.
@@ -106,10 +128,17 @@ Review the version history for OpenShift AI.
 {: #cl-add-ons-openshift-ai-419}
 
 
-### 10 November 2026, Version 419 - 419.1.5_383999138
-{: #cl-add-ons-openshift-ai-41915_383999138}
+### 14 December 2026, Version 419 - 419.1.6_389339285
+{: #cl-add-ons-openshift-ai-41916_389339285}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2025-23267](https://nvd.nist.gov/vuln/detail/cve-2025-23267){: external}, [CVE-2025-23266](https://nvd.nist.gov/vuln/detail/cve-2025-23266){: external}, [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
+- Updates Go to version `1.27.4`.
+
+
+### 10 November 2026, Version 419 - 419.1.5_383999138
+{: #cl-add-ons-openshift-ai-41915_383999138}
 
 - Resolves the following CVEs: [CVE-2026-97031](https://nvd.nist.gov/vuln/detail/cve-2026-97031){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78669](https://nvd.nist.gov/vuln/detail/cve-2026-78669){: external}, [CVE-2026-94440](https://nvd.nist.gov/vuln/detail/cve-2026-94440){: external}, [CVE-2026-56866](https://nvd.nist.gov/vuln/detail/cve-2026-56866){: external}, [CVE-2026-94439](https://nvd.nist.gov/vuln/detail/cve-2026-94439){: external}, [CVE-2026-94448](https://nvd.nist.gov/vuln/detail/cve-2026-94448){: external}, [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-114406](https://nvd.nist.gov/vuln/detail/cve-2026-114406){: external}, [CVE-2026-97030](https://nvd.nist.gov/vuln/detail/cve-2026-97030){: external}, and [CVE-2026-97032](https://nvd.nist.gov/vuln/detail/cve-2026-97032){: external}.
 - Updates Go to version `1.27.3`.
@@ -180,10 +209,17 @@ Review the version history for OpenShift AI.
 {: #cl-add-ons-openshift-ai-418}
 
 
-### 10 November 2026, Version 418 - 418.1.7_383999661
-{: #cl-add-ons-openshift-ai-41817_383999661}
+### 14 December 2026, Version 418 - 418.1.8_389339069
+{: #cl-add-ons-openshift-ai-41818_389339069}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2025-23267](https://nvd.nist.gov/vuln/detail/cve-2025-23267){: external}, [CVE-2025-23266](https://nvd.nist.gov/vuln/detail/cve-2025-23266){: external}, [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
+- Updates Go to version `1.27.4`.
+
+
+### 10 November 2026, Version 418 - 418.1.7_383999661
+{: #cl-add-ons-openshift-ai-41817_383999661}
 
 - Resolves the following CVEs: [CVE-2026-97031](https://nvd.nist.gov/vuln/detail/cve-2026-97031){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78669](https://nvd.nist.gov/vuln/detail/cve-2026-78669){: external}, [CVE-2026-94440](https://nvd.nist.gov/vuln/detail/cve-2026-94440){: external}, [CVE-2026-56866](https://nvd.nist.gov/vuln/detail/cve-2026-56866){: external}, [CVE-2026-94439](https://nvd.nist.gov/vuln/detail/cve-2026-94439){: external}, [CVE-2026-94448](https://nvd.nist.gov/vuln/detail/cve-2026-94448){: external}, [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-114406](https://nvd.nist.gov/vuln/detail/cve-2026-114406){: external}, [CVE-2026-97030](https://nvd.nist.gov/vuln/detail/cve-2026-97030){: external}, and [CVE-2026-97032](https://nvd.nist.gov/vuln/detail/cve-2026-97032){: external}.
 - Updates Go to version `1.27.3`.
@@ -255,10 +291,17 @@ Review the version history for OpenShift AI.
 {: #cl-add-ons-openshift-ai-417}
 
 
-### 10 November 2026, Version 417 - 417.1.7_383998828
-{: #cl-add-ons-openshift-ai-41717_383998828}
+### 14 December 2026, Version 417 - 417.1.8_389289933
+{: #cl-add-ons-openshift-ai-41718_389289933}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2025-23267](https://nvd.nist.gov/vuln/detail/cve-2025-23267){: external}, [CVE-2025-23266](https://nvd.nist.gov/vuln/detail/cve-2025-23266){: external}, [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
+- Updates Go to version `1.27.4`.
+
+
+### 10 November 2026, Version 417 - 417.1.7_383998828
+{: #cl-add-ons-openshift-ai-41717_383998828}
 
 - Resolves the following CVEs: [CVE-2026-97031](https://nvd.nist.gov/vuln/detail/cve-2026-97031){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78669](https://nvd.nist.gov/vuln/detail/cve-2026-78669){: external}, [CVE-2026-94440](https://nvd.nist.gov/vuln/detail/cve-2026-94440){: external}, [CVE-2026-56866](https://nvd.nist.gov/vuln/detail/cve-2026-56866){: external}, [CVE-2026-94439](https://nvd.nist.gov/vuln/detail/cve-2026-94439){: external}, [CVE-2026-94448](https://nvd.nist.gov/vuln/detail/cve-2026-94448){: external}, [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-114406](https://nvd.nist.gov/vuln/detail/cve-2026-114406){: external}, [CVE-2026-97030](https://nvd.nist.gov/vuln/detail/cve-2026-97030){: external}, and [CVE-2026-97032](https://nvd.nist.gov/vuln/detail/cve-2026-97032){: external}.
 - Updates Go to version `1.27.3`.

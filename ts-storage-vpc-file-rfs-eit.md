@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-25"
+lastupdated: "2026-12-15"
 
 
 keywords: kubernetes, openshift, rfs, regional file storage, eit, encryption in transit, stunnel, troubleshooting
@@ -22,9 +22,6 @@ content-type: troubleshoot
 
 Use the following troubleshooting topics to resolve issues with Regional File Storage (RFS) encryption in transit (EIT).
 {: shortdesc}
-
-RFS EIT is available as a Beta feature and is recommended for experimental use only. Do not use this feature in production workloads.
-{: beta}
 
 ## Why is my PVC stuck in Pending with `'rfs' profile is not accessible`?
 {: #ts-rfs-eit-pvc-pending}
@@ -134,6 +131,6 @@ To resolve the issue, choose one of the following options:
 ## Related topics
 {: #ts-rfs-eit-related}
 
-- [Regional File Storage encryption in transit (Beta)](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
+- [Regional File Storage encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
 - [Why do I see an `UnresponsiveMountHelperContainerUtility` error?](/docs/openshift?topic=openshift-ts-storage-vpc-file-eit-unresponsive)
 - [Why do I see a `MetadataServiceNotEnabled` error?](/docs/openshift?topic=openshift-ts-storage-vpc-file-eit-metadata)

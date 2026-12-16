@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-15"
 
 
 keywords: trusted profiles, containers, block storage, openshift
@@ -281,9 +281,9 @@ Follow the steps to create and set up a trusted profile in the UI.
 Once you add a trusted profile to a cluster, it cannot be removed and you cannot resume using an API key for your resources. Make sure that you follow these steps carefully to ensure that your trusted profile is set up correctly. 
 {: important}
 
-1. Log in to your IBM Cloud account and navigate to the Trusted Profiles page. 
+1. Log in to your {{site.data.keyword.cloud_notm}} account and navigate to the [**Manage** > **Access (IAM)** > **Trusted profiles**](https://cloud.ibm.com/iam/trusted-profiles) page in the console.
 
-2. Create a trusted profile. 
+2. Create a trusted profile. You can also create a trusted profile directly from the cluster create page or cluster details page in the console.
 
 3. Create a trust relationship with the {{site.data.keyword.openshiftlong_notm}} service. 
     1. In the **Select trusted entity type** section, click **Compute resources**.
@@ -520,16 +520,44 @@ Once you add a trusted profile to a cluster, it cannot be removed and you cannot
 ## Setting the trusted profile for a cluster or resource group
 {: #tp-set-cluster-rg}
 
-When you set a trusted profile for your cluster, it applies to your storage components. You can set a trusted profile for an individual cluster, or to a resource group. 
+When you set a trusted profile for your cluster, it applies to your storage components. You can set a trusted profile for an individual cluster, or to a resource group.
 
-Once you add a trusted profile to a cluster, it cannot be removed and you cannot resume using an API key for your resources. Make sure that you follow these steps carefully to ensure that your trusted profile is set up correctly. 
+Once you add a trusted profile to a cluster, it cannot be removed and you cannot resume using an API key for your resources. Make sure that you follow these steps carefully to ensure that your trusted profile is set up correctly.
 {: important}
+
+### Setting a trusted profile in the console
+{: #tp-set-ui}
+{: ui}
+
+You can select or create a trusted profile when you create a cluster, or configure and manage a trusted profile on an existing cluster.
+
+**Setting a trusted profile during cluster creation (Day 0)**:
+
+1. In the {{site.data.keyword.cloud_notm}} console, navigate to the [cluster create page](https://cloud.ibm.com/kubernetes/catalog/create).
+2. Configure your cluster infrastructure, location, and worker pool settings.
+3. In the **Cluster details** section, locate the **Trusted profile** field.
+4. Select an existing trusted profile from the dropdown list. If a default trusted profile exists for the selected resource group, it is automatically pre-populated. You can also select another available trusted profile in the resource group.
+5. If you do not have an existing trusted profile, click **Create trusted profile** to create one directly from the page. If your user account lacks the required IAM administrator permissions to create trusted profiles, copy the provided command and send it to your account administrator.
+6. Complete your cluster configuration and click **Create**. If you do not specify a trusted profile, the cluster is created with an API key as a fallback.
+
+**Setting or modifying a trusted profile on an existing cluster (Day 2)**:
+
+1. From the [{{site.data.keyword.cloud_notm}} clusters console](https://cloud.ibm.com/kubernetes/clusters), click your cluster.
+2. In the **Overview** page, locate the **Trusted profile** field on the cluster details card to see the active trusted profile ID.
+3. If no trusted profile is assigned, or to change the existing trusted profile, click the edit icon or configure link next to **Trusted profile**.
+4. In the side panel, select a trusted profile from the dropdown list (pre-populated with the resource group default, or select another available trusted profile in the resource group), or click **Create trusted profile** to create a new profile.
+5. Click **Save**. When the trusted profile is applied to the cluster, the personal API key is removed from the cluster secret.
+6. **Recovering from a deleted trusted profile**: If the trusted profile assigned to your cluster is deleted in IAM, a notification banner indicates that the trusted profile is missing. Click the link in the banner to open the side panel and assign a new or replacement trusted profile.
+
+### Setting a trusted profile from the CLI
+{: #tp-set-cli}
+{: cli}
 
 1. Make sure that you have created a trusted profile that meets the [minimum requirements for storage components](#tp-minreqs-all).
 
 2. Assign the trusted profile to your cluster, or to the resource group that your cluster is in. If you assign a trusted profile to a resource group, it applies to all clusters in the resource group.
 
-    To assign a trusted profile to a cluster. 
+    To assign a trusted profile to a cluster.
 
     ```sh
     ibmcloud oc experimental trusted-profile set --trusted-profile PROFILE --cluster CLUSTER [--output OUTPUT] [-q]
@@ -537,7 +565,7 @@ Once you add a trusted profile to a cluster, it cannot be removed and you cannot
     {: pre}
 
     `--cluster CLUSTER`
-    :   The cluster ID to set the the trusted profile on. To get the cluster ID, run `ibmcloud oc cluster get`. 
+    :   The cluster ID to set the the trusted profile on. To get the cluster ID, run `ibmcloud oc cluster get`.
 
     `--trusted-profile PROFILE`
     :   The trusted profile ID. To get the trusted profile ID, run `ibmcloud iam trusted-profiles`.
@@ -549,7 +577,7 @@ Once you add a trusted profile to a cluster, it cannot be removed and you cannot
     :   Do not show the message of the day or update reminders.
 
 
-    To assign a trusted profile to a resource group. 
+    To assign a trusted profile to a resource group.
   
     ```sh
     ibmcloud oc experimental trusted-profile default set --region REGION --resource-group GROUP --trusted-profile PROFILE [--output OUTPUT] [-q]
@@ -572,7 +600,7 @@ Once you add a trusted profile to a cluster, it cannot be removed and you cannot
     :   Do not show the message of the day or update reminders.
 
 
-3. Verify that the trusted profile has been added to the cluster. 
+3. Verify that the trusted profile has been added to the cluster.
 
     ```sh
     ibmcloud oc experimental trusted-profile get --cluster CLUSTER
@@ -584,7 +612,7 @@ Once you add a trusted profile to a cluster, it cannot be removed and you cannot
     ```sh
     Fetching trusted-profile for the cluster...
     OK
-    Cluster a1bc2de45fgh6ijklmn7op is configured with trusted-profile Profile-a12bc34-1111-1111-1234-a123bc456 
+    Cluster a1bc2de45fgh6ijklmn7op is configured with trusted-profile Profile-a12bc34-1111-1111-1234-a123bc456
     ```
     {: screen}
 

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-14"
 
 
 keywords: change log, version history, Cluster autoscaler
@@ -59,6 +59,21 @@ Review the version history for Cluster autoscaler.
 
 ## Version 2.0.0
 {: #cl-add-ons-cluster-autoscaler-2.0.0}
+
+
+### 14 December 2026, Version 2.0.0 - v200-24-0_388364591
+{: #cl-add-ons-cluster-autoscaler-v200-24-0_388364591}
+
+- Resolves the following CVEs: [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, and [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}.
+- Updates Go to version `1.26.11`.
+- Updated the Storage Secret Sidecar to version 1.3.76. 
+- `1.30.7-v200-24`
+- `1.31.5-v200-24`
+- `1.32.7-v200-24`
+- `1.33.6-v200-24`
+- `1.34.6-v200-24`
+- `1.35.3-v200-24`
+- `1.36.2-v200-24`
 
 
 ### 09 November 2026, Version 2.0.0 - v200-23-0_383663343
@@ -294,6 +309,20 @@ Review the version history for Cluster autoscaler.
 
 ## Version 1.2.4
 {: #cl-add-ons-cluster-autoscaler-1.2.4}
+
+
+### 14 December 2026, Version 1.2.4 - v124-20-0_388383121
+{: #cl-add-ons-cluster-autoscaler-v124-20-0_388383121}
+
+- Resolves the following CVEs: [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, and [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}.
+- Updates Go to version `1.26.11`.
+- Updated the Storage Secret Sidecar to version 1.3.76. 
+- `1.29.5-v124-20`
+- `1.30.7-v124-20`
+- `1.31.5-v124-20`
+- `1.32.7-v124-20`
+- `1.33.4-v124-20`
+- `1.34.6-v124-20`
 
 
 ### 09 November 2026, Version 1.2.4 - v124-19-0_383663199

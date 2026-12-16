@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-11"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, oc, ks
@@ -25,6 +25,14 @@ In the command line, you are notified when updates to the `ibmcloud` CLI and plu
 
 
 Refer to the following change logs for a summary of changes for each version of the [{{site.data.keyword.openshiftlong_notm}} plug-in](/docs/openshift?topic=openshift-cli-install), which uses the `ibmcloud oc` alias.
+
+## Version v1.0.907
+{: #cli-01907}
+
+Version 1.0.907 of the CLI was released on 11 December 2026.
+- Updates the [`ibmcloud ks api-key info`](/docs/openshift?topic=openshift-kubernetes-service-cli#api-key-info-cli) command to view information about the API key owner for a region and resource group. Use the new `--region` and `--resource-group` options to specify the region and resource group. The `--cluster` option is no longer required, but you can still use it instead of the `--region` and `--resource-group` options.
+- Extends the expiration date of the experimental [`ibmcloud ks experimental cluster master update-versions`](/docs/openshift?topic=openshift-kubernetes-service-cli#experimental-cluster-master-update-versions-cli) command to 01 December 2026.
+- Updates dependencies to address CVEs.
 
 ## Version v1.0.905
 {: #cli-01905}

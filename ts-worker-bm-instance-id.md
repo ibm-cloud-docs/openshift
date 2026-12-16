@@ -2,10 +2,10 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift
+keywords: openshift, classic, bare metal, instance id, worker node, reload worker, hardware replacement
 
 subcollection: openshift
 
@@ -23,7 +23,7 @@ content-type: troubleshoot
 {: #bm_machine_id}
 {: support}
 
-Troubleshoot bare metal worker node instance ID issues.
+Troubleshoot and resolve inconsistent bare metal worker node instance ID errors in your Classic cluster after hardware servicing or replacement.
 {: shortdesc}
 
 

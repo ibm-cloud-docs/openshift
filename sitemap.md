@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-16"
 
 
 keywords: openshift
@@ -583,6 +583,44 @@ subcollection: openshift
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
 
+    * [15 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1526)
+
+        * Openshift AI cluster add-on patch updates.
+
+    * [14 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1426)
+
+        * Cluster autoscaler cluster add-on patch updates.
+
+        * Openshift AI cluster add-on patch updates.
+
+        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+
+    * [12 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1226)
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
+
+    * [11 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1126)
+
+        * IBM Object CSI Driver cluster add-on patch updates.
+
+        * CLI version 1.0.907 is available.
+
+        * OpenShift Virtualization cluster add-on patch updates.
+
+    * [10 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1026)
+
+        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
+
+    * [9 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0926)
+
+        * Add-on Istio version `1.32` is available.
+
+    * [3 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0326)
+
+        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+
     * [2 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0226)
 
         * Red Hat OpenShift clusters in Chennai Satellite locations
@@ -854,6 +892,8 @@ subcollection: openshift
         * CLI version 1.0.829 is available.
 
         * VPC Block CSI Driver cluster add-on patch updates.
+
+        * OpenShift Data Foundation cluster add-on patch updates.
 
     * [18 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1826)
 
@@ -2330,8 +2370,8 @@ subcollection: openshift
 [Migrate a VM using the Migration Toolkit for Virtualization](https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization){: external}
 
 
-## Classic to VPC migration
-{: #sitemap_classic_to_vpc_migration1}
+## Classic to VPC migration tutorials
+{: #sitemap_classic_to_vpc_migration_tutorials}
 
 
 [Migration wizard quickstart guide](/docs/openshift?topic=openshift-vpc-migrate-quickstart#vpc-migrate-quickstart)
@@ -3181,6 +3221,8 @@ subcollection: openshift
 
 * [What is migrated automatically](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-auto)
 
+* [Migrate custom domain Ingress Controllers](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-custom-ingress)
+
 * [Monitor migration status](/docs/openshift?topic=openshift-vpc-migrate-global-resources#vpc-migrate-global-monitor)
 
     * [From the console](/docs/openshift?topic=openshift-vpc-migrate-global-resources&interface=ui#vpc-migrate-global-monitor-ui)
@@ -3450,7 +3492,11 @@ subcollection: openshift
 
 * [Setting the trusted profile for a cluster or resource group](/docs/openshift?topic=openshift-configure-trusted-profile&interface=api#tp-set-cluster-rg)
 
-* [Limitations and considerations](/docs/openshift?topic=openshift-configure-trusted-profile&interface=api#tp-limitations)
+    * [Setting a trusted profile in the console](/docs/openshift?topic=openshift-configure-trusted-profile&interface=ui#tp-set-ui)
+
+    * [Setting a trusted profile from the CLI](/docs/openshift?topic=openshift-configure-trusted-profile&interface=cli#tp-set-cli)
+
+* [Limitations and considerations](/docs/openshift?topic=openshift-configure-trusted-profile&interface=cli#tp-limitations)
 
 [Understanding Classic infrastructure credentials](/docs/openshift?topic=openshift-classic-credentials#classic-credentials)
 
@@ -3644,35 +3690,111 @@ subcollection: openshift
 
 * [Next steps](/docs/openshift?topic=openshift-pse-to-cbr-migration&interface=cli#pse-cbr-next)
 
-[Creating confidential containers](/docs/openshift?topic=openshift-confidential-containers#confidential-containers)
+[Choosing how to run sandboxed containers](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-overview)
+
+* [Which option do I need?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-choose)
+
+* [How do the options differ?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-compare)
+
+* [Why do I need a bare metal worker for the `kata` runtime class?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-why-bm)
+
+* [Which operator version do I need?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-version)
+
+* [How do I check which runtime class a pod uses?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-runtimeclass)
+
+* [Where do I get help?](/docs/openshift?topic=openshift-sandboxed-containers-overview#sandboxed-containers-help)
+
+[Creating confidential containers with peer pods](/docs/openshift?topic=openshift-confidential-containers#confidential-containers)
 
 * [What are confidential containers?](/docs/openshift?topic=openshift-confidential-containers#what-is-it?)
 
 * [Prerequisites](/docs/openshift?topic=openshift-confidential-containers#prerequisites)
 
-* [Step 1: Installing the operator](/docs/openshift?topic=openshift-confidential-containers#install-operator)
+* [Step 1: Install the operator](/docs/openshift?topic=openshift-confidential-containers#install-operator)
 
-* [Step 2: Setting up the CLI](/docs/openshift?topic=openshift-confidential-containers#cli-setup)
+* [Step 2: Set up the CLI](/docs/openshift?topic=openshift-confidential-containers#cli-setup)
 
-* [Step 3: Importing the peer pod image](/docs/openshift?topic=openshift-confidential-containers#peer-pod-image)
+* [Step 3: Import the peer pod image](/docs/openshift?topic=openshift-confidential-containers#peer-pod-image)
 
-* [Step 4: Creating an API key or trusted profile](/docs/openshift?topic=openshift-confidential-containers#api-key-or-trusted-profile)
+* [Step 4: Create an API key or trusted profile](/docs/openshift?topic=openshift-confidential-containers#api-key-or-trusted-profile)
 
-* [Step 5: Creating an SSH key (Optional)](/docs/openshift?topic=openshift-confidential-containers#ssh-key)
+* [Step 5: Create an SSH key (Optional)](/docs/openshift?topic=openshift-confidential-containers#ssh-key)
 
-* [Step 6: Configuring confidential containers](/docs/openshift?topic=openshift-confidential-containers#configure-confidential-containers)
+* [Step 6: Configure confidential containers](/docs/openshift?topic=openshift-confidential-containers#configure-confidential-containers)
 
     * [Monitoring and adjusting peer pods limits](/docs/openshift?topic=openshift-confidential-containers#monitor-peerpods-limits)
 
-* [Step 7: Configuring a trust authority](/docs/openshift?topic=openshift-confidential-containers#trustee)
+* [Step 7: Configure a trust authority](/docs/openshift?topic=openshift-confidential-containers#trustee)
 
-* [Step 8: Running a confidential container workload](/docs/openshift?topic=openshift-confidential-containers#run-workload)
+* [Step 8: Run a confidential container workload](/docs/openshift?topic=openshift-confidential-containers#run-workload)
 
 * [Removing workloads and tools](/docs/openshift?topic=openshift-confidential-containers#uninstall)
 
     * [Removing workloads](/docs/openshift?topic=openshift-confidential-containers#uninstall_workloads)
 
     * [Uninstalling the operator](/docs/openshift?topic=openshift-confidential-containers#uninstall_operator)
+
+[Setting up Red Hat build of Trustee for confidential containers](/docs/openshift?topic=openshift-confidential-containers-trustee#confidential-containers-trustee)
+
+* [Before you begin](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-prereqs)
+
+* [Step 1: Install the operator](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-install-operator)
+
+* [Step 2: Create the trustee](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-create)
+
+* [Step 3: Add a secret](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-add-secret)
+
+* [Step 4: Point the peer pods at the trustee](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-initdata)
+
+* [Step 5: Verify](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-verify)
+
+* [The trustee needs a full, valid certificate chain](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-certificate)
+
+* [Restricting which pods get secrets](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-enforce)
+
+* [Troubleshooting](/docs/openshift?topic=openshift-confidential-containers-trustee#trustee-troubleshooting)
+
+[Enforcing signed container images in confidential containers](/docs/openshift?topic=openshift-confidential-containers-image-signing#confidential-containers-image-signing)
+
+* [Before you begin](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-prereqs)
+
+* [Step 1: Create the signing key pair](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-key)
+
+* [Step 2: Sign your images](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-sign)
+
+* [Step 3: Add the image policy to the INITDATA](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-initdata)
+
+* [Step 4: Test the policy with one pod](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-test)
+
+* [Step 5: Enforce signed images in the cluster](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-enable)
+
+    * [Turning enforcement off](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-rollback)
+
+* [Step 6: Prevent pods from overriding the policy](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-lock)
+
+* [Using the OpenShift internal registry](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-internal-registry)
+
+* [Maintaining image signing](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-day2)
+
+* [Troubleshooting image signing](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-ts)
+
+* [Limitations](/docs/openshift?topic=openshift-confidential-containers-image-signing#image-signing-limits)
+
+[Running pods in VMs on bare metal workers with the kata runtime class](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata)
+
+* [Prerequisites](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-prereqs)
+
+* [Step 1: Install the operator](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-operator)
+
+* [Step 2: Configure the operator to run pods on the worker](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-gates)
+
+* [Step 3: Install the runtime on the workers](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-kataconfig)
+
+* [Step 4: Verify that each worker is ready](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-verify)
+
+* [Step 5: Run a test workload](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-test)
+
+* [Limitations](/docs/openshift?topic=openshift-sandboxed-containers-kata#sandboxed-containers-kata-gaps)
 
 [Configuring security context constraints](/docs/openshift?topic=openshift-openshift_scc#openshift_scc)
 
@@ -4923,11 +5045,31 @@ subcollection: openshift
 
 [Storage overview](/docs/openshift?topic=openshift-storage-plan#storage-plan)
 
+* [Storage options at a glance](/docs/openshift?topic=openshift-storage-plan#storage-plan-comparison)
+
+* [How to choose your storage type](/docs/openshift?topic=openshift-storage-plan#storage-plan-how-to-choose)
+
 * [Non-persistent storage options](/docs/openshift?topic=openshift-storage-plan#storage-plan-non-persistent)
 
-* [Single zone clusters](/docs/openshift?topic=openshift-storage-plan#storage-plan-single-zone)
+* [Single zone cluster storage](/docs/openshift?topic=openshift-storage-plan#storage-plan-single-zone)
 
-* [Multizone clusters](/docs/openshift?topic=openshift-storage-plan#storage-plan-multizone)
+    * [{{site.data.keyword.filestorage_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-file-classic)
+
+    * [{{site.data.keyword.blockstorageshort}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-block-classic)
+
+    * [{{site.data.keyword.filestorage_vpc_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-file-vpc)
+
+    * [{{site.data.keyword.block_storage_is_short}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-block-vpc)
+
+* [Multizone cluster storage](/docs/openshift?topic=openshift-storage-plan#storage-plan-multizone)
+
+    * [{{site.data.keyword.cos_full_notm}}](/docs/openshift?topic=openshift-storage-plan#storage-plan-cos)
+
+    * [Portworx](/docs/openshift?topic=openshift-storage-plan#storage-plan-portworx)
+
+    * [OpenShift Data Foundation](/docs/openshift?topic=openshift-storage-plan#storage-plan-odf)
+
+    * [{{site.data.keyword.cloud_notm}} Databases](/docs/openshift?topic=openshift-storage-plan#storage-plan-databases)
 
 * [Next steps](/docs/openshift?topic=openshift-storage-plan#plan-document-next)
 
@@ -5169,7 +5311,7 @@ subcollection: openshift
 
 * [Zonal file shares — Setting up encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-dp2-eit)
 
-* [Regional file shares — Setting up encryption in transit (Beta)](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
+* [Regional file shares — Setting up encryption in transit](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit)
 
     * [How it works](/docs/openshift?topic=openshift-storage-file-vpc-eit#vpc-file-rfs-eit-how)
 
@@ -5775,16 +5917,6 @@ subcollection: openshift
 * [Migrating Portworx encrypted volumes](/docs/openshift?topic=openshift-migrate_hpcs_kp_px#hpcs-kp-migration-px-steps)
 
 [IBM Cloud storage utilities](/docs/openshift?topic=openshift-utilities#utilities)
-
-* [Classic: Installing the IBM Cloud Block Storage Attacher plug-in (beta)](/docs/openshift?topic=openshift-utilities#block_storage_attacher)
-
-    * [Updating the IBM Cloud Block Storage Attacher plug-in](/docs/openshift?topic=openshift-utilities#update_block_attacher)
-
-    * [Removing the IBM Cloud Block Volume Attacher plug-in](/docs/openshift?topic=openshift-utilities#remove_block_attacher)
-
-* [Classic: Manually adding block storage to specific worker nodes](/docs/openshift?topic=openshift-utilities#manual_block)
-
-* [Classic: Attaching raw block storage to non-SDS worker nodes](/docs/openshift?topic=openshift-utilities#attach_block)
 
 * [VPC: Adding raw {{site.data.keyword.block_storage_is_short}} to VPC worker nodes by using the API](/docs/openshift?topic=openshift-utilities#vpc_api_attach)
 
@@ -6435,46 +6567,6 @@ subcollection: openshift
 
 * [Next steps](/docs/openshift?topic=openshift-virt-plan#virt-plan-next-steps)
 
-[Setting up storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-setup)
-
-* [Before you begin](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-prereqs)
-
-* [Setting up OpenShift Data Foundation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf)
-
-    * [Prerequisites for ODF](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-prereqs)
-
-    * [Installing ODF from the console](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-ui)
-
-    * [Installing ODF from the CLI](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-cli)
-
-    * [Verifying ODF installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-verify)
-
-* [Option 2: Setting up VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file)
-
-    * [Prerequisites for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-prereqs)
-
-    * [Step 1: Disable VPC Block Storage as default](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-disable-block)
-
-    * [Step 2: Install the VPC File CSI driver](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-install)
-
-    * [Step 3: Set a default storage class](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-default)
-
-    * [Step 4: Configure storage profiles for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-profiles)
-
-    * [Verifying VPC File Storage installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-verify)
-
-* [Storage comparison](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-comparison)
-
-* [Troubleshooting storage setup](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-troubleshoot)
-
-    * [ODF installation fails](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-odf-fail)
-
-    * [VPC File Storage PVCs remain pending](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-vpc-pending)
-
-    * [Storage profiles not updated](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-profiles)
-
-* [Next steps](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-next-steps)
-
 [Installing the operator](/docs/openshift?topic=openshift-oc-virtualization#oc-virtualization)
 
 * [Before you begin](/docs/openshift?topic=openshift-oc-virtualization#virt-install-prereqs)
@@ -6518,6 +6610,52 @@ subcollection: openshift
 * [Troubleshooting](/docs/openshift?topic=openshift-virt-vpc-file-vm-create#virt-vpc-file-vm-create-troubleshooting)
 
 * [Next steps](/docs/openshift?topic=openshift-virt-vpc-file-vm-create#virt-vpc-file-vm-create-next)
+
+[Setting up storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-setup)
+
+* [Before you begin](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-prereqs)
+
+* [Setting up OpenShift Data Foundation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf)
+
+    * [Prerequisites for ODF](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-prereqs)
+
+    * [Installing ODF from the console](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-ui)
+
+    * [Installing ODF from the CLI](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-cli)
+
+    * [Verifying ODF installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-odf-verify)
+
+* [Option 2: Setting up VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file)
+
+    * [Why and when to use File Storage for VPC](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-why-when)
+
+    * [Prerequisites for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-prereqs)
+
+    * [Step 1: Disable VPC Block Storage as default](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-disable-block)
+
+    * [Step 2: Install the VPC File CSI driver](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-install)
+
+    * [Step 3: Set a default storage class](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-default)
+
+    * [Step 4: Configure storage profiles for VPC File Storage](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-profiles)
+
+    * [Step 5: Configure the default VolumeSnapshotClass](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-snapshotclass)
+
+    * [Step 6: Verifying VPC File Storage installation](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-verify)
+
+    * [Planning considerations and best practices](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-vpc-file-best-practices)
+
+* [Storage comparison](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-comparison)
+
+* [Troubleshooting storage setup](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-troubleshoot)
+
+    * [ODF installation fails](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-odf-fail)
+
+    * [VPC File Storage PVCs remain pending](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-vpc-pending)
+
+    * [Storage profiles not updated](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-ts-profiles)
+
+* [Next steps](/docs/openshift?topic=openshift-virt-storage-setup#virt-storage-next-steps)
 
 [Managing virtual network interfaces](/docs/openshift?topic=openshift-vni-virtualization#vni-virtualization)
 
@@ -6738,9 +6876,13 @@ subcollection: openshift
 
 * [Enabling Telemetry](/docs/openshift?topic=openshift-telemetry#telemetry_enable)
 
-* [Disabling Telemetry](/docs/openshift?topic=openshift-telemetry#oc_disable_telemetry_reports)
+    * [Enabling Telemetry during cluster creation in the console](/docs/openshift?topic=openshift-telemetry&interface=ui#telemetry-enable-ui)
 
-* [Checking if Telemetry is enabled for a cluster](/docs/openshift?topic=openshift-telemetry#telemetry_check)
+    * [Enabling Telemetry for an existing cluster in the CLI](/docs/openshift?topic=openshift-telemetry&interface=cli#telemetry-enable-cli)
+
+* [Disabling Telemetry](/docs/openshift?topic=openshift-telemetry&interface=cli#oc_disable_telemetry_reports)
+
+* [Checking if Telemetry is enabled for a cluster](/docs/openshift?topic=openshift-telemetry&interface=cli#telemetry_check)
 
 [{{site.data.keyword.logs_full_notm}} events](/docs/openshift?topic=openshift-at_events_ref#at_events_ref)
 
@@ -6837,6 +6979,10 @@ subcollection: openshift
 [4.22 version change log](/docs/openshift?topic=openshift-openshift_changelog_422#openshift_changelog_422)
 
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_422#changelog_overview_422)
+
+* [14 December 2026, Worker node fix pack 4.22.25_1532_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42225_1532_openshift_W)
+
+* [10 December 2026, Master fix pack 4.22.20_1530_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms_master-42220_1530_openshift_M)
 
 * [30 November 2026, Worker node fix pack 4.22.22_1531_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42222_1531_openshift_W)
 
@@ -6966,6 +7112,10 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_421#changelog_overview_421)
 
 * [Version 4.21](/docs/openshift?topic=openshift-openshift_changelog_421#421_components)
+
+* [14 December 2026, Worker node fix pack 4.21.45_1543_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42145_1543_openshift_W)
+
+* [10 December 2026, Master fix pack 4.21.40_1541_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms_master-42140_1541_openshift_M)
 
 * [30 November 2026, Worker node fix pack 4.21.42_1542_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42142_1542_openshift_W)
 
@@ -7123,6 +7273,10 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_420#changelog_overview_420)
 
 * [Version 4.20](/docs/openshift?topic=openshift-openshift_changelog_420#420_components)
+
+* [14 December 2026, Worker node fix pack 4.20.49_1574_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42049_1574_openshift_W)
+
+* [10 December 2026, Master fix pack 4.20.44_1572_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms_master-42044_1572_openshift_M)
 
 * [30 November 2026, Worker node fix pack 4.20.46_1573_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42046_1573_openshift_W)
 
@@ -7288,6 +7442,10 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_419#changelog_overview_419)
 
 * [Version 4.19](/docs/openshift?topic=openshift-openshift_changelog_419#419_components)
+
+* [14 December 2026, Worker node fix pack 4.19.58_1605_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41958_1605_openshift_W)
+
+* [10 December 2026, Master fix pack 4.19.53_1603_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms_master-41953_1603_openshift_M)
 
 * [30 November 2026, Worker node fix pack 4.19.55_1604_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41955_1604_openshift_W)
 
@@ -7487,6 +7645,10 @@ subcollection: openshift
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_418#changelog_overview_418)
 
 * [Version 4.18](/docs/openshift?topic=openshift-openshift_changelog_418#418_components)
+
+* [14 December 2026, Worker node fix pack 4.18.62_1619_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41862_1619_openshift_W)
+
+* [10 December 2026, Master fix pack 4.18.59_1617_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms_master-41859_1617_openshift_M)
 
 * [30 November 2026, Worker node fix pack 4.18.60_1618_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41860_1618_openshift_W)
 
@@ -7748,6 +7910,10 @@ subcollection: openshift
 * [`zone` commands](/docs/openshift?topic=openshift-icks_map#icks_map_zone)
 
 [{{site.data.keyword.containerlong_notm}} CLI plug-in reference](/docs/openshift?topic=openshift-kubernetes-service-cli#kubernetes-service-cli)
+
+* [Global options](/docs/openshift?topic=openshift-kubernetes-service-cli#ks-cli-global-options)
+
+* [`ibmcloud ks help`](/docs/openshift?topic=openshift-kubernetes-service-cli#help-cli)
 
 * [Api commands](/docs/openshift?topic=openshift-kubernetes-service-cli#api-cli)
 
@@ -8471,6 +8637,8 @@ subcollection: openshift
 
 [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog#cs_cli_changelog)
 
+* [Version v1.0.907](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01907)
+
 * [Version v1.0.905](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01905)
 
 * [Version v1.0.904](/docs/openshift?topic=openshift-cs_cli_changelog#cli-01904)
@@ -8903,6 +9071,8 @@ subcollection: openshift
 
 * [Version 2.0.0](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-2.0.0)
 
+    * [14 December 2026, Version 2.0.0 - v200-24-0_388364591](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-24-0_388364591)
+
     * [09 November 2026, Version 2.0.0 - v200-23-0_383663343](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-23-0_383663343)
 
     * [05 November 2026, Version 2.0.0 - v200-22-0_380357599](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-22-0_380357599)
@@ -8938,6 +9108,8 @@ subcollection: openshift
     * [02 December 2025, Version 2.0.0 - v200-2_302959219](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-2_302959219)
 
 * [Version 1.2.4](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-1.2.4)
+
+    * [14 December 2026, Version 1.2.4 - v124-20-0_388383121](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v124-20-0_388383121)
 
     * [09 November 2026, Version 1.2.4 - v124-19-0_383663199](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v124-19-0_383663199)
 
@@ -9119,6 +9291,8 @@ subcollection: openshift
 
 * [Version 1.0.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-1.0.0)
 
+    * [03 December 2026, Version 1.0.0 - 1.0.0_388151168](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-100_388151168)
+
     * [27 October 2026, Version 1.0.0 - 1.0.0_379112580](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-100_379112580)
 
     * [05 October 2026, Version 1.0.0 - 1.0.0_373100393](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer#cl-add-ons-ibm-cloud-image-key-synchronizer-100_373100393)
@@ -9183,6 +9357,8 @@ subcollection: openshift
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-1.0)
 
+    * [11 December 2026, Version 1.0 - v1.0.33_386626851](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1033_386626851)
+
     * [09 November 2026, Version 1.0 - v1.0.32_384363918](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1032_384363918)
 
     * [29 October 2026, Version 1.0 - v1.0.31_379588168](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1031_379588168)
@@ -9222,6 +9398,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-supported-versions)
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
+
+    * [12 December 2026, Version 1.0 - v1.0.72_388064304](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1072_388064304)
 
     * [01 December 2026, Version 1.0 - v1.0.71_386093802](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1071_386093802)
 
@@ -9329,7 +9507,13 @@ subcollection: openshift
 
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-supported-versions)
 
+* [Version 421](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-421)
+
+    * [15 December 2026, Version 421 - 421.0.0_TBD](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42100_TBD)
+
 * [Version 420](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-420)
+
+    * [14 December 2026, Version 420 - 420.0.7_389339316](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42007_389339316)
 
     * [10 November 2026, Version 420 - 420.0.5_383998933](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42005_383998933)
 
@@ -9344,6 +9528,8 @@ subcollection: openshift
     * [08 July 2026, Version 420 - 420.0.0_349689605](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-42000_349689605)
 
 * [Version 419](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-419)
+
+    * [14 December 2026, Version 419 - 419.1.6_389339285](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41916_389339285)
 
     * [10 November 2026, Version 419 - 419.1.5_383999138](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41915_383999138)
 
@@ -9365,6 +9551,8 @@ subcollection: openshift
 
 * [Version 418](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-418)
 
+    * [14 December 2026, Version 418 - 418.1.8_389339069](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41818_389339069)
+
     * [10 November 2026, Version 418 - 418.1.7_383999661](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41817_383999661)
 
     * [28 October 2026, Version 418 - 418.1.6_380560874](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41816_380560874)
@@ -9384,6 +9572,8 @@ subcollection: openshift
     * [11 November 2025, Version 418 - v418.0.0_295927267](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-v41800_295927267)
 
 * [Version 417](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-417)
+
+    * [14 December 2026, Version 417 - 417.1.8_389289933](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41718_389289933)
 
     * [10 November 2026, Version 417 - 417.1.7_383998828](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41717_383998828)
 
@@ -9445,7 +9635,19 @@ subcollection: openshift
 
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-supported-versions)
 
+* [Version 4.22.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.22.0)
+
+    * [10 December 2026, Version 4.22.0 - 4.22.6](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4226)
+
+    * [07 November 2026, Version 4.22.0 - 4.22.5](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4225)
+
+    * [19 August 2026, Version 4.22.0 - 4.22.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4221)
+
 * [Version 4.21.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.21.0)
+
+    * [10 December 2026, Version 4.21.0 - 4.21.16](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42116)
+
+    * [07 November 2026, Version 4.21.0 - 4.21.15](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42115)
 
     * [22 October 2026, Version 4.21.0 - 4.21.14](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42114)
 
@@ -9464,6 +9666,10 @@ subcollection: openshift
     * [11 May 2026, Version 4.21.0 - 4.21.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4211)
 
 * [Version 4.20.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.20.0)
+
+    * [10 December 2026, Version 4.20.0 - 4.20.17](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42017)
+
+    * [07 November 2026, Version 4.20.0 - 4.20.16](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42016)
 
     * [22 October 2026, Version 4.20.0 - 4.20.15](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-42015)
 
@@ -9486,6 +9692,10 @@ subcollection: openshift
     * [05 March 2026, Version 4.20.0 - 4.20.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4201)
 
 * [Version 4.19.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.19.0)
+
+    * [10 December 2026, Version 4.19.0 - 4.19.23](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41923)
+
+    * [07 November 2026, Version 4.19.0 - 4.19.22](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41922)
 
     * [22 October 2026, Version 4.19.0 - 4.19.21](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41921)
 
@@ -9512,6 +9722,10 @@ subcollection: openshift
     * [09 October 2025, Version 4.19.0 - 4.19.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4191)
 
 * [Version 4.18.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.18.0)
+
+    * [10 December 2026, Version 4.18.0 - 4.18.26](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41826)
+
+    * [07 November 2026, Version 4.18.0 - 4.18.25](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41825)
 
     * [22 October 2026, Version 4.18.0 - 4.18.24](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41824)
 
@@ -9542,6 +9756,10 @@ subcollection: openshift
     * [18 June 2025, Version 4.18.0 - 4.18.2](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4182)
 
 * [Version 4.17.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.17.0)
+
+    * [10 December 2026, Version 4.17.0 - 4.17.31](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41731)
+
+    * [07 November 2026, Version 4.17.0 - 4.17.30](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41730)
 
     * [22 October 2026, Version 4.17.0 - 4.17.29](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41729)
 
@@ -9574,6 +9792,8 @@ subcollection: openshift
     * [04 February 2025, Version 4.17.0 - 4.17.1](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4171)
 
 * [Version 4.16.0](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4.16.0)
+
+    * [07 November 2026, Version 4.16.0 - 4.16.37](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41637)
 
     * [22 October 2026, Version 4.16.0 - 4.16.36](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41636)
 
@@ -9735,6 +9955,8 @@ subcollection: openshift
 
 * [Version 4.22](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-4.22)
 
+    * [11 December 2026, Version 4.22 - v1.0.13_4.22_389054699](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1013_422_389054699)
+
     * [27 October 2026, Version 4.22 - v1.0.12_4.22_381687865](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1012_422_381687865)
 
     * [22 October 2026, Version 4.22 - v1.0.12_4.22_380378239](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1012_422_380378239)
@@ -9742,6 +9964,8 @@ subcollection: openshift
     * [14 September 2026, Version 4.22 - v1.0.10_4.22_368659156](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1010_422_368659156)
 
 * [Version 4.21](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-4.21)
+
+    * [11 December 2026, Version 4.21 - v1.0.13_4.21_389054699](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1013_421_389054699)
 
     * [27 October 2026, Version 4.21 - v1.0.12_4.21_381687865](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization#cl-add-ons-openshift-virtualization-v1012_421_381687865)
 
@@ -9938,6 +10162,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [12 December 2026, Version 2.0 - v2.0.65_388064980](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2065_388064980)
 
     * [01 December 2026, Version 2.0 - v2.0.64_386093580](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2064_386093580)
 
@@ -10226,11 +10452,11 @@ subcollection: openshift
 * [Washington DC (`wdc`)](/docs/openshift?topic=openshift-classic-flavors#washington-dc-wdc)
 
 
-## Monitoring status best practices
-{: #sitemap_monitoring_status_best_practices}
+## Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows
+{: #sitemap_monitoring_status_and_maintenance_windows}
 
 
-[Monitoring status best practices](/docs/openshift?topic=openshift-best-practices#best-practices)
+[Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows](/docs/openshift?topic=openshift-best-practices#best-practices)
 
 * [Check for upcoming maintenance windows](/docs/openshift?topic=openshift-best-practices#monbp-checmaintwin)
 
@@ -10340,6 +10566,18 @@ subcollection: openshift
 * [How can I keep my cluster in a supported state?](/docs/openshift?topic=openshift-faqs#updating_kube)
 
 * [What operations are blocked if my cluster is running an unsupported operating system?](/docs/openshift?topic=openshift-faqs#unsupported_os)
+
+* [What is the difference between the `kata` and `kata-remote` runtime classes?](/docs/openshift?topic=openshift-faqs#conf-cont-which-runtime)
+
+* [Can I run sandboxed containers on virtual server workers without TDX?](/docs/openshift?topic=openshift-faqs#conf-cont-vsi-no-tdx)
+
+* [Why do pods that use the `kata` runtime class fail with `failed to find runtime handler kata`?](/docs/openshift?topic=openshift-faqs#conf-cont-kata-crio)
+
+* [Why do pods that use the `kata` runtime class fail with `kata.kernel does not exist`?](/docs/openshift?topic=openshift-faqs#conf-cont-kata-initrd)
+
+* [Why are my worker nodes `NotReady` after I replace or restart all workers?](/docs/openshift?topic=openshift-faqs#conf-cont-replace-workers)
+
+* [Why can't I create pods after I upgrade the OpenShift sandboxed containers operator to version 1.14?](/docs/openshift?topic=openshift-faqs#conf-cont-114-webhook-policy)
 
 * [How much do confidential containers cost?](/docs/openshift?topic=openshift-faqs#conf-cont-cost)
 
@@ -10767,6 +11005,8 @@ subcollection: openshift
     * [IAM authentication error after upgrading to OSC Operator 1.12.1](/docs/openshift?topic=openshift-ts-confidential-containers#ts-conf-cont-iam-auth-error)
 
     * [Insufficient CPU error](/docs/openshift?topic=openshift-ts-confidential-containers#ts-conf-cont-insufficient-cpu)
+
+[Why do pods that use the `kata` runtime class fail to start?](/docs/openshift?topic=openshift-ts-sandboxed-containers-kata#ts-sandboxed-containers-kata)
 
 
 ### Cluster autoscaler

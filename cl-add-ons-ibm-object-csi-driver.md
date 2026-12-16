@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, IBM Object CSI Driver
@@ -59,15 +59,28 @@ Review the version history for IBM Object CSI Driver.
 {: #cl-add-ons-ibm-object-csi-driver-1.0}
 
 
-### 09 November 2026, Version 1.0 - v1.0.32_384363918
-{: #cl-add-ons-ibm-object-csi-driver-v1032_384363918}
+### 11 December 2026, Version 1.0 - v1.0.33_386626851
+{: #cl-add-ons-ibm-object-csi-driver-v1033_386626851}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-128085](https://nvd.nist.gov/vuln/detail/cve-2026-128085){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-13595](https://nvd.nist.gov/vuln/detail/cve-2026-13595){: external}, [CVE-2026-53613](https://nvd.nist.gov/vuln/detail/cve-2026-53613){: external}, [CVE-2026-53615](https://nvd.nist.gov/vuln/detail/cve-2026-53615){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-41176](https://nvd.nist.gov/vuln/detail/cve-2026-41176){: external}, [CVE-2026-114437](https://nvd.nist.gov/vuln/detail/cve-2026-114437){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, and [CVE-2026-111497](https://nvd.nist.gov/vuln/detail/cve-2026-111497){: external}.
+- Updates Go to version `1.26.12`.
+- Support for COS CSI driver deployment in RHCOS 10 worker nodes 
+- Added bucket name and object path validation 
+- Added validation for rclone config file content 
+- Added validation for s3fs parameters to reject malformed or reserved options 
+- s3fs updated to 1.97 
+- rclone updated to 1.76.0 
+
+
+### 09 November 2026, Version 1.0 - v1.0.32_384363918
+{: #cl-add-ons-ibm-object-csi-driver-v1032_384363918}
 
 - Updates Go to version `1.26.10`.
 - Remove SCC related RBAC permissions from clusterroles in IKS clusters 
 - rclone additional cli param support 
-- s3fs updated to 1.97 
+- s3fs updated to 1.95 
 
 
 ### 29 October 2026, Version 1.0 - v1.0.31_379588168

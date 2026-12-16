@@ -2,10 +2,10 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-15"
 
 
-keywords: kubernetes, release notes, openshift, {{site.data.keyword.openshiftlong_notm}}
+keywords: kubernetes, release notes, openshift, {{site.data.keyword.openshiftlong_notm}}, documentation changes, monthly release notes, changelog, what's new
 
 subcollection: openshift
 
@@ -20,7 +20,7 @@ content-type: release-note
 # Release notes
 {: #openshift-relnotes}
 
-Use the release notes to learn about the latest changes to the documentation that are grouped by month.
+Review monthly release notes and change logs to learn about the latest feature updates, improvements, and documentation changes for {{site.data.keyword.openshiftlong}}.
 {: shortdesc}
 
 Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, security bulletins, or maintenance notifications? See [{{site.data.keyword.cloud_notm}} status](https://cloud.ibm.com/status?selected=status).
@@ -28,6 +28,113 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 
 ## December 2026
 {: #openshift-dec26}
+
+
+
+### 15 December 2026
+{: #openshift-dec1526}
+{: release-note}
+
+Openshift AI cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai).
+
+
+
+### 14 December 2026
+{: #openshift-dec1426}
+{: release-note}
+
+Cluster autoscaler cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
+
+
+
+
+
+Openshift AI cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai).
+
+
+
+
+
+
+Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+:   Fix packs can be applied in the following ways. 
+:   **Classic infrastructure**: Update or reload the worker node.
+:   **VPC infrastructure**: Replace the worker node.
+:   **VPC Bare Metal**: Reload the worker node.
+:   Review the change logs for your cluster version.
+:   [Version 4.22 change log](/docs/openshift?topic=openshift-openshift_changelog_422)
+:   [Version 4.21 change log](/docs/openshift?topic=openshift-openshift_changelog_421)
+:   [Version 4.20 change log](/docs/openshift?topic=openshift-openshift_changelog_420)
+:   [Version 4.19 change log](/docs/openshift?topic=openshift-openshift_changelog_419)
+:   [Version 4.18 change log](/docs/openshift?topic=openshift-openshift_changelog_418)
+
+
+### 12 December 2026
+{: #openshift-dec1226}
+{: release-note}
+
+IBM Storage Operator cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator).
+
+VPC File CSI Driver cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver).
+
+### 11 December 2026
+{: #openshift-dec1126}
+{: release-note}
+
+
+
+IBM Object CSI Driver cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver).
+
+CLI version 1.0.907 is available.
+:   For more information, see the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
+
+
+
+OpenShift Virtualization cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-virtualization).
+
+
+### 10 December 2026
+{: #openshift-dec1026}
+{: release-note}
+
+
+
+
+
+{{site.data.keyword.openshiftlong_notm}} master fix packs are available.
+:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
+:   [Version 4.22 change log](/docs/openshift?topic=openshift-openshift_changelog_422)
+:   [Version 4.21 change log](/docs/openshift?topic=openshift-openshift_changelog_421)
+:   [Version 4.20 change log](/docs/openshift?topic=openshift-openshift_changelog_420)
+:   [Version 4.19 change log](/docs/openshift?topic=openshift-openshift_changelog_419)
+:   [Version 4.18 change log](/docs/openshift?topic=openshift-openshift_changelog_418)
+
+
+### 9 December 2026
+{: #openshift-dec0926}
+{: release-note}
+
+Add-on Istio version `1.32` is available.
+:   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
+
+### 3 December 2026
+{: #openshift-dec0326}
+{: release-note}
+
+
+
+
+
+IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer).
+
 
 
 
@@ -737,8 +844,17 @@ IBM Object CSI Driver cluster add-on patch updates.
 CLI version 1.0.829 is available.
 :   For more information, see the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
+
 VPC Block CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver).
+{: release-note}
+
+
+
+OpenShift Data Foundation cluster add-on patch updates.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation).
+
+
 
 ### 18 August 2026
 {: #openshift-aug1826}
@@ -868,11 +984,11 @@ VPC File CSI Driver cluster add-on patch updates.
 
 
 
+
+
 ### 4 August 2026
 {: #openshift-aug0426}
 {: release-note}
-
-
 
 ACM cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-acm).

@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-15"
 
 
-keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, subnet, detach
+keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, subnet, detach, portable subnet, recover subnet, load balancer failure, classic infrastructure, vlan
 
 subcollection: openshift
 
@@ -22,7 +22,7 @@ content-type: troubleshoot
 
 [Classic]{: tag-classic}
 
-Troubleshoot issues when recovering subnets in your cluster network.
+Recover failing load balancers in your Classic cluster after a portable subnet is deleted by ordering a new subnet and detaching the deleted subnet.
 {: shortdesc}
 
 

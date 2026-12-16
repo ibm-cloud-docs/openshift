@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-07"
+lastupdated: "2026-12-15"
 
 
-keywords: portworx, kubernetes, openshift
+keywords: portworx, kubernetes, openshift, remove portworx, uninstall portworx, portworx volume, delete storage node, portworx cluster
 
 subcollection: openshift
 
@@ -18,7 +18,7 @@ subcollection: openshift
 # Removing Portworx
 {: #storage_portworx_removing}
 
-Remove a [Portworx volume](#remove_pvc_apps_volumes), a [storage node](#remove_storage_node_cluster-px), or the [entire Portworx cluster](#remove_storage_node_cluster-px) if you no longer need it.
+Learn how to safely remove a Portworx volume from an app, delete a storage node, or uninstall an entire Portworx cluster from your environment.
 {: shortdesc}
 
 Some Portworx removal actions permanently delete data. Review the warnings in this topic before you continue.
@@ -28,7 +28,6 @@ Some Portworx removal actions permanently delete data. Review the warnings in th
 {: #remove_pvc_apps_volumes}
 
 When you added storage from your Portworx cluster to your app, you have three main components: the Kubernetes persistent volume claim (PVC) that requested the storage, the Kubernetes persistent volume (PV) that is mounted to your pod and described in the PVC, and the Portworx volume that blocks space on the physical disks of your Portworx cluster. To remove storage from your app, you must remove all components.
-{: shortdesc}
 
 1. List the PVCs in your cluster and note the **NAME** of the PVC, and the name of the PV that is bound to the PVC and shown as **VOLUME**.
     ```sh

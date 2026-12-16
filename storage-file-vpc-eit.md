@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-28"
+lastupdated: "2026-12-09"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, file, encryption, transit, EIT, stunnel, regional, RFS
@@ -26,6 +26,9 @@ Use encryption in transit (EIT) to protect data as it moves between your worker 
 
 ## Zonal file shares — Setting up encryption in transit
 {: #vpc-file-dp2-eit}
+
+Encryption in transit for zonal file shares (`dp2` profile) is a Beta feature with limited availability.
+{: important}
 
 If you choose to use encryption in transit, balance your security requirements with performance needs. Encrypting data in transit can affect performance because data must be encrypted and decrypted at the endpoints. For more information, see [VPC Encryption in Transit](/docs/vpc?topic=vpc-file-storage-vpc-about&interface=ui#fs-eit).
 
@@ -169,15 +172,12 @@ If you encounter issues with EIT after completing these steps, see the following
 - [Why do I see a `MetadataServiceNotEnabled` error?](/docs/openshift?topic=openshift-ts-storage-vpc-file-eit-metadata)
 {: tip}
 
-## Regional file shares — Setting up encryption in transit (Beta)
+## Regional file shares — Setting up encryption in transit
 {: #vpc-file-rfs-eit}
 
 Regional File Storage (RFS) with encryption in transit (EIT) provides secure, TLS-encrypted NFS connections for file shares across multiple availability zones within a region. The {{site.data.keyword.filestorage_vpc_short}} add-on automatically manages a stunnel sidecar on each worker node that wraps all NFS traffic in TLS 1.3 or higher, transparent to your applications.
 
 For background on Regional File Storage, see [Regional file storage overview](/docs/vpc?topic=vpc-file-storage-vpc-about&interface=ui#regional-file-storage-overview).
-
-RFS with EIT is available as Beta support only and is recommended for experimental use only. Do not use this feature in production workloads.
-{: beta}
 
 ### How it works
 {: #vpc-file-rfs-eit-how}

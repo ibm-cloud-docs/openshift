@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-05"
+lastupdated: "2026-12-10"
 
 
 keywords: kubernetes, openshift, red hat, red hat openshift
@@ -116,7 +116,7 @@ In this tutorial, you create the following resources by using the CLI. There are
 
     ```sh
     Client Version: v4.21.0
-    Kubernetes Version: v1.36.5.2
+    Kubernetes Version: v1.36.6.2
     ```
     {: screen}
 

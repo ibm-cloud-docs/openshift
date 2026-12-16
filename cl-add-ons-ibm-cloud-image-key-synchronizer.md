@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-10"
 
 
 keywords: change log, version history, IBM Cloud Image Key Synchronizer
@@ -50,6 +50,12 @@ Review the version history for IBM Cloud Image Key Synchronizer.
 
 ## Version 1.0.0
 {: #cl-add-ons-ibm-cloud-image-key-synchronizer-1.0.0}
+
+
+### 03 December 2026, Version 1.0.0 - 1.0.0_388151168
+{: #cl-add-ons-ibm-cloud-image-key-synchronizer-100_388151168}
+
+- No feature changes. Updates dependencies and base images to the latest versions.
 
 
 ### 27 October 2026, Version 1.0.0 - 1.0.0_379112580
