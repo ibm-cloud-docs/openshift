@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-16"
 
 
 keywords: openshift
@@ -88,7 +88,7 @@ If you entered the correct information on the {{site.data.keyword.cloud_notm}} c
 {: shortdesc}
 
 1. Verify that the cluster that you want to use meets the [minimum hardware requirements for Portworx](https://docs.portworx.com/portworx-enterprise/platform/prerequisites){: external}.
-2. If you want to use a virtual machine cluster, make sure that you [added raw, unformatted, and unmounted block storage](/docs/openshift?topic=openshift-utilities#manual_block) to your cluster so that Portworx can include the disks into the Portworx storage layer.
+2. If you want to use a virtual machine cluster, make sure that you added raw, unformatted, and unmounted block storage to your cluster so that Portworx can include the disks into the Portworx storage layer. For VPC clusters, see [Attaching raw {{site.data.keyword.block_storage_is_short}} to VPC worker nodes by using the CLI](/docs/openshift?topic=openshift-utilities#vpc_cli_attach).
 
 
 ## Step 3: Reach out to Portworx and IBM

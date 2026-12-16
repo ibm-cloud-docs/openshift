@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-16"
 
 
 keywords: change log, version history, Object Storage plug in
@@ -37,6 +37,7 @@ Review the version history for Object Storage plug in.
 - Enforce the secret's allowed_ns validation check when ibm.io/validate-bucket is `no` 
 - Support for RHCOS 10 worker nodes
 - Support RHEL matrix: s3fs fuse 1.95 for RHEL 8, s3fs fuse 1.97 for RHEL 9 and RHEL 10
+- 
 
 
 ### 02 November 2026, Version 2.2 - 2.2.61

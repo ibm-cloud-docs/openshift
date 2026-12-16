@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-16"
 
 
 keywords: portworx, kubernetes, openshift
@@ -51,7 +51,7 @@ Review the following Portworx limitations.
     1. Infrastructure provider: For Satellite clusters, make sure to add block storage volumes to your hosts before attaching them to your location. If you use classic infrastructure, you must choose a bare metal flavor for the worker nodes. For classic clusters, virtual machines have only 1000 Mbps of networking speed, which is not sufficient to run production workloads with Portworx. Instead, provision Portworx on bare metal machines for the best performance.
     2. Worker node flavor: Choose an SDS or bare metal flavor. If you want to use virtual machines, use a worker node with 8 vCPU and 8 GB memory or more.
     3. Minimum number of workers: Two worker nodes per zone across three zones, for a minimum total of six worker nodes.
-1. **VPC and non-SDS classic worker nodes only**: [Create raw, unformatted, and unmounted block storage](/docs/openshift?topic=openshift-utilities#manual_block).
+1. **VPC only**: [Attach raw, unformatted, and unmounted block storage](/docs/openshift?topic=openshift-utilities#vpc_cli_attach).
 1. Choose the Portworx metadata store that fits your environment. For most environments, you can use the internal Portworx KVDB. If you use an external etcd-based store, review [Setting up the Portworx key-value store](/docs/openshift?topic=openshift-storage_portworx_kv_store).
 1. **Optional** [Set up encryption](/docs/openshift?topic=openshift-storage_portworx_encryption).
 1. [Install Portworx](/docs/openshift?topic=openshift-storage_portworx_deploy).

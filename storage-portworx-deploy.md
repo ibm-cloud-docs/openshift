@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-24"
+lastupdated: "2026-12-16"
 
 
 keywords: portworx, kubernetes, openshift
@@ -31,7 +31,7 @@ Before you begin:
 
 - [Create or use an existing cluster](/docs/openshift?topic=openshift-clusters).
 
-- If you want to use non-SDS worker nodes in a classic cluster [add a block storage device to your worker node](/docs/openshift?topic=openshift-utilities#manual_block).
+- If you want to use non-SDS worker nodes, [prepare your cluster for Portworx](/docs/openshift?topic=openshift-storage_portworx_preparing).
 
 - Choose if you want to [use the internal Portworx key-value database (KVDB)](/docs/openshift?topic=openshift-storage_portworx_kv_store) or [create a Databases for etcd service instance](/docs/openshift?topic=openshift-storage_portworx_kv_store) to store the Portworx configuration and metadata.
 

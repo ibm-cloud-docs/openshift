@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-03"
+lastupdated: "2026-12-16"
 
 
 keywords: portworx, kubernetes, openshift
@@ -104,7 +104,7 @@ Contact Portworx support by using one of the following methods.
 ## Next steps
 {: #about-px-next}
 
-To get started, [create a cluster with an SDS worker pool of at least three worker nodes](/docs/openshift?topic=openshift-clusters). If you want to include non-SDS worker nodes in your Portworx cluster, [add raw block storage](/docs/openshift?topic=openshift-utilities#manual_block) to each worker node. After your cluster is prepared, [install Portworx](/docs/openshift?topic=openshift-storage_portworx_deploy) in your cluster and create your first hyper-converged storage cluster.
+To get started, [create a cluster with an SDS worker pool of at least three worker nodes](/docs/openshift?topic=openshift-clusters). If you want to include non-SDS worker nodes in your Portworx cluster, [add raw block storage](/docs/openshift?topic=openshift-storage_portworx_preparing) to each worker node. After your cluster is prepared, [install Portworx](/docs/openshift?topic=openshift-storage_portworx_deploy) in your cluster and create your first hyper-converged storage cluster.
 
 ## Explore other Portworx features
 {: #features}
