@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-07"
+lastupdated: "2026-12-16"
 
 
 keywords: portworx, kubernetes, openshift
@@ -37,7 +37,7 @@ To include your cluster in a Portworx disaster recovery configuration:
 3. Configure disaster recovery for your cluster. 
     **Metro DR**:
     1. Choose at least two {{site.data.keyword.redhat_openshift_notm}} clusters that are located in the same region. If you have one cluster only, you can still configure this cluster for metro disaster recovery, but Portworx can't do a proper failover until a second cluster is configured.
-    2. Make sure that all your clusters have sufficient [raw and unformatted block storage](/docs/openshift?topic=openshift-utilities#manual_block) so that you can build your Portworx storage layer.
+    2. Make sure that all your clusters have sufficient raw and unformatted block storage so that you can build your Portworx storage layer. For more information, see [Preparing your cluster for Portworx](/docs/openshift?topic=openshift-storage_portworx_preparing).
     3. Set up a supported external etcd-based store for your Portworx key-value store. Because both {{site.data.keyword.redhat_openshift_notm}} clusters must share the key-value store, you can't use the internal Portworx KVDB.
     4. Optional: Decide if you want to set up [encryption for your Portworx volumes](/docs/openshift?topic=openshift-storage_portworx_encryption).
     5. Follow the instructions to [install Portworx](/docs/openshift?topic=openshift-storage_portworx_deploy) with the disaster recovery plan in both of your clusters. If you installed Portworx without the disaster recovery plan in one of your clusters already, you must reinstall Portworx in that cluster with the disaster recovery plan. Make sure that you select the external etcd-based metadata store option and that you enter the same API endpoint and Kubernetes secret name in both clusters.
@@ -45,7 +45,7 @@ To include your cluster in a Portworx disaster recovery configuration:
 
     **Asynchronous DR**:
     1. Choose at least two {{site.data.keyword.redhat_openshift_notm}} clusters that are located in different regions. If you have one cluster only, you can still configure this cluster for asynchronous disaster recovery, but Portworx can't do a proper failover until a second cluster is configured.
-    2. Make sure that all your clusters have sufficient [raw and unformatted block storage](/docs/openshift?topic=openshift-utilities#manual_block) so that you can build your Portworx storage layer.
+    2. Make sure that all your clusters have sufficient raw and unformatted block storage so that you can build your Portworx storage layer. For more information, see [Preparing your cluster for Portworx](/docs/openshift?topic=openshift-storage_portworx_preparing).
     3. Review your [options to configure a Portworx key-value store](/docs/openshift?topic=openshift-storage_portworx_kv_store). Because both clusters are in different regions, each cluster must use its own key-value store. You can use the internal Portworx KVDB or another supported external etcd-based store.
     4. Enable Portworx [volume encryption](/docs/openshift?topic=openshift-storage_portworx_encryption) for both of your clusters. The {{site.data.keyword.keymanagementservicelong_notm}} credentials are later used by Portworx to encrypt data traffic between the clusters.
     5. Follow the instructions to [install Portworx](/docs/openshift?topic=openshift-storage_portworx_deploy) with the disaster recovery plan in both of your clusters. If you installed Portworx without the disaster recovery plan in one of your clusters already, you must re-install Portworx in that cluster with the disaster recovery plan. Make sure that you configure the Portworx key-value store that each cluster uses.

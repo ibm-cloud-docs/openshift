@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-16"
 
 
 keywords: openshift
@@ -5917,16 +5917,6 @@ subcollection: openshift
 * [Migrating Portworx encrypted volumes](/docs/openshift?topic=openshift-migrate_hpcs_kp_px#hpcs-kp-migration-px-steps)
 
 [IBM Cloud storage utilities](/docs/openshift?topic=openshift-utilities#utilities)
-
-* [Classic: Installing the IBM Cloud Block Storage Attacher plug-in (beta)](/docs/openshift?topic=openshift-utilities#block_storage_attacher)
-
-    * [Updating the IBM Cloud Block Storage Attacher plug-in](/docs/openshift?topic=openshift-utilities#update_block_attacher)
-
-    * [Removing the IBM Cloud Block Volume Attacher plug-in](/docs/openshift?topic=openshift-utilities#remove_block_attacher)
-
-* [Classic: Manually adding block storage to specific worker nodes](/docs/openshift?topic=openshift-utilities#manual_block)
-
-* [Classic: Attaching raw block storage to non-SDS worker nodes](/docs/openshift?topic=openshift-utilities#attach_block)
 
 * [VPC: Adding raw {{site.data.keyword.block_storage_is_short}} to VPC worker nodes by using the API](/docs/openshift?topic=openshift-utilities#vpc_api_attach)
 
