@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, block, debug, help
@@ -53,7 +53,6 @@ Follow the steps to review any error messages related to pod deployment.
     oc logs <pod_name>
     ```
     {: pre}
-    
 
 1. [Review the {{site.data.keyword.blockstorageshort}} troubleshooting documentation for steps to resolve common errors](/docs/openshift?topic=openshift-sitemap#sitemap_block_storage).  
 
@@ -106,7 +105,6 @@ Some issues can be resolved by restarting and redeploying your pods. Follow the 
     ibmcloud plugin update
     ```
     {: pre}
-    
 
 ## Verifying that the storage driver and plug-in pods show a status of **Running**
 {: #debug_storage_block_driver_plugin}
@@ -122,7 +120,7 @@ Follow the steps to check the status of your storage driver and plug-in pods and
     {: pre}
 
 1. If the storage driver and plug-in pods don't show a **Running** status, get more details of the pod to find the root cause. Depending on the status of your pod, the following commands might fail.
-    
+
     1. Get the names of the containers that run in the driver pod.
 
         ```sh
@@ -143,7 +141,6 @@ Follow the steps to check the status of your storage driver and plug-in pods and
         cat logs.txt
         ```
         {: pre}
-        
 
 1. If the storage driver and plug-in pods don't show a **Running** status, get more details of the pod to find the root cause. Depending on the status of your pod, you might not be able to execute all the following commands.
     1. Get the names of the containers that run in the driver pod.
@@ -183,7 +180,7 @@ Follow the steps to check the status of your PVC and review any error messages.
     {: pre}
 
     * If the PVC shows a status of **Bound**, the PVC is successfully provisioned.
-     
+
        Example output  
       ```sh
       NAME         STATUS    VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS                AGE
@@ -197,7 +194,7 @@ Follow the steps to check the status of your PVC and review any error messages.
       oc describe pvc <pvc_name>
       ```
       {: pre}
-      
+
       Example output
       ```sh
       Name:          local-pvc
@@ -218,7 +215,6 @@ Follow the steps to check the status of your PVC and review any error messages.
       Warning  ProvisioningFailed  60s (x42 over 11m)  persistentvolume-controller  storageclass.storage.k8s.io "sat-local-file-gold" not found
       ```
       {: screen}
-      
 
 1. [Review the {{site.data.keyword.blockstorageshort}} troubleshooting documentation for steps to resolve common errors](/docs/openshift?topic=openshift-sitemap#sitemap_block_storage).
 

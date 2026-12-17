@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity, openshift
@@ -27,12 +27,8 @@ Troubleshoot persistent volume claims that remain in pending state for Cloud Obj
 {: shortdesc}
 
 
-
 This troubleshooting topic applies only to {{site.data.keyword.redhat_openshift_notm}} clusters that run version 3.11.
 {: note}
-
-
-
 
 When you create a PVC and you run `oc get pvc <pvc_name>`, your PVC remains in a **Pending** state, even after waiting for some time.
 {: tsSymptoms}

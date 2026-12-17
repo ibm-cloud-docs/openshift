@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-20"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, firewall, ips
@@ -204,9 +204,6 @@ If you [set up a secure external route for the internal image registry](/docs/op
 1. If you create an external route for the internal {{site.data.keyword.redhat_openshift_notm}} image registry, allow access to the `*.containers.appdomain.cloud` domain so that you can access the `image-registry-openshift-image-registry.<cluster_name>-<ID_string>.<region>.containers.appdomain.cloud` route from your corporate network.
 
 2. VPC clusters: If you must access an {{site.data.keyword.cos_full_notm}} bucket that backs up the internal {{site.data.keyword.redhat_openshift_notm}} image registry, or if you must otherwise access {{site.data.keyword.cos_full_notm}} from your corporate network, allow access to the `*.cloud-object-storage.appdomain.cloud` domain.
-
-
-
 
 ## Allowing traffic from your cluster in other services' allowlists or in on-premises allowlists
 {: #vpc-allowlist_workers}

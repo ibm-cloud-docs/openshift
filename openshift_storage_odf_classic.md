@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, openshift data foundation, openshift container storage, ocs, classic
@@ -156,13 +156,13 @@ If you are using cluster wide encryption and storage class encryption, your API 
         oc get namespaces | grep storage
         ```
         {: pre}
-        
+
 1. Encode both the ID of your root key and the API key of the service ID that you created to base64.
     ```sh
     printf "ROOT-KEY-ID" | base64
     ```
     {: pre}
-    
+
     ```sh
     printf "SERVICE-ID-API-KEY" | base64
     ```
@@ -182,7 +182,7 @@ If you are using cluster wide encryption and storage class encryption, your API 
         type: Opaque
         ```
         {: codeblock}
-    
+
     1. Create the secret in your cluster.
         ```sh
         oc apply -f ibm-hpcs-secret.yaml

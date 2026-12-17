@@ -140,8 +140,6 @@ exemptions:
 
 
 
-
-
 ## Configuring pod security admission
 {: #pod-security-configure}
 

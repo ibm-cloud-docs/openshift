@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, subnet, detach, portable subnet, recover subnet, load balancer failure, classic infrastructure, vlan
@@ -68,9 +68,6 @@ Complete the following steps.
     ibmcloud oc cluster subnet create -c CLUSTER --size 8 --vlan VLAN-ID
     ```
     {: pre}
-
-
-
 
 1. Find any LoadBalancers that use IP addresses in the deleted portable subnets, save them, and then delete them. Do not delete the LoadBalancers in the `openshift-ingress` namespace, as those are deleted later in these steps.
     1. Find your LoadBalancer details and make a note of the IP addresses they use.

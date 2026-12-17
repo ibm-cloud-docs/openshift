@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 keywords: openshift, virtualization, operator, hyperconverged, kubevirt
 
@@ -282,7 +282,6 @@ If the operator installation fails:
 
 After installing OpenShift Virtualization:
 
-- [Create virtual machines with VPC File Storage](/docs/openshift?topic=openshift-virt-vpc-file-vm-create)
 - [Configure virtual network interfaces](/docs/openshift?topic=openshift-vni-virtualization) (4.20 and later)
 - [Create and manage virtual machines](https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/virtualization/index){: external}
 - [Set up VM templates and images](https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/virtualization/index#virt-creating-vms-from-rh-images-overview){: external}

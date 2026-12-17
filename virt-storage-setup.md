@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 keywords: openshift, virtualization, storage, odf, vpc file, openshift data foundation
 
@@ -433,6 +433,5 @@ If storage profiles do not show the correct configuration:
 After setting up storage:
 
 1. [Install the OpenShift Virtualization Operator](/docs/openshift?topic=openshift-oc-virtualization)
-2. [File Storage for VPC with OpenShift Virtualization solution guide](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization)
-3. [Creating virtual machines with VPC File Storage](/docs/openshift?topic=openshift-virt-vpc-file-vm-create)
-4. [Tuning ODF performance for virtualization](/docs/openshift?topic=openshift-odf-virt-performance)
+1. [File Storage for VPC with OpenShift Virtualization solution guide](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization)
+1. [Tuning ODF performance for virtualization](/docs/openshift?topic=openshift-odf-virt-performance)

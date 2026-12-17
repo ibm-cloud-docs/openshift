@@ -67,17 +67,12 @@ Follow the steps to reboot the worker before the maintenance period begins.
 
 1. Cordon the worker.
 
-
     ```sh
     oc adm cordon <worker_id>
     ```
     {: pre}
 
-
-
 2. Drain the worker.
-
-
 
     Example drain command
     ```sh
@@ -91,9 +86,6 @@ Follow the steps to reboot the worker before the maintenance period begins.
     ```
     {: pre}
 
-
-
-
 3. Reboot the worker. Make sure that you include the `--hard` option.
     ```sh
     ibmcloud oc worker reboot --cluster <cluster_name_or_id> --worker <worker_id> --hard
@@ -102,13 +94,10 @@ Follow the steps to reboot the worker before the maintenance period begins.
 
 4. Mark the worker as available to be scheduled.
 
-
     ```sh
     oc adm uncordon <worker_id>
     ```
     {: pre}
-
-
 
 ### Workers in VPC clusters
 {: #worker-maintenance-vpc}
@@ -120,18 +109,12 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 
 1. Cordon the worker.
 
-
-
     ```sh
     oc adm cordon <worker_id>
     ```
     {: pre}
 
-
-
 2. Drain the worker. In some scenarios, such as Cloud Pak for Data, you might need to specify additional drain options.
-
-
 
     Example drain command
     ```sh
@@ -145,10 +128,6 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
     ```
     {: pre}
 
-
-
-
-
 3. Replace the worker.
     ```sh
     ibmcloud oc worker replace --cluster <cluster_name_or_id> --worker <worker_id>
@@ -157,13 +136,10 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 
 4. Mark the worker as available to be scheduled.
 
-
     ```sh
     oc adm uncordon <worker_id>
     ```
     {: pre}
-
-
 
 For VPC bare metal workers:
 
@@ -177,18 +153,12 @@ VPC bare metal workers support the `worker reload` command, which reloads the no
 
 2. Cordon the worker to prevent new workloads from being scheduled on it.
 
-
-
     ```sh
     oc adm cordon <worker_id>
     ```
     {: pre}
 
-
-
 3. Drain the worker to evict existing workloads. In some scenarios, such as Cloud Pak for Data, you might need to specify additional drain options.
-
-
 
     Example drain command
     ```sh
@@ -201,8 +171,6 @@ VPC bare metal workers support the `worker reload` command, which reloads the no
     oc adm drain <worker_id> --force --delete-emptydir-data --ignore-daemonsets
     ```
     {: pre}
-
-
 
 #### Part 2: Apply maintenance
 {: #bm-part2}

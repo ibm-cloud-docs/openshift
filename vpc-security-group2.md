@@ -131,11 +131,7 @@ When you create an {{site.data.keyword.openshiftlong_notm}} VPC cluster, a secur
 {: summary="The table shows the rules applied to the cluster worker security group. The first column includes protocol of the rule. The second column includes the ports and types. The third column includes remote destination of the rule. The fourth column includes a brief description of the rule."}
 
 
-
-
 `*` These rules are added only to clusters with public service endpoints enabled to allow access to the OpenShift web console and public endpoint through the OAuth port. One rule is added for each zone of the multi-zone region (MZR) where the cluster is located. If your cluster is in an MZR with 3 zones, then 3 rules are created.
-
-
 
 `**` Hub and Spoke VPCs use custom DNS resolvers on the VPC. Traffic must flow through the IP addresses of each DNS resolver. There are two rules per zone (TCP and UDP) through port 53.
 
@@ -148,8 +144,6 @@ When you create a VPC cluster, a Virtual Private Endpoint (VPE) gateway is creat
 To allow access to a cluster's master only from its worker nodes a security group is created for each cluster master VPE gateway. A remote rule is then created that allows Ingress connectivity from the cluster worker security group to the required ports on the cluster master VPE gateway. For private connections, including connections coming through a VPC VPN, to connect to the cluster's private service endpoint VPE gateway, TCP traffic is allowed from the subnet CIDRs for every active worker pool of your cluster.  
 
 
-
-
 | Description | Direction | Protocol | Ports or values | Source or Destination |
 | ---- | ---- | ---- | ---- | ---- |
 | Allows inbound traffic from the cluster worker security group to the server nodeport. | Inbound | TCP | Server URL node port | `kube-<clusterID>` |
@@ -160,8 +154,6 @@ To allow access to a cluster's master only from its worker nodes a security grou
 | Allows inbound traffic from the subnet of every active worker pool in your cluster.`*`  | Inbound | TCP | OAuth port | Subnet CIDR |
 {: caption="Inbound rules in the Master VPE gateway security group" caption-side="bottom"}
 {: summary="The table shows the inbound rules applied to the cluster worker security group. The first column includes purpose of the rule. The second column includes the direction of the rule. The third column includes the protocol. The fourth column includes the ports or values. The fifth column includes remote destination of the rule."}
-
- 
 
 `*` One rule is added for the subnet of every active worker pool. If you have workers in three zones, then three rules will be added (one for each subnet in that zone).
 

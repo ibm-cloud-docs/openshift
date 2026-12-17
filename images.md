@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-19"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, registry, pull secret, secrets, openshift
@@ -71,8 +71,6 @@ You can deploy an app from an existing [image stream](https://docs.redhat.com/en
 
 
 
-
-
 ## Deploying containers from an {{site.data.keyword.registrylong_notm}} image to the `default` {{site.data.keyword.redhat_openshift_notm}} project
 {: #namespace}
 
@@ -134,8 +132,6 @@ Before you begin:
     oc apply -f <deployment>.yaml
     ```
     {: pre}
-
-
 
 ## Deploying containers from an encrypted image
 {: #encrypted-images}
@@ -298,8 +294,6 @@ If you later decide to disable the add-on, the `addon-image-key-synchronizer` da
 
 For the list of changes for each Image Key Synchronizer add-on version, see the [{{site.data.keyword.cloud_notm}} Image Key Synchronizer add-on change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer).
 {: tip}
-
-
 
 
 

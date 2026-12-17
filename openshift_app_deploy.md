@@ -218,8 +218,6 @@ Before you begin
 
 - Make sure that you are assigned a [service access role](/docs/openshift?topic=openshift-iam-platform-access-roles) that grants the appropriate Kubernetes RBAC role so that you can work with Kubernetes resources in the cluster.
 
-
-
 **Private only cluster limitations**: If you cluster doesn't have public network connectivity, you must allow public network connectivity or mirror images from external registries and image streams to `icr.io`. In the following example, the GPU app uses the OLM marketplace with image streams. This example does not work if your cluster can't access the NVIDIA registry (`nvcr.io`).
 
 - [Install the Node Feature Discovery and NVIDIA GPU operators for your cluster version](https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/getting-started.html){: external}.
@@ -227,17 +225,11 @@ Before you begin
 You must use NVIDIA GPU operator version 1.3.1 or later. When you install the Node Feature Discovery operator, select the update channel that matches your {{site.data.keyword.redhat_openshift_notm}} cluster version. Don't install the operators through another method, such as a Helm chart.
 {: important}
 
-
-
 **RHEL 9 worker nodes**: If you are installing NVIDIA GPU drivers on RHEL 9 worker nodes, you must apply a workaround to enable all required Extended Update Support (EUS) repositories. The NVIDIA GPU Operator does not enable all required EUS repositories by default, which causes driver installation to fail. For more information, see [Why does my NVIDIA GPU driver installation fail on RHEL 9 worker nodes?](/docs/openshift?topic=openshift-ts-gpu-driver-rhel9-eus).
 {: important}
 
-
-
 If you experience issues installing the Node Feature Discovery Operator or the NVIDIA GPU Operator, [contact NVIDIA support for help](https://www.nvidia.com/en-us/support/){: external} or open an issue in the [NVIDIA GPU Operator repo](https://github.com/NVIDIA/gpu-operator/issues){: external}
 {: note}
-    
-
 
 ### Deploying a workload
 {: #gpu-workload}
@@ -270,7 +262,7 @@ If you experience issues installing the Node Feature Discovery Operator or the N
           restartPolicy: Never
     ```
     {: codeblock}
-    
+
     | Component | Description | 
     |--- | --- |
     | Metadata and label names | Enter a name and a label for the job, and use the same name in both the file's metadata and the `spec template` metadata. For example, `nvidia-devicequery`. |
@@ -339,11 +331,11 @@ If you experience issues installing the Node Feature Discovery Operator or the N
 
     ```sh
     /cuda-samples/sample Starting...
-    
+
     CUDA Device Query (Runtime API) version (CUDART static linking)
-    
+
     Detected 1 CUDA Capable device(s)
-    
+
     Device 0: "Tesla P100-PCIE-16GB"
     CUDA Driver Version / Runtime Version          11.4 / 11.7
     CUDA Capability Major/Minor version number:    6.0
@@ -381,7 +373,7 @@ If you experience issues installing the Node Feature Discovery Operator or the N
     Device PCI Domain ID / Bus ID / location ID:   0 / 175 / 0
     Compute Mode:
     < Default (multiple host threads can use ::cudaSetDevice() with device simultaneously) >
-    
+
     deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 11.4, CUDA Runtime Version = 11.7, NumDevs = 1
     Result = PASS
     ```
@@ -391,8 +383,6 @@ If you experience issues installing the Node Feature Discovery Operator or the N
 
 Now that you deployed a test GPU workload, you might want to set up your cluster to run a tool that relies on GPU processing, such as [IBM Maximo Visual Inspection](https://www.ibm.com/products/maximo/asset-performance-management){: external}.
 
-
-    
 ## Deploying an app on an Intel AI Accelerator (Gaudi 3) machine
 {: #intel-gpu-app}
 
@@ -755,7 +745,3 @@ For more information and examples, see the [AMD docs](https://instinct.docs.amd.
       7  137 W   38 °C   32 °C   142 MHz    0 %    0 %    900 MHz
     ```
     {: screen}
-
-
-
- 

@@ -136,14 +136,10 @@ This image is an artistic representation and does not reflect actual political o
 
 
 
-
-
 ## {{site.data.keyword.satelliteshort}} regions
 {: #sat-regions-openshift}
 
 To see a list of the supported `Managed from` regions for {{site.data.keyword.satelliteshort}} clusters, [Supported {{site.data.keyword.satelliteshort}} locations](/docs/satellite?topic=satellite-sat-regions).
-
-
 
 ## Where are the resources?
 {: #regions_resources}

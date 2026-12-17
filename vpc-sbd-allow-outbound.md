@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-09-24"
+lastupdated: "2026-12-17"
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, secure by default, outbound traffic protection, 4.15
 
@@ -119,8 +119,6 @@ To access images from registries like DockerHub or `quay.io` or `registry.redhat
 * Mirror the images your app needs to `icr.io`. Pull, tag, and push those images to {{site.data.keyword.registrylong_notm}}. For more information, see [Pushing images to {{site.data.keyword.registrylong_notm}}](/docs/openshift?topic=openshift-images&interface=ui#push-images).
 
 
-
-
 ### Allowing outbound traffic to Red Hat Marketplace and OperatorHub
 {: #sbd-example-oh}
 
@@ -185,8 +183,6 @@ To allow remote health monitoring, you must disable outbound traffic protection 
 ibmcloud oc vpc outbound-traffic-protection disable --cluster CLUSTER
 ```
 {: pre}
-
-
 
 ### Accessing 4.15 clusters and the web console over the VPE
 {: #sbd-example-vpe}
@@ -457,8 +453,6 @@ You can choose one of the following options to allow traffic over the public net
     ibmcloud oc vpc outbound-traffic-protection disable --cluster CLUSTER
     ```
     {: pre}
-
-
 
 
 

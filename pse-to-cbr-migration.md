@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, private service endpoint, openshift, context based restrictions
@@ -249,7 +249,7 @@ ibmcloud oc cluster master private-service-endpoint allowlist disable -c CLUSTER
 
 Now that the CBR rule is protecting your cluster's private service endpoint, verify it is working as expected. Run the same tests that you [completed earlier](#pse-cbr-before).
 
-1. {[target_ both]}. 
+1. [Access your {{site.data.keyword.redhat_openshift_notm}} cluster](/docs/openshift?topic=openshift-access_cluster).
 
 1. Run the following command against this cluster using a `kubeconfig` that targets the private service endpoint.
 

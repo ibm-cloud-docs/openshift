@@ -25,10 +25,8 @@ Use the {{site.data.keyword.cloud_notm}} CLI or the {{site.data.keyword.cloud_no
 
 
 
-
 Looking to run virtual machines? [OpenShift Virtualization Service](/docs/openshift?topic=openshift-rovs-overview) provides a pre-configured cluster with virtualization capabilities, storage, and networking automatically set up. See [Creating a Virtualization Service cluster](/docs/openshift?topic=openshift-rovs-getting-started) to get started.
 {: tip}
-
 
 ## Prerequisites and notes
 {: #cluster-create-vpc-prereq}
@@ -43,11 +41,7 @@ Looking to run virtual machines? [OpenShift Virtualization Service](/docs/opensh
 
 * Do not delete the subnets that you attach to your cluster during cluster creation or when you add worker nodes in a zone. If you delete a VPC subnet that your cluster used, any load balancers that use IP addresses from the subnet might experience issues, and you might be unable to create new load balancers.
 
-
-
 * If you create a VPC cluster with both a public and a private cloud service endpoint, note that the public service endpoints can't be disabled at a later time. Therefore, you can't convert a public cluster to a private cluster.
-
-
 
 * If your VPC Clusters require access to Classic Infrastructure resources, you must [enable VRF](/docs/account?topic=account-vrf-service-endpoint&interface=ui#vrf) and [service endpoints](/docs/account?topic=account-vrf-service-endpoint&interface=ui#service-endpoint) in your account.
 
@@ -73,12 +67,8 @@ Version
 :    Select your cluster version. By default, clusters are created with the default Kubernetes version, but you can specify a different [supported version](/docs/containers?topic=containers-cs_versions#cs_versions_available). 
 
 
-
-
 License
 :   Apply an entitlement or purchase a license for your cluster. For more information, see [Assigning software licenses to your account](/docs/account?topic=account-software-license&interface=ui), [Adding Cloud Paks, entitlements, or licenses to your cluster](/docs/openshift?topic=openshift-openshift_cloud_paks), and the [Cloud Pak FAQ](https://www.ibm.com/support/pages/ibm-cloud-paks-support-red-hat-entitlement-frequently-asked-questions-faq){: external}.
-
-
 
 Worker Pool
 :    The cluster worker pool defines the number and type of worker nodes that run your workload. You can change your worker pool details at anytime.
@@ -97,23 +87,14 @@ Additional flavor types, including flavors with NVIDIA V100, A100, H100, and H20
 Worker pool encryption
 :    Manage encryption of your worker nodes by enabling a key management service (KMS) provider at the worker pool level. Select your KMS instance and CRN.
 
-
-
 Network plug-in [4.20 or later]{: tag-red}
 :   Select the container network interface (CNI) that you want to use. Choose between Calico and Open Virtual Network. Note that Open Virtual Network is available for OpenShift cluster version 4.20 and later and RHCOS worker nodes only. For more information, see [Selecting a container network interface (CNI)](/docs/openshift?topic=openshift-cni).
-
-
 
 Network settings
 :    Service endpoints provide communication to the master. You can choose to configure your cluster with a public service endpoint or both a public and a private cloud service endpoint. For more information about what setup is required to run internet-facing apps, or to keep your cluster private, see [Planning your cluster network setup](/docs/openshift?topic=openshift-plan_vpc_basics). You cannot change the cloud service endpoints after you create the cluster.
 
-
-
 Internal registry
 :   Select your COS instance. The container images stored in the internal registry of your {{site.data.keyword.openshiftlong_notm}} cluster are automatically backed up to a {{site.data.keyword.cos_short}} bucket. Any data that is stored in the object storage bucket remains even if you delete the cluster.
-
-
-
 
 Outbound traffic protection 
 :   The default behavior for clusters at version 4.15 and later is to allow only the necessary networking traffic for the cluster to function and disable all other outbound connections. If you have apps or services that require connection to the public Internet, such as GitHub repositories, Docker Hub, `quay.io`, the Red Hat Marketplace and OperatorHub, note that you must either disable outbound traffic protection completely (so that all outbound traffic is allowed), or add security group rules to allow only the outbound traffic that you require.
@@ -201,7 +182,7 @@ Observability integrations
     :   Specify the number of worker nodes to include in the cluster. If you don't specify this option, a cluster with the minimum value of 1 is created.
 
     `--operating-system RHEL_9_64|REDHAT_8_64|RHCOS`
-:   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [{{site.data.keyword.openshiftshort}} version information](/docs/openshift?topic=openshift-openshift_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
+    :   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [{{site.data.keyword.openshiftshort}} version information](/docs/openshift?topic=openshift-openshift_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
 
     `--offering <offering>`
     :   Optional. Specify the cluster offering type. Accepted values are `kubernetes`, `openshift`, and `openshift-vs`. Use `openshift-vs` to create a Red Hat OpenShift Virtualization Service cluster with pre-configured virtualization capabilities. For more information, see [Red Hat OpenShift Virtualization Service overview](/docs/openshift?topic=openshift-rovs-overview).
@@ -299,8 +280,6 @@ Observability integrations
 Flavors with instance storage are available for allowlisted accounts. To get added to the allowlist, [open a case](https://cloud.ibm.com/unifiedsupport/cases/form){: external} with support.
 {: note}
 
-
-
 Example command to create a VPC cluster with 3 worker nodes in `us-east-1`.
 
 ```sh
@@ -338,8 +317,6 @@ ibmcloud oc cluster create vpc-gen2 --name <cluster_name> --zone us-south-1 --vp
 ```
 {: codeblock}
 
-
-
 Example command to add worker nodes by [adding a zone](/docs/openshift?topic=openshift-add-workers-vpc#vpc_add_zone) to a multizone VPC cluster.
 
 ```sh
@@ -357,9 +334,7 @@ ibmcloud oc zone add vpc-gen2 --zone ZONE --cluster <cluster_name_or_ID> --worke
 * Terraform on {{site.data.keyword.cloud_notm}} enables predictable and consistent provisioning of {{site.data.keyword.cloud_notm}} platform infrastructure and resources, including VPC clusters.
 * To create a VPC cluster with Terraform, you first create a Terraform configuration file that declares the type of cluster resource you want to create. Then, you apply the Terraform configuration file.
 * For more information on Terraform, see [About Terraform on {{site.data.keyword.cloud_notm}}](/docs/ibm-cloud-provider-for-terraform?topic=ibm-cloud-provider-for-terraform-about).
-
 * The Terraform IBM Module – [Red Hat OpenShift VPC cluster on IBM Cloud](https://registry.terraform.io/modules/terraform-ibm-modules/base-ocp-vpc/ibm/latest){: external} includes ready-to-use infrastructure code and practical examples that can accelerate your deployment. If you're looking to provision an enterprise grade OpenShift environment quickly and consistently, this module is a great place to start.
-
 
 **Before you begin:**
 

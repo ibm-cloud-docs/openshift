@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: cbr, context based restrictions, security
@@ -108,11 +108,8 @@ IAM Access Groups Service
 User Management
 :   Allow {{site.data.keyword.openshiftlong_notm}} to access user information when syncing IAM access policies with RBAC in the cluster.
 
-
-
 {{site.data.keyword.cos_full_notm}}
 :   Allow {{site.data.keyword.openshiftlong_notm}} to back up the internal registry images in VPC clusters.
-
 
 Key protect: 
 :   Allow {{site.data.keyword.openshiftlong_notm}} to enable encryption on the cluster.

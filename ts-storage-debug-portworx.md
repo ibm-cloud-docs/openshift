@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-17"
 
 
 keywords: file, debug, help
@@ -53,7 +53,6 @@ Follow the steps to review any error messages related to pod deployment.
     oc logs <pod_name>
     ```
     {: pre}
-    
 
 1. [Review the Portworx troubleshooting documentation for steps to resolve common errors](/docs/openshift?topic=openshift-sitemap#sitemap_portworx).  
 
@@ -106,7 +105,6 @@ Some issues can be resolved by restarting and redeploying your pods. Follow the 
     ibmcloud plugin update
     ```
     {: pre}
-    
 
 ## Verifying that the Portworx storage driver and plug-in pods show a status of **Running**
 {: #debug_storage_px_driver_plugin}

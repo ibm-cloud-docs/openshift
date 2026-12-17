@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, openshift
@@ -24,13 +24,8 @@ subcollection: openshift
 Install the {{site.data.keyword.cos_full_notm}} plug-in to set up pre-defined storage classes for {{site.data.keyword.cos_full_notm}}. You can use these storage classes to create a PVC to provision {{site.data.keyword.cos_full_notm}} for your apps.
 {: shortdesc}
 
-
-
 If you want to use the plug-in in a cluster with both RHEL and RHCOS worker nodes, make sure that you install or update the plug-in to at least version `2.2.40`.
 {: note}
-
-
-
 
 ## Installing the plug-in via Helm
 {: #storage_cos_install_helm}

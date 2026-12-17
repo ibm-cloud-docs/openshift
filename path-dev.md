@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, red hat, red hat openshift, dev
@@ -123,12 +123,8 @@ Perform rolling updates and rollbacks of apps without downtime for your users.
 Use Kubernetes secrets to store confidential information, such as credentials or keys, and encrypt data in Kubernetes secrets to prevent unauthorized users from accessing sensitive app information.
 {: shortdesc}
 
-
 1. **Secrets**: Store personal or sensitive information in [Kubernetes secrets](/docs/openshift?topic=openshift-security#pi) that your app can access.
 2. **Secret encryption**: [Set up a KMS provider](/docs/openshift?topic=openshift-encryption-setup) and [Encrypt secrets and verify encryption](/docs/openshift?topic=openshift-encryption-secrets).
-
-
-
 
 ## Expose your app
 {: #dev_expose}

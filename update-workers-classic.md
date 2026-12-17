@@ -56,9 +56,7 @@ During a worker node update, the worker node machine is reimaged and all data th
 Also consider the following storage cases before you update.
 
 * If you have Portworx installed in your cluster, review the [Portworx limitations](/docs/openshift?topic=openshift-storage_portworx_plan#portworx_limitations) before you update worker nodes. After the update, if you added raw block storage to the updated worker nodes, restart the Portworx pods on those nodes so that your storage volumes are detected.
-
 * If you have OpenShift Data Foundation deployed in your cluster, follow the steps to [update Classic worker nodes with OpenShift Data Foundation](/docs/openshift?topic=openshift-openshift-storage-update-classic) instead of the steps on this page.
-
 
 1. Complete the steps in [Preparing to update your cluster](/docs/openshift?topic=openshift-update-prepare).
 2. [Update the master](/docs/openshift?topic=openshift-update-master). The worker node version can't be higher than the API server version that runs in the master.

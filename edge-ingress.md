@@ -14,16 +14,11 @@ subcollection: openshift
 
 {{site.data.keyword.attribute-definition-list}}
 
-
-
 # Isolating routers to edge nodes
 {: #edge}
 
 To ensure that router pods are always scheduled to edge worker nodes, you must create or use an existing worker pool that has at least two edge worker nodes per zone.
 {: shortdesc}
-
-
-
 
 ## Before you begin
 {: #edge-prereqs}
@@ -69,8 +64,6 @@ To isolate your workload to edge worker nodes:
         oc describe node <worker_node_private_IP>
         ```
         {: pre}
-
-
 
 1. Retrieve all existing Ingress Controllers in the cluster.
     ```sh
@@ -129,7 +122,5 @@ To isolate your workload to edge worker nodes:
     {: pre}
 
     If the router pods are correctly deployed to edge nodes, no router pods are returned. Your routers are successfully rescheduled onto only edge worker nodes.
-
-
 
 You labeled worker nodes in a worker pool with `dedicated=edge` and redeployed all the existing ALBs to the edge nodes. All subsequent ALBs that are added to the cluster are also deployed to an edge node in your edge worker pool. Next, you can prevent other [workloads from running on edge worker nodes](/docs/openshift?topic=openshift-edge-workload-prevent).

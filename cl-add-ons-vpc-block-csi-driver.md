@@ -36,8 +36,6 @@ ibmcloud oc cluster addon versions
 
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-vpc-block-csi-driver-supported-versions}
 
@@ -46,9 +44,6 @@ ibmcloud oc cluster addon versions
 | `5.2` | `>=4.10.0 <4.23.0` |
 | `5.1` | `>=4.9.0 <4.23.0` |
 {: caption="Supported VPC Block CSI Driver add-on versions" caption-side="bottom"}
-
-
-
 
 Review the version history for VPC Block CSI Driver.
 {: shortdesc}

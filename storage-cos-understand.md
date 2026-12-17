@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-14"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, openshift, object storage, COS, persistent volume, secret, HMAC authentication, s3fs, bucket
@@ -172,9 +172,6 @@ If you want to integrate {{site.data.keyword.keymanagementserviceshort}} encrypt
 {: #cos-trusted-profile}
 
 You can use trusted profiles to grant different IBM Cloud identities access to resources in your account, including your storage solutions. Trusted profiles centralize access control, eliminate the need for long-lived API keys, and allow you to scope permissions to the exact minimum required for a specific task. For more information, see [Configuring a trusted profile for storage components](/docs/containers?topic=containers-configure-trusted-profile&interface=ui).
-
-
-
 
 
 ## Limitations

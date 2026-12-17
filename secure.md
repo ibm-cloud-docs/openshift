@@ -400,8 +400,6 @@ What are my options to enable trust in my cluster?
 5. **{{site.data.keyword.secrets-manager_full}}**: You can store your Ingress and Kubernetes secrets in {{site.data.keyword.secrets-manager_full}}. When you integrate {{site.data.keyword.secrets-manager_short}} into your cluster, you set a default {{site.data.keyword.secrets-manager_short}} instance where all Ingress subdomain secrets are uploaded. For more information, see [Setting up {{site.data.keyword.secrets-manager_short}} in your Kubernetes Service cluster](/docs/openshift?topic=openshift-secrets-mgr).
 
 
-
-
 ## Container runtime
 {: #container-runtime}
 
@@ -423,8 +421,6 @@ Example request flow
 The following diagram presents an example request flow between the kubelet and CRI-O.
 
 ![Example request flow between kubelet and CRI-O.](images/crio-selinux.svg "Example request flow between kubelet and CRI-O"){: caption="Example request flow between kubelet and CRI-O" caption-side="bottom"}
-
-
 
 ## Image and registry
 {: #images_registry}

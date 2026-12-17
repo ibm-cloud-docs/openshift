@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: planning, storage, cluster, container storage, cloud storage, kubernetes service, openshift
@@ -276,8 +276,6 @@ The following sections show the options that you have in {{site.data.keyword.ope
 | Non-ideal use cases | Workloads with performance requirements that cannot be met by the available storage configuration. Benchmark and validate demanding random-write and transactional workloads before deployment. |
 {: caption="Portworx characteristics" caption-side="bottom"}
 
-
-
 ### OpenShift Data Foundation
 {: #storage-plan-odf}
 
@@ -299,8 +297,6 @@ The following sections show the options that you have in {{site.data.keyword.ope
 | Common use cases | Write-intensive workloads, OpenShift stateful applications, databases, workloads requiring shared or block storage across multiple zones. |
 | Non-ideal use cases | Single-zone clusters where cross-zone replication is not needed. |
 {: caption="Red Hat OpenShift Data Foundation characteristics" caption-side="bottom"}
-
-
 
 ### {{site.data.keyword.cloud_notm}} Databases
 {: #storage-plan-databases}

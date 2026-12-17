@@ -51,24 +51,18 @@ Complete the following steps to troubleshoot the issue.
     - [Review master health](/docs/openshift?topic=openshift-debug_master#review-master-health)
     - [Review worker node states](/docs/openshift?topic=openshift-worker-node-state-reference).
 1. List your load balancer services.
-    
     ```sh
     oc get services -n openshift-ingress | grep LoadBalancer
     ```
     {: pre}
 
-    
-
 1. Identify services that do not have an address in the `EXTERNAL-IP` column.
 
 1. Look for an event that references the following services.
-    
     ```sh
     oc get events -n openshift-ingress| grep SERVICE
     ```
     {: pre}
-
-    
 
 1. Review contents of the `MESSAGE` column and complete the following steps based on your cluster type and error message.
     - If you see errors regarding your API key, you can try resetting the API key with the **`ibmcloud oc api-key reset`** [command](/docs/openshift?topic=openshift-kubernetes-service-cli#api-key-reset-cli).

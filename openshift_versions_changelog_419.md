@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, 4.19_openshift
@@ -26,7 +26,6 @@ View information of version changes for major, minor, and patch updates that are
 
 ## Overview
 {: #changelog_overview_419}
-
 
 Unless otherwise noted in the change logs, the {{site.data.keyword.cloud_notm}} provider version enables {{site.data.keyword.redhat_openshift_notm}} APIs and features that are at beta. {{site.data.keyword.redhat_openshift_notm}} alpha features are disabled and subject to change.
 {: shortdesc}

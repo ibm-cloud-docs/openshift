@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-18"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, block storage
@@ -161,7 +161,7 @@ Create an image pull secret in your cluster. The secret you create is used to pu
 1. Run the following command to create the image pull secret in your cluster. Note that your secret must be named `icr-io-secret`.
 
     ```sh
-    oc create secret docker-registry icr-io-secret --docker-server=icr.io --docker-username=iamapikey --docker-password=-<iam-api-key> --docker-email=iamapikey -n kube-system
+    oc create secret docker-registry icr-io-secret --docker-server=icr.io --docker-username=iamapikey --docker-password=11111111111111111111 --docker-email=iamapikey -n kube-system
     ```
     {: pre}
 

@@ -36,8 +36,6 @@ ibmcloud oc cluster addon versions
 
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-ibm-storage-operator-supported-versions}
 
@@ -45,9 +43,6 @@ ibmcloud oc cluster addon versions
 |---|---|
 | `1.0` | `>=4.14.0 <4.23.0` |
 {: caption="Supported IBM Storage Operator add-on versions" caption-side="bottom"}
-
-
-
 
 Review the version history for IBM Storage Operator.
 {: shortdesc}

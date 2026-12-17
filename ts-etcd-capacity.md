@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-19"
+lastupdated: "2026-12-17"
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, etcd, capacity, database, limits
 
@@ -40,13 +40,11 @@ etcd database size is approaching the maximum
 
 The maximum etcd database size depends on your cluster version. These limits provide sufficient capacity under normal operating conditions. However, if a user or process creates an extremely large number of objects, the in-use database size can reach the maximum.
 
-
 4 GiB
 :   Clusters running {{site.data.keyword.redhat_openshift_notm}} version 4.19 and earlier.
 
 6 GiB
 :   Clusters running version 4.21 and later, or version 4.20.25_1556_openshift and later.
-
 
 Identify the resources which are occupying space in the etcd database.
 {: tsResolve}

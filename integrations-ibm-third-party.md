@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-08"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, openshift
@@ -114,7 +114,5 @@ Installing third-party open source integrations or Helm charts from the Kubernet
 
 You might use custom resource definitions (CRDs) to extend the {{site.data.keyword.redhat_openshift_notm}} API to create and orchestrate custom objects in your cluster. Operators combine custom resources and controllers to automate the lifecycle of app, such as installing and rolling out updates to a customized app from a catalog in your cluster.
 {: shortdesc}
-
-
 
 For more information, see [Operators](/docs/openshift?topic=openshift-operators).

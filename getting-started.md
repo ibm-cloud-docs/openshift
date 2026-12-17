@@ -89,8 +89,6 @@ Review your deployment options in the following table.
 Already have a cluster? **[Learn how to access it](/docs/openshift?topic=openshift-access_cluster)** and continue to the next step to deploy a sample app.
 
 
-
-
 ## Deploy a sample app
 {: #getting-started-deploy-app}
 {: step}
@@ -110,9 +108,6 @@ After you create your cluster, deploy a sample app from the {{site.data.keyword.
     {: screen}
 
 1. To clean up the resources that you created, delete your deployment from the **Topology** pane.
-
-
-
 
 ## Quick actions
 {: #getting-started-quick-actions}

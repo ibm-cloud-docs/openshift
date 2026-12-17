@@ -25,10 +25,8 @@ VPC worker nodes are updated differently depending on their type and cluster pla
 ## How VPC worker node updates work
 {: #vpc-worker-faq}
 
-
 - **VPC bare metal workers**: Updated in place using `ibmcloud oc worker reload`. The node retains its IP address.
 - **VPC virtual server instance (VSI) workers**: Replaced using `ibmcloud oc worker replace --update` (to match the master version) or `ibmcloud oc worker replace` (patch refresh only). The old node is deleted and a new one is provisioned.
-
 
 You can make two types of updates:
 
@@ -47,12 +45,8 @@ What if I replace multiple worker nodes at the same time?
 What if a replacement worker node is not created?
 :   A replacement worker node is not created if the worker pool does not have [automatic rebalancing enabled](/docs/openshift?topic=openshift-auto-rebalance-off).
 
-
-
 What happens to the VNIs that are attached to my bare metal worker nodes?
 :   A dynamic VNI that is used by an OpenShift Virtualization VM follows the VM when the VM is live migrated off the worker node. A VNI that is attached to the worker node or to the cluster but is not used by any VM is detached when the worker node is replaced. If auto-delete is enabled for the VNI, the VNI is also deleted. You are not notified when unused VNIs are detached. For more information, see [Why are my unused VNIs no longer attached after I replaced a worker node?](/docs/openshift?topic=openshift-vni-virtualization#vni-ts-unused-detached).
-
-
 
 ## Prerequisites
 {: #vpc-worker-prereqs}
@@ -66,10 +60,8 @@ For VPC VSI workers, the worker node is deleted and replaced with a new node. Fo
 Also consider the following storage and networking cases before you update.
 
 * If you have Portworx deployed in your cluster, follow the steps to [update VPC worker nodes with Portworx volumes](/docs/openshift?topic=openshift-storage_portworx_update#portworx_vpc_up) instead of the steps on this page.
-
 * If you have OpenShift Data Foundation deployed in your cluster, follow the steps to [update VPC worker nodes with OpenShift Data Foundation](/docs/openshift?topic=openshift-openshift-storage-update-vpc) instead of the steps on this page.
 * If you attached [VNIs](/docs/openshift?topic=openshift-vni-virtualization) to your bare metal worker nodes or cluster, VNIs that are not used by an OpenShift Virtualization VM are detached when the worker node is replaced, and deleted if auto-delete is enabled. Before you replace a worker node, run `ibmcloud oc vni ls --worker WORKER_ID` and note the attached VNIs so that you can reattach them after the replacement. For more information, see [Why are my unused VNIs no longer attached after I replaced a worker node?](/docs/openshift?topic=openshift-vni-virtualization#vni-ts-unused-detached).
-
 
 1. Complete the steps in [Preparing to update your cluster](/docs/openshift?topic=openshift-update-prepare).
 2. [Update the master](/docs/openshift?topic=openshift-update-master). The worker node version can't be higher than the API server version that runs in the master.
@@ -118,7 +110,6 @@ Complete the following steps to update your worker nodes by using the CLI.
 If you are running Portworx in your VPC cluster, you must [manually attach your {{site.data.keyword.block_storage_is_short}} volume to your new worker node.](/docs/openshift?topic=openshift-storage_portworx_update)
 {: note}
 
-
 ## Firmware updates during VPC bare metal worker reload
 {: #vpc-bm-firmware}
 
@@ -139,7 +130,6 @@ Reload failure due to firmware update
 :   In some cases, a firmware update can fail, which causes the worker node to enter a `reload_failed` state (`Failed to reload worker`) with status detail `The infrastructure firmware update has failed. (P4056)`. If this occurs:
     1. Wait a few minutes, then retry the reload by running `ibmcloud oc worker reload --cluster CLUSTER --worker WORKER-NODE-ID` again.
     2. If the error persists after 2–3 attempts, open an [{{site.data.keyword.cloud_notm}} support case](/docs/openshift?topic=openshift-get-help).
-
 
 ## Updating VPC worker nodes in the console
 {: #vpc-worker-ui}

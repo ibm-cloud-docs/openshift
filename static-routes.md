@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-27"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, vyatta, ipsec, on-premises, vpn, gateway, static route, routing table
@@ -150,9 +150,7 @@ After you [enable the static route add-on](#enable-add-on), you can create and a
         - `172.18.0.0/16`
         - `172.19.0.0/16`
         - `172.20.0.0/16`
-  
           - `192.168.255.0/24`
-  
 
     `gateway`
     :   If your gateway IP address exists on the same subnet as your worker nodes, specify the gateway IP address. If your gateway IP address exists on another subnet in your IBM Cloud private network, don't include this field. In this case, worker nodes send responses to the private network's backend router, and the router sends the response to the gateway on the other subnet. When the static route is created, the backend router's IP address in the `10.0.0.0/8` range is automatically assigned as a default gateway.

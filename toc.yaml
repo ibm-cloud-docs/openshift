@@ -496,8 +496,6 @@ toc:
                 navtitle: Planning your deployment
               - topic: oc-virtualization.md
                 navtitle: Installing the operator
-              - topic: virt-vpc-file-vm-create.md
-                navtitle: Creating VMs with VPC File Storage
           - topic: virt-storage-setup.md
             navtitle: Setting up storage
           - topic: vni-virtualization.md

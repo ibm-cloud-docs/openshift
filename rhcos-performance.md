@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-07-01"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kernel, rhcos, cpu pinning, huge pages, numa, core os
@@ -29,7 +29,7 @@ You can tune your Red Hat CoreOS worker node performance by enabling CPU pinning
 {: shortdesc}
 
 Instead of tuning worker node performance with `MachineConfig` files in {{site.data.keyword.redhat_openshift_notm}}, you can modify the host with a `daemonset` file. For more information, see [Changing the Calico MTU](/docs/openshift?topic=openshift-kernel#calico-mtu) or [Tuning performance for Red Hat CoreOS worker nodes](/docs/openshift?topic=openshift-rhcos-performance).
-{: note} 
+{: note}
 
 
 ## Deploying the Node Feature Discovery Operator

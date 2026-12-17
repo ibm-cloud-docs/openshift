@@ -54,10 +54,6 @@ RHEL 8 worker nodes are supported only through version 4.17. Version 4.18 does n
 
 
 
-
-
-
-
 ### VPC clusters
 {: #os-vpc-gen2}
 
@@ -100,7 +96,6 @@ RHEL 8 worker nodes are supported only through version 4.17. Version 4.18 does n
 
 
 
-
 - `†` Indicates dates that are tentative and subject to change.
 - `*` Indicates operating systems that are deprecated.
 
@@ -140,10 +135,6 @@ Estimated days and versions are provided for general understanding. Actual avail
 
 5. **Archived**: The version is unsupported with no upgrade path available. IBM provides no support and reserves the right to shut down the control planes for archived clusters.
 
-
-
-
-
 ## Update types
 {: #update-types}
 
@@ -174,10 +165,8 @@ Patch updates (4.x.z_1510_openshift)
 :   Patches can be for worker nodes, masters, or both.
     - **Worker node patches**: Check monthly to see whether an update is available. The command to use depends on your cluster infrastructure type and worker node flavor.
         - **Classic clusters**: Use the [`ibmcloud oc worker update`](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-update-cli) or [`ibmcloud oc worker reload`](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-reload-cli) command. During an update or reload, the worker node machine is reimaged and data is deleted if not [stored outside the worker node](/docs/openshift?topic=openshift-storage-plan).
-        
         - **VPC virtual server instance (VSI) workers**: Use the [`ibmcloud oc worker replace`](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-replace-cli) command. The old worker node is deleted and a new one is provisioned in its place. Data is deleted if not stored outside the worker node.
         - **VPC bare metal workers**: Use the [`ibmcloud oc worker reload`](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-reload-cli) command. The node is reloaded in place and retains its IP address. Data on local disks is deleted if not stored outside the worker node.
-        
     - **Master patches**: Master patches are applied automatically over the course of several days, so a master patch version might show up as available before it is applied to your master. The update automation also skips clusters that are in an unhealthy state or have operations currently in progress. Occasionally, IBM might disable automatic updates for a specific master fix pack, as noted in the change log, such as a patch that is only needed if a master is updated from one minor version to another. In any of these cases, you can choose to safely use the [`ibmcloud oc cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply.
 
 ## Archive

@@ -27,11 +27,8 @@ If you have specific performance optimization requirements, you can change the d
 If you choose to change the default settings, you are doing so at your own risk. You are responsible for running tests against any changed settings and for any potential disruptions caused by the changed settings in your environment.
 {: important}
 
-
 Instead of tuning worker node performance with `MachineConfig` files in {{site.data.keyword.redhat_openshift_notm}}, you can modify the host with a `daemonset` file. For more information, see [Changing the Calico MTU](/docs/openshift?topic=openshift-kernel#calico-mtu) or [Tuning performance for Red Hat CoreOS worker nodes](/docs/openshift?topic=openshift-rhcos-performance).
 {: note}
-
-
 
 ## Default worker node settings
 {: #worker-default}
@@ -83,10 +80,8 @@ Before you begin: [Access your {{site.data.keyword.redhat_openshift_notm}} clust
 
 1. Save the following daemon set in a file named `worker-node-kernel-settings.yaml`. In the `spec.template.spec.initContainers` section, add the fields and values for the `sysctl` parameters that you want to tune. This example daemon set changes the default maximum number of connections that are allowed in the environment via the `net.core.somaxconn` setting and the ephemeral port range via the `net.ipv4.ip_local_port_range` setting.
 
-    
     Depending on the `systctl` settings that you try to change, you might want to configure the security context. For more information, see the [{{site.data.keyword.redhat_openshift_notm}} documentation](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/nodes/working-with-containers#nodes-containers-sysctls){: external}.
     {: note}
-    
 
     ```yaml
     apiVersion: apps/v1
@@ -171,16 +166,12 @@ If a pod has long running TCP connections that are occasionally disconnected whe
 
 There currently isn't a way to set these `sysctl` keepalive settings on all pods by default in a cluster. The best way to modify the settings on all pods is to use a privileged `initContainer`. Review the following example of how to set up an `initContainer` for a deployment in a `test-ns` namespace.
 
-
-
 Allow privileged `initContainers` in the `test-ns` namespace: 
 
 ```sh
 oc adm policy add-scc-to-group privileged system:serviceaccounts:test-ns
 ```
 {: pre}
-
-
 
 Deploy the following example `initContainer`. Remember to change the `containers:` section to your own application containers. The `initContainer` then sets the `sysctl` settings for all the regular containers in the pod because they all share the same network namespace.
 
@@ -257,13 +248,10 @@ Before you begin
 
     1. Log in to one of the nodes. Specify the name of the node.
 
-        
         ```sh
         oc debug node/<NODE_NAME>
         ```
         {: pre}
-        
-
 
     1. Run the command to ping from one node to the other. Specify the IP address of the node that you did not reference in the previous step.
         ```sh
@@ -346,12 +334,10 @@ Before you begin
     {: pre}
 
 4. Re-run the commands to log in to a node and ping from one host to another, using a large packet size. Now that you have increased the node MTU value, the `ping` command is expected to succeed. 
-    
     ```sh
     oc debug node/<NODE_NAME>
     ```
     {: pre}
-    
 
     ```sh
     ping -c1 -Mdo -s 8972 <OTHER_HOST_IP>
@@ -378,7 +364,6 @@ If you are completing these steps on a production cluster, you should use the sa
 During the reboot process, some pods use the new larger MTU and some pods still have the original, smaller MTU. Typically, this scenario does not cause issues because both sides negotiate the correct max packet size. However, if you block ICMP packets, the negotiation might not work and your cluster might experience pod connection issues until all reboots have completed. It is critical that this process is first tested on a development cluster. 
 {: important}
 
-
 ## OVN-Kubernetes MTU limitation
 {: #ovn-kubernetes-mtu}
 
@@ -387,9 +372,6 @@ The OVN-Kubernetes MTU is fixed and cannot be changed.
 
 Changing the OVN-Kubernetes MTU is not supported. The MTU value is set by {{site.data.keyword.openshiftlong_notm}} and cannot be modified either at cluster creation time or afterward. For standard {{site.data.keyword.openshiftlong_notm}} clusters, the OVN MTU is 1400 bytes and the worker node MTU is 1500 bytes. For OpenShift Virtualization Service clusters, the OVN MTU is 8900 bytes and the worker node MTU is 9000 bytes.
 {: restriction}
-
-
-
 
 ## Disabling the port map plug-in in Calico
 {: #calico-portmap}

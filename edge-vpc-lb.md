@@ -67,6 +67,4 @@ Add the `dedicated=edge` label to worker nodes in your cluster. The labels ensur
 ## Next steps
 {: #edge-workloads-vpc-next}
 
-
-
 [Isolate routers to edge worker nodes](/docs/openshift?topic=openshift-edge#edge).

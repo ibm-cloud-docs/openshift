@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, deploy, app, openshift
@@ -79,8 +79,6 @@ You can take some general steps to containerize your app as follows.
 1. Review the [common app modification scenarios](#openshift_move_apps_scenarios).
 1. Instead of relying on local storage, plan to use persistent storage or cloud database-as-a-service solutions to back up your app's data.
 1. Over time, refactor your app processes into microservices.
-
-
 
 ## Common app modification scenarios
 {: #openshift_move_apps_scenarios}
@@ -169,10 +167,6 @@ Before you begin: [Access your {{site.data.keyword.redhat_openshift_notm}} clust
     oc get pods
     ```
     {: pre}
-
-
-
-
 
 ## Understanding Kubernetes objects for apps
 {: #kube-objects}

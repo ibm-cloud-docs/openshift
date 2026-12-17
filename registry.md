@@ -18,14 +18,8 @@ subcollection: openshift
 {: #registry}
 
 
-
 {{site.data.keyword.openshiftlong}} clusters include an internal registry to build, deploy, and manage container images locally. For a private registry to manage and control access to images across your enterprise, you can also set up your cluster to use {{site.data.keyword.registrylong}}.
 {: shortdesc}
-
-
-
-
-
 
 ## Choosing an image registry solution
 {: #openshift_registry_options}
@@ -905,10 +899,6 @@ By default, your {{site.data.keyword.openshiftlong_notm}} cluster is set up to p
 * [Adding the image pull secret](#use_imagePullSecret) to your deployment configuration or to the project service account.
 
 
-
-
-
-
 ## Understanding how to authorize your cluster to pull images from a private registry
 {: #cluster_registry_auth}
 
@@ -1446,8 +1436,6 @@ Before you begin: [Access your {{site.data.keyword.redhat_openshift_notm}} clust
 Wondering what to do next? You can [set up the **entitled** Helm chart repository](/docs/openshift?topic=openshift-helm), where Helm charts that incorporate entitled software are stored. If you already have Helm installed in your cluster, run `helm repo add entitled https://raw.githubusercontent.com/IBM/charts/master/repo/entitled`.
 {: tip}
 
-
-
 ## Adding a private registry to the global pull secret
 {: #cluster_global_pull_secret}
 
@@ -1722,8 +1710,6 @@ Do not replace the global pull secret with a pull secret that does not have cred
     oc get daemonset -n kube-system update-docker-config
     ```
     {: pre}
-
-
 
 
 ## Updating an {{site.data.keyword.containerlong_notm}} containerd custom registry configuration

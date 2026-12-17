@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 keywords: kubernetes, openshift
 
@@ -46,8 +46,6 @@ oc get nodes
 {: pre}
 
 If this cluster is an existing one, check your cluster capacity.
-
-
 
 1. From the [console](https://cloud.ibm.com/containers/cluster-management/clusters){: external}, select your cluster.
 2. Click **{{site.data.keyword.redhat_openshift_notm}} web console**.
