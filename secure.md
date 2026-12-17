@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-02"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -23,8 +23,6 @@ subcollection: openshift
 
 You can use built-in security features in {{site.data.keyword.openshiftlong}} for risk analysis and security protection. These features help you to protect your cluster infrastructure and network communication, isolate your compute resources, and ensure security compliance across your infrastructure components and container deployments.
 {: shortdesc}
-
-
 
 ## Overview of security threats for your cluster
 {: #threats}
@@ -329,8 +327,6 @@ VPC clusters: VPC security groups are applied to the network interface of a sing
 Because the worker nodes of your VPC cluster exist in a service account and are not listed in the VPC infrastructure dashboard, you can't create a security group and apply it to your worker node instances. You can only modify existing security groups that are created for you.
 {: note}
 
-
-
 ### How can I do TLS termination with LoadBalancer and Ingress services?
 {: #tls-termination-lb}
 
@@ -353,7 +349,6 @@ By default, all {{site.data.keyword.cloud_notm}} storage solutions automatically
 
 
 Depending on the type of storage that you choose, you can set up additional encryption with {{site.data.keyword.keymanagementservicelong_notm}} to protect your data in transit and at rest with your own encryption key.
-
 - [{{site.data.keyword.cos_full_notm}}](/docs/cloud-object-storage?topic=cloud-object-storage-encryption)
 - [Portworx](/docs/openshift?topic=openshift-storage_portworx_encryption)
 
@@ -543,8 +538,6 @@ Use a Kubernetes secret to store personal information
 
 Use a Kubernetes `imagePullSecret` to store image registry credentials
 :   Do not store personal information in container images or registry namespaces. For proper protection and encryption, store registry credentials in [Kubernetes `imagePullSecrets`](/docs/openshift?topic=openshift-registry#other) and other personal information in [secrets](https://kubernetes.io/docs/concepts/configuration/secret/){: external} instead. Remember that if personal information is stored in a previous layer of an image, deleting an image might not be sufficient to delete this personal information.
-
-
 
 
 ## Kubernetes security bulletins

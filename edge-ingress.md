@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, affinity, taint, edge node, edge
@@ -13,8 +13,6 @@ subcollection: openshift
 ---
 
 {{site.data.keyword.attribute-definition-list}}
-
-
 
 
 
@@ -71,7 +69,6 @@ To isolate your workload to edge worker nodes:
         oc describe node <worker_node_private_IP>
         ```
         {: pre}
-
 
 
 

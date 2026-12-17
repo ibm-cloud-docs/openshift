@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, update classic worker nodes, worker update, configmap, rolling update
@@ -222,8 +222,6 @@ Repeat the update process with other worker pools. When all worker pools are upd
 
 Notify all developers who work in the cluster to [update their `oc` CLI](/docs/openshift?topic=openshift-cli-install) to match the Kubernetes master version. Running a `oc` client that is two or more versions apart from the server version is not supported and can cause unexpected errors.
 {: important}
-
-
 
 ## Related links
 {: #classic-worker-related}

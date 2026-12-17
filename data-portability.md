@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-09-02"
+lastupdated: "2026-12-17"
 
 keywords: data, portability
 
@@ -40,8 +40,6 @@ For more information, see [Your responsibilities with {{site.data.keyword.opensh
 
 ### Exporting data by using the `oc` CLI
 {: #export-procedure-kubectl}
-
-
 
 
 

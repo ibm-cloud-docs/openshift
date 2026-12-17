@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, affinity, taint, edge node, edge
@@ -66,8 +66,6 @@ Add the `dedicated=edge` label to worker nodes in your cluster. The labels ensur
 
 ## Next steps
 {: #edge-workloads-vpc-next}
-
-
 
 
 

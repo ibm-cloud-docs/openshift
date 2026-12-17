@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-17"
 
 keywords: openshift, clusters, access, vpe, virtual private endpoint, vpc, cross-account
 
@@ -31,8 +31,6 @@ For clusters that run version [4.13]{: tag-red}: If you enabled only the private
 
 ## Accessing a VPC cluster through the VPE gateway
 {: #cluster-access-vpe-steps}
-
-
 
 
 1. Set the cluster context using the VPE endpoint.

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-01"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -102,7 +102,6 @@ Range requirements
       - `172.17.0.0 - 172.17.255.255`
       - `172.21.0.0 - 172.31.255.255`
 
-
       - `192.168.0.0 - 192.168.254.255`
 
       - `198.18.0.0 - 198.19.255.255`
@@ -122,7 +121,6 @@ Range requirements
 :   The pod and service subnets can't overlap each other. The subnet that you choose must be within one of the following ranges:
       - `172.17.0.0 - 172.17.255.255`
       - `172.21.0.0 - 172.31.255.255`
-
 
       - `192.168.0.0 - 192.168.254.255`
 

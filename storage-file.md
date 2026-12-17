@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, openshift
@@ -1225,8 +1225,6 @@ To apply the latest security updates and for a better performance, use the defau
     nfs vers=3.0
     ```
     {: screen}
-
-
 
 
 

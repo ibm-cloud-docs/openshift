@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, openshift network
@@ -167,8 +167,6 @@ To make your apps accessible from the public internet, you can use public networ
 
 You can use public Kubernetes networking services, such as creating [`LoadBalancer` services](/docs/openshift?topic=openshift-vpclb-about). For example, when you create a Kubernetes `LoadBalancer` service in your cluster, a load balancer for VPC is automatically created in your VPC outside of your cluster. The VPC load balancer is multizonal and routes requests for your app through the private NodePorts that are automatically opened on your worker nodes. For VPC ALBs and NLBs, a [security group](/docs/openshift?topic=openshift-vpc-security-group-reference), named in the form of `kube-lbaas-<cluster-id>`, is automatically attached to your load balancers.
 
-
-
 ## Example scenarios for VPC cluster network setups
 {: #vpc-scenarios}
 
@@ -207,8 +205,6 @@ If your app workload requires other {{site.data.keyword.cloud_notm}} services, y
 After you test your app, you can expose it to the internet by creating a public Kubernetes `LoadBalancer` service or using the default public Ingress application load balancers (ALBs). The VPC load balancer that is automatically created in your VPC outside of your cluster when you use one of these services routes traffic to your app. You can improve the security of your cluster and control public network traffic to your apps by replacing the `kube-lbaas-<cluster-id>` security group, which is automatically applied to the VPC ALB, with a security group that you create and manage. When applied to ALBs, security groups control which inbound traffic is permitted to your cluster through the ALB. 
 
 Ready to get started with a cluster for this scenario? After you plan your [high availability](/docs/openshift?topic=openshift-strategy) setup, see [Creating VPC clusters](/docs/openshift?topic=openshift-clusters).
-
-
 
 
 ## Extend your on-premises data center to a VPC cluster

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 keywords: vpc, image pull, qps exceeded, bandwidth, worker nodes, secondary storage
 
@@ -71,8 +71,6 @@ To determine if you are hitting the VPC worker node bandwidth limit, use the IBM
     - If any devices show values approaching or at **49M (49 MB/sec)**, you are hitting the bandwidth limit.
     - Sustained values at or near this limit during image pull operations confirm bandwidth saturation.
     - Multiple spikes to this limit indicate repeated bandwidth constraints.
-
-
 
 
 

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-28"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}
@@ -23,8 +23,6 @@ subcollection: openshift
 
 Review the default settings for {{site.data.keyword.redhat_openshift_notm}} components in your {{site.data.keyword.openshiftlong}} clusters. 
 {: shortdesc}
-
-
 
 ## Feature gates
 {: #feature-gates}

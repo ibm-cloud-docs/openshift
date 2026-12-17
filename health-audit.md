@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-31"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, logmet, logs, metrics, audit, events
@@ -42,7 +42,6 @@ Before you set up a Kubernetes API audit configuration, review the following inf
 - **VPC clusters versions 4.15 and later**: Audit logs use the Red Hat OpenShift audit policy profile `default` (for default) and `WriteRequestBodies`(for verbose). For more information, see the [Audit log policy](https://docs.redhat.com/en/documentation/openshift_container_platform/4.15/html/security_and_compliance/audit-log-policy-config){: external}.
 
 - **All other cluster versions**: Audit logs use the `openshift-audit` policy in the [`kube-samples` repo](https://github.com/IBM-Cloud/kube-samples/blob/master/kube-audit/openshift-audit-policy.yaml){: external}{: external}.
-
 
 
 
@@ -698,8 +697,6 @@ Before you begin, ensure that you reviewed the [considerations and prerequisites
     {: pre}
 
 After the master refresh completes, your logs are sent to the private IP address of your logging resource.
-
-
 
 
 

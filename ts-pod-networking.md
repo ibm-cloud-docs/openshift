@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
 keywords: pods, pod connectvity, networking, pod networking, pod trouble shooting, pod debug
@@ -58,7 +58,6 @@ Follow these steps to check the health of your components. Networking issues mig
         - One `dns-default` pod per node. However, some nodes might not have the `dns-default` pod if they have labels attached. This is normal and does not cause network issues.
 
         Example output
-        
 
         
         ```txt

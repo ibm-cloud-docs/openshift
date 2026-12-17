@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network
@@ -40,7 +40,6 @@ ibmcloud oc cluster health issues --cluster CLUSTER_ID
 The state of the Network components are reported in a **Cluster Status** where you can see the status of your Kubernetes Cluster components.
 
 Example output
-
 
 ## Network statuses
 {: #network_status}

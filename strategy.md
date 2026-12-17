@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 keywords: kubernetes, kubernetes environment, moving to kubernetes, moving to containers, clusters, cluster sizing, openshift, {{site.data.keyword.openshiftlong_notm}}
 
@@ -118,7 +118,6 @@ Classic clusters
 {: #os}
 
 The operating systems available to you depend on the cluster type you chose.
-
 
 
 

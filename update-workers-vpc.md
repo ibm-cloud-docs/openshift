@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, update VPC worker nodes, worker replace, worker reload, bare metal
@@ -28,7 +28,6 @@ VPC worker nodes are updated differently depending on their type and cluster pla
 
 - **VPC bare metal workers**: Updated in place using `ibmcloud oc worker reload`. The node retains its IP address.
 - **VPC virtual server instance (VSI) workers**: Replaced using `ibmcloud oc worker replace --update` (to match the master version) or `ibmcloud oc worker replace` (patch refresh only). The old node is deleted and a new one is provisioned.
-
 
 
 You can make two types of updates:
@@ -152,7 +151,6 @@ You can update your VPC worker nodes in the console. Before you begin, consider 
 What the **Update** action does depends on the worker node type and cluster platform:
 - **VPC bare metal workers**: The node is reloaded in place. No replacement node is provisioned.
 - **VPC virtual server instance (VSI) workers**: The worker node is replaced with a new node at the updated version.
-
 
 1. Complete the [prerequisite steps](#vpc-worker-prereqs).
 2. From the [{{site.data.keyword.cloud_notm}} console](https://cloud.ibm.com/){: external} menu ![Menu icon](../icons/icon_hamburger.svg "Menu icon"), click **Containers** > **Clusters**.

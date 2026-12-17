@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-21"
+lastupdated: "2026-12-17"
 
 keywords: openshift, clusters, access, private, endpoint, vpc, vpn, direct link
 
@@ -42,8 +42,6 @@ The private service endpoint URL for a cluster looks like `c<XXX>.private.<REGIO
    ibmcloud oc cluster config -c CLUSTER_NAME_OR_ID --admin --endpoint private
    ```
    {: pre}
-
-   
 
    
    **Log in with an API key**: See [Accessing clusters from automation tools](/docs/openshift?topic=openshift-cluster-access-automation).

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, red hat, encrypt, security, kms, root key, crk, byok, key protect, hyper protect crypto services, data encryption
@@ -100,8 +100,6 @@ To set up cluster secret encryption, see [Setting up cluster secret encryption](
 {: #persistent-encryption}
 
 Depending on the type of persistent storage you use, you can encrypt the data written to the storage volumes by enabling a KMS provider. For more information about the types of persistent storage and encryption available, see [Understanding your storage options](/docs/openshift?topic=openshift-storage-plan).
-
-
 
 
 

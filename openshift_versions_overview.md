@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, version, update, upgrade
@@ -47,7 +47,6 @@ All VPC clusters created at version 4.18 or later can use RHCOS worker nodes. Cl
 
 RHEL 8 worker nodes are supported only through version 4.17. Version 4.18 does not support RHEL 8. If you have RHEL 8 worker nodes, migrate them to RHEL 9 or RHCOS before you upgrade to version 4.18. For more information, see [Red Hat Enterprise Linux (RHEL) deprecation](/docs/openshift?topic=openshift-rhel-deprecation).
 {: important}
-
 
 
 
@@ -178,7 +177,6 @@ Patch updates (4.x.z_1510_openshift)
         
         - **VPC virtual server instance (VSI) workers**: Use the [`ibmcloud oc worker replace`](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-replace-cli) command. The old worker node is deleted and a new one is provisioned in its place. Data is deleted if not stored outside the worker node.
         - **VPC bare metal workers**: Use the [`ibmcloud oc worker reload`](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-reload-cli) command. The node is reloaded in place and retains its IP address. Data on local disks is deleted if not stored outside the worker node.
-        
         
     - **Master patches**: Master patches are applied automatically over the course of several days, so a master patch version might show up as available before it is applied to your master. The update automation also skips clusters that are in an unhealthy state or have operations currently in progress. Occasionally, IBM might disable automatic updates for a specific master fix pack, as noted in the change log, such as a patch that is only needed if a master is updated from one minor version to another. In any of these cases, you can choose to safely use the [`ibmcloud oc cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply.
 

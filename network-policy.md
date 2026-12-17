@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-02"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -74,8 +74,6 @@ Review the following default Calico host policies that are automatically applied
 |`allow-sys-mgmt`|Allows incoming connections for specific IBM Cloud infrastructure systems that are used to manage the worker nodes.|
 |`allow-vrrp`|Allows VRRP packets, which monitor and move virtual IP addresses between worker nodes.|
 {: caption="Default Calico host policies for each cluster" caption-side="bottom"}
-
-
 
 
 ## Viewing network policies

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, mzr, szr, multizone, multi az
@@ -102,8 +102,6 @@ This image is an artistic representation and does not reflect actual political o
 | North America | United States | Washington DC | us-wdc | wdc04, wdc06, wdc07 |
 {: caption="Available multizone regions for classic clusters in {{site.data.keyword.openshiftlong_notm}}." caption-side="bottom"}
 {: #classic-multizone-locations-table}
-
-
 
 
 
