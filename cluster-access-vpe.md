@@ -18,10 +18,8 @@ subcollection: openshift
 A [Virtual Private Endpoint (VPE) gateway](/docs/vpc?topic=vpc-about-vpe) is created automatically for each VPC cluster. The cluster master is accessible through this endpoint if authorized users are connected to the same VPC network, such as through a [VPC VPN](/docs/vpc?topic=vpc-vpn-overview).
 {: shortdesc}
 
-
 For clusters that run version [4.13]{: tag-red}: If you enabled only the private cloud service endpoint during cluster creation, the VPE of your VPC is used by default to access {{site.data.keyword.redhat_openshift_notm}} components such as the web console or OperatorHub. You must be connected to the private VPC network to access these components.
 {: note}
-
 
 ## Before you begin
 {: #cluster-access-vpe-prereqs}
@@ -31,7 +29,6 @@ For clusters that run version [4.13]{: tag-red}: If you enabled only the private
 
 ## Accessing a VPC cluster through the VPE gateway
 {: #cluster-access-vpe-steps}
-
 
 1. Set the cluster context using the VPE endpoint.
    ```sh
@@ -49,7 +46,6 @@ For clusters that run version [4.13]{: tag-red}: If you enabled only the private
    oc version
    ```
    {: pre}
-
 
 ### Protecting clusters using context based restrictions
 {: #protect-service-endpoints-with-cbr}
@@ -89,76 +85,76 @@ The following steps show you how to create a cross-account VPE gateway.
 1. Get the necessary information from the target cluster.
 
     1. Set `ibmcloud target` to the target account, region, and resource group.
-    
+
     1. Get the existing VPE gateway information.
-    
+
         ```sh
         ibmcloud is endpoint-gateway iks-TARGET_CLUSTER_ID
         ```
         {: pre}
-    
+
     1. Note the **Target CRN** (format: `crn:v1:bluemix:public:containers-kubernetes:REGION:a/TARGET_ACCOUNT:TARGET_CLUSTER_ID::`).
-    
+
     1. Note the **Service Endpoints** host names.
 
 2. Create the new VPE gateway in the source account.
 
     1. Set `ibmcloud target` to the source account, region, and resource group.
-    
+
     1. Verify the VPC exists in this account.
-    
+
         ```sh
         ibmcloud is vpcs
         ```
         {: pre}
-    
+
     1. Create the VPE gateway.
-    
+
         ```sh
         ibmcloud is endpoint-gateway-create --vpc SOURCE_VPC_NAME --target TARGET_CRN --name new-iks-TARGET_CLUSTER_ID --resource-group-name SOURCE_ACCOUNT_RESOURCE_GROUP
         ```
         {: pre}
-        
+
         `SOURCE_VPC_NAME`
         :   The VPC name from the previous step.
-        
+
         `TARGET_CRN`
         :   The CRN from the target cluster's VPE gateway.
-        
+
         `--name`
         :   A name for your VPE gateway.
-        
+
         `SOURCE_ACCOUNT_RESOURCE_GROUP`
         :   The resource group name in the source account.
-    
+
     1. If you get an error `Could not find service`, verify the Target CRN is correct. If correct, you need to create the authorization in the target account. See [Creating service authorization for cross-account VPE in the console](/docs/vpc?topic=vpc-ordering-cross-account-endpoint-gateway&interface=ui#cross-account-vpe-prerequisite-console).
 
 3. Add reserved IPs to your VPE gateway.
 
     You must add at least one reserved IP. Reserved IPs come from your source VPC subnets (one per zone maximum) and are added to the source VPC's private DNS entries.
-    
+
     1. Create a reserved IP for each zone.
-    
+
         ```sh
         ibmcloud is subnet-reserved-ip-create SOURCE_VPC_SUBNET_NAME --vpc SOURCE_VPC_NAME --name ANY_NAME_YOU_CHOOSE --auto-delete true --target VPE_GATEWAY_NAME
         ```
         {: pre}
-    
+
     1. Optional: Add or modify security groups. By default, only the default security group for the source VPC is attached. For VPE gateways, security groups only protect ingress traffic. Ensure the security groups allow all necessary incoming traffic from clients.
 
 4. Test the connection.
 
     1. From a VSI in the source VPC, use the same host name as the original VPE gateway. Find this in the **Service Endpoints** list or the **VPE Gateway** property from `ibmcloud ks cluster get -c CLUSTER_NAME`.
-    
+
     1. Verify the connection works.
-    
+
         ```sh
         curl -k https://CLUSTERID...:XXXXX/version
         ```
         {: pre}
-    
+
     1. If the connection fails, check the following:
-    
+
         * Security groups on the VSI and VPE gateway allow the necessary traffic
         * VPC ACL allows the traffic
         * Context Based Restriction (CBR) rules on the target cluster allow private traffic from the source VPC (add the three `Cloud Service Endpoint source addresses` from your source VPC to the private CBR rule)
@@ -213,30 +209,30 @@ The following example shows commands run in the target account to gather informa
 
     ```sh
     Getting endpoint gateway iks-c8m5n3p2q4x6z1w7y077 under account Target Account as user user2@example.com...
-                                     
+
     ID                            r014-7a228b24-4bc4-416c-aede-7fda14e88d98   
     Name                          iks-c8m5n3p2q4x6z1w7y077
     CRN                           crn:v1:bluemix:public:is:us-east:a/9f8e7d6c5b4a321fedcba98765432222::endpoint-gateway:r014-7a228b24-4bc4-416c-aede-7fda14e88d98
     Target                        CRN      
                                   crn:v1:bluemix:public:containers-kubernetes:us-east:a/9f8e7d6c5b4a321fedcba98765432222:c8m5n3p2q4x6z1w7y077::
-                                     
+
     DNS resolution binding mode   primary   
     Target Type                   provider_cloud_service   
     Target Remote                 ID                        Name   Resource type      
                                   No target remote found.      
-                                     
+
     VPC                           ID                                          Name      
                                   r014-464b4e54-48a8-4f6c-b10a-68edc6fd2be4   new-vpcgen2-default-sec-grp-wdc      
-                                     
+
     Private IPs                   ID                                          Name                                   Address       Subnet ID      
                                   0757-3bd457cb-af5a-4ab6-b9bb-6e78d3eaf752   iks-useast1-c8m5n3p2q4x6z1w7y077-2e8   172.22.0.11   0757-0c981aa5-cb47-41d9-ab29-edee98b416f8
-                                     
+
     Service Endpoints             c8m5n3p2q4x6z1w7y077.vpe.private.us-east.containers.cloud.ibm.com
     Lifecycle State               stable   
     Health State                  ok   
     Security groups               ID                                          Name      
                                   r014-3873358e-3180-482b-927e-abcc300ecbf8   kube-vpegw-c8m5n3p2q4x6z1w7y077
-                                     
+
     Created                       2026-04-03T12:14:59-05:00   
     Resource Group                default
     ```
@@ -254,7 +250,7 @@ The following example shows commands run in the target account to gather informa
     ```sh
     Retrieving cluster c8m5n3p2q4x6z1w7y077...
     OK
-                                    
+
     Name:                           vpe-cross-account-test
     ID:                             c8m5n3p2q4x6z1w7y077
     State:                          normal
@@ -280,7 +276,7 @@ The following example shows commands run in the target account to gather informa
     Konnectivity Server URL:        https://c8m5n3p2q4x6z1w7y077.vpe.private.us-east.containers.cloud.ibm.com:30996
     Secure By Default Networking:   enabled
     Outbound Traffic Protection:    enabled
-    
+
     Master      
     Status:     Ready (1 day ago)
     State:      deployed
@@ -344,28 +340,28 @@ The following example shows commands run in the source account to create a VPE g
 
     ```sh
     Creating endpoint gateway new-iks-c8m5n3p2q4x6z1w7y077 in resource group Default under account Source Account as user user1@example.com...
-                                     
+
     ID                            r006-2009f147-768a-4f6a-b8fa-75f20456cec2   
     Name                          new-iks-c8m5n3p2q4x6z1w7y077
     CRN                           crn:v1:bluemix:public:is:us-south:a/a1b2c3d4e5f6789abcdef01234561111::endpoint-gateway:r006-2009f147-768a-4f6a-b8fa-75f20456cec2
     Target                        CRN      
                                   crn:v1:bluemix:public:containers-kubernetes:us-east:a/9f8e7d6c5b4a321fedcba98765432222:c8m5n3p2q4x6z1w7y077::
-                                     
+
     DNS resolution binding mode   primary   
     Target Type                   provider_cloud_service   
     Target Remote                 ID                        Name   Resource type      
                                   No target remote found.      
-                                     
+
     VPC                           ID                                          Name      
                                   r006-ecf65055-6868-4368-aa7c-48fc5ac29ff8   network-fvt-us-south      
-                                     
+
     Private IPs                   -   
     Service Endpoints             c8m5n3p2q4x6z1w7y077.vpe.private.us-east.containers.cloud.ibm.com
     Lifecycle State               pending   
     Health State                  ok   
     Security groups               ID                                          Name      
                                   r006-7ae081e2-743d-4046-b755-5ca9997ae077   spotted-sandpaper-auction-unluckily      
-                                     
+
     Created                       2026-04-04T18:17:12-05:00   
     Resource Group                Default
     ```
@@ -403,7 +399,7 @@ The following example shows commands run in the source account to create a VPE g
 
     ```sh
     Creating reserved IP in subnet network-fvt-us-south-1-pubgw under account Source Account as user user1@example.com...
-                         
+
     ID                0717-685e1410-2fa1-4e7a-a4e5-27a097ec7a7a   
     Name              reserved-ip-for-us-south-1   
     Address           0.0.0.0   
@@ -427,30 +423,30 @@ The following example shows commands run in the source account to create a VPE g
 
     ```sh
     Getting endpoint gateway new-iks-c8m5n3p2q4x6z1w7y077 under account Source Account as user user1@example.com...
-                                     
+
     ID                            r006-2009f147-768a-4f6a-b8fa-75f20456cec2   
     Name                          new-iks-c8m5n3p2q4x6z1w7y077
     CRN                           crn:v1:bluemix:public:is:us-south:a/a1b2c3d4e5f6789abcdef01234561111::endpoint-gateway:r006-2009f147-768a-4f6a-b8fa-75f20456cec2
     Target                        CRN      
                                   crn:v1:bluemix:public:containers-kubernetes:us-east:a/9f8e7d6c5b4a321fedcba98765432222:c8m5n3p2q4x6z1w7y077::
-                                     
+
     DNS resolution binding mode   primary   
     Target Type                   provider_cloud_service   
     Target Remote                 ID                        Name   Resource type      
                                   No target remote found.      
-                                     
+
     VPC                           ID                                          Name      
                                   r006-ecf65055-6868-4368-aa7c-48fc5ac29ff8   network-fvt-us-south      
-                                     
+
     Private IPs                   ID                                          Name                         Address      Subnet ID      
                                   0717-685e1410-2fa1-4e7a-a4e5-27a097ec7a7a   reserved-ip-for-us-south-1   10.240.1.5   0717-cdd4b20c-b48f-454b-b092-ad7aa14b39c8      
-                                     
+
     Service Endpoints             c8m5n3p2q4x6z1w7y077.vpe.private.us-east.containers.cloud.ibm.com
     Lifecycle State               stable   
     Health State                  ok   
     Security groups               ID                                          Name      
                                   r006-7ae081e2-743d-4046-b755-5ca9997ae077   spotted-sandpaper-auction-unluckily      
-                                     
+
     Created                       2026-04-04T18:17:12-05:00   
     Resource Group                Default
     ```
@@ -467,7 +463,7 @@ The following example shows commands run in the source account to create a VPE g
 
     ```sh
     Creating reserved IP in subnet network-fvt-us-south-2-pubgw under account Source Account as user user1@example.com...
-                         
+
     ID                0727-d315d943-c501-4f69-823d-bb82a2b13b29   
     Name              reserved-ip-for-us-south-2   
     Address           0.0.0.0   
@@ -491,7 +487,7 @@ The following example shows commands run in the source account to create a VPE g
 
     ```sh
     Creating reserved IP in subnet network-fvt-us-south-3-pubgw under account Source Account as user user1@example.com...
-                         
+
     ID                0737-afbebd9f-02bd-4b9a-be90-5bacf9836041   
     Name              reserved-ip-for-us-south-3   
     Address           0.0.0.0   
@@ -515,32 +511,32 @@ The following example shows commands run in the source account to create a VPE g
 
     ```sh
     Getting endpoint gateway new-iks-c8m5n3p2q4x6z1w7y077 under account Source Account as user user1@example.com...
-                                     
+
     ID                            r006-2009f147-768a-4f6a-b8fa-75f20456cec2   
     Name                          new-iks-c8m5n3p2q4x6z1w7y077
     CRN                           crn:v1:bluemix:public:is:us-south:a/a1b2c3d4e5f6789abcdef01234561111::endpoint-gateway:r006-2009f147-768a-4f6a-b8fa-75f20456cec2
     Target                        CRN      
                                   crn:v1:bluemix:public:containers-kubernetes:us-east:a/9f8e7d6c5b4a321fedcba98765432222:c8m5n3p2q4x6z1w7y077::
-                                     
+
     DNS resolution binding mode   primary   
     Target Type                   provider_cloud_service   
     Target Remote                 ID                        Name   Resource type      
                                   No target remote found.      
-                                     
+
     VPC                           ID                                          Name      
                                   r006-ecf65055-6868-4368-aa7c-48fc5ac29ff8   network-fvt-us-south      
-                                     
+
     Private IPs                   ID                                          Name                         Address        Subnet ID      
                                   0737-afbebd9f-02bd-4b9a-be90-5bacf9836041   reserved-ip-for-us-south-3   10.240.129.5   0737-71a34942-304c-4419-9205-3714a3574962      
                                   0717-685e1410-2fa1-4e7a-a4e5-27a097ec7a7a   reserved-ip-for-us-south-1   10.240.1.5     0717-cdd4b20c-b48f-454b-b092-ad7aa14b39c8      
                                   0727-d315d943-c501-4f69-823d-bb82a2b13b29   reserved-ip-for-us-south-2   10.240.65.5    0727-50b14707-c9f6-4f93-9f49-99de13c66161      
-                                     
+
     Service Endpoints             c8m5n3p2q4x6z1w7y077.vpe.private.us-east.containers.cloud.ibm.com
     Lifecycle State               stable   
     Health State                  ok   
     Security groups               ID                                          Name      
                                   r006-7ae081e2-743d-4046-b755-5ca9997ae077   spotted-sandpaper-auction-unluckily      
-                                     
+
     Created                       2026-04-04T18:17:12-05:00   
     Resource Group                Default
     ```

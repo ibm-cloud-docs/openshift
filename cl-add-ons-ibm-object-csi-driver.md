@@ -36,8 +36,6 @@ ibmcloud oc cluster addon versions
 
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-ibm-object-csi-driver-supported-versions}
 
@@ -45,9 +43,6 @@ ibmcloud oc cluster addon versions
 |---|---|
 | `1.0` | `>=4.18.0 <4.23.0` |
 {: caption="Supported IBM Object CSI Driver add-on versions" caption-side="bottom"}
-
-
-
 
 Review the version history for IBM Object CSI Driver.
 {: shortdesc}

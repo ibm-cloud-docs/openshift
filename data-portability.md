@@ -41,13 +41,9 @@ For more information, see [Your responsibilities with {{site.data.keyword.opensh
 ### Exporting data by using the `oc` CLI
 {: #export-procedure-kubectl}
 
-
-
 You can use the `oc` CLI to export and save the resources from your cluster. For more information, see the [Kubernetes documentation](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/cli_tools/openshift-cli-oc#cli-developer-commands){: external}.
 
 Example `oc get` [commands](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/cli_tools/openshift-cli-oc#cli-developer-commands){: external}.
-
-
 
 ```sh
 oc get pod pod1 -o yaml

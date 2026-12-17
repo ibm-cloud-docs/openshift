@@ -31,15 +31,12 @@ When a new Kubernetes version is released as part of a [supported {{site.data.ke
 
 Use the list to find CIS Kubernetes Benchmark results for supported versions.
 
-
 - [Version 4.21](/docs/openshift?topic=openshift-cis-benchmark-421)
 - [Version 4.20](/docs/openshift?topic=openshift-cis-benchmark-420)
 - [Version 4.19](/docs/openshift?topic=openshift-cis-benchmark-419)
 - [Version 4.18](/docs/openshift?topic=openshift-cis-benchmark-418)
 - [Version 4.17](/docs/openshift?topic=openshift-cis-benchmark-417)
 - [Version 4.16](/docs/openshift?topic=openshift-cis-benchmark-416)
-
-
 
 ## Using the benchmark
 {: #cis-benchmark-use}

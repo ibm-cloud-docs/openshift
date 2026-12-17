@@ -1678,8 +1678,6 @@ I deleted my storage instance. Why can I still see my instance?
 :   After you remove persistent storage, it can take up to 72 hours for the removal to be fully processed and for the storage to disappear from your {{site.data.keyword.cloud_notm}} console or CLI.
 
 
-
-
 ### Cleaning up persistent storage
 {: #storage_remove_file}
 
@@ -1700,7 +1698,7 @@ To clean up persistent data:
     {: pre}
 
     Example output
-    
+
     ```sh
     NAME                  STATUS    VOLUME                                     CAPACITY   ACCESSMODES   STORAGECLASS            AGE
     claim1   Bound     pvc-06886b77-102b-11e8-968a-f6612bb731fb   20Gi       RWO           class       78d
@@ -1776,7 +1774,6 @@ To clean up persistent data:
     oc get pv
     ```
     {: pre}
-    
 1. List the physical storage instance that your PV pointed to and note the **`id`** of the physical storage instance. {: #sl_delete_storage}
 
     ```sh

@@ -179,7 +179,6 @@ Now that you understand the basics of cluster networking, check out some example
 In this scenario, you run workloads in a VPC cluster that are accessible to requests from the Internet. Public access is controlled by security groups so that end users can access your apps while unwanted public requests to your apps are denied. Additionally, your workers have automatic access to any {{site.data.keyword.cloud_notm}} services that support private cloud service endpoints.
 {: shortdesc}
 
-
 ![Network setup for a VPC cluster that runs internet-facing app workloads.](images/roks_ov_vpc_pub.svg){: caption="Network setup for a VPC cluster that runs internet-facing app workloads" caption-side="bottom"}
 
 ### Worker-to-worker communication
@@ -212,7 +211,6 @@ Ready to get started with a cluster for this scenario? After you plan your [high
 
 In this scenario, you run workloads in a VPC cluster. However, you want these workloads to be accessible only to services, databases, or other resources in your private networks in an on-premises data center. Your cluster workloads might need to access a few other {{site.data.keyword.cloud_notm}} services that support communication over the private network.
 {: shortdesc}
-
 
 ![Network setup for a VPC cluster that extends an on-prem data center.](images/roks_ov_vpc_priv.svg){: caption="Network setup for a VPC cluster that extends an on-prem data center" caption-side="bottom"}
 

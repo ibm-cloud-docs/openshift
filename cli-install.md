@@ -60,8 +60,6 @@ ibmcloud plugin install ks
 
 You can use the `oc` CLI to deploy and manage resources in your {{site.data.keyword.openshiftlong_notm}} cluster.
 
-
-
 - If you already have a Red Hat account, install the OpenShift CLI. For more information, see the [Getting started with the OpenShift CLI](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/cli_tools/openshift-cli-oc){: external}.
 
 - If you don't have a Red Hat account, you can download the OpenShift CLI from the [console](https://cloud.ibm.com/containers/cluster-management/clusters){: external} after you create an OpenShift cluster.

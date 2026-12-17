@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, iro, openshift, red hat, red hat openshift
@@ -58,8 +58,6 @@ When do worker nodes begin to incur charges?**
 **VPC Generation 2 only**: Prices vary by region where the underlying worker node infrastructure resides, and you can get sustained usage discounts. For more information, see [What are the regional uplift charges and sustained usage discounts for VPC worker nodes?](#charges_vpc_gen2).
 {: note}
 
-
-
 ### Compute licenses
 {: #licenses}
 
@@ -110,8 +108,6 @@ When you purchase products such as {{site.data.keyword.cloud_notm}} Paks, your p
 Do not exceed your entitlement. Keep in mind that your OpenShift Container Platform entitlements can be used with other cloud providers or in other environments. To avoid billing issues later, make sure that you use only what you are entitled to use. For example, you might have an entitlement for the OCP licenses for two worker nodes of 4 CPU and 16 GB memory, and you create this worker pool with two worker nodes of 4 CPU and 16 GB memory. You used your entire entitlement, and you can't use the same entitlement for other worker pools, cloud providers, or environments.
 {: important}
 
-
-
 ### Public bandwidth
 {: #bandwidth}
 
@@ -147,8 +143,6 @@ The type of load balancer that is automatically created varies depending on the 
 * **Classic clusters**: A MZLB is automatically created for each multizone cluster. You can view the hourly rate in the pricing summary when you create the cluster.
 * **VPC clusters**: A Load Balancer for VPC is automatically created in your VPC for your cluster. For cost information, see [Pricing for Load Balancer for VPC](https://cloud.ibm.com/infrastructure/provision/vs){: external}.
 
-
-
 ### Default storage for images
 {: #storage_images}
 
@@ -157,8 +151,6 @@ To store images in the internal registry, {{site.data.keyword.openshiftlong_notm
 
 * **Classic clusters**: A {{site.data.keyword.filestorage_short}} volume is automatically created for you. Your file storage volume is provisioned with an `ibmc-file-gold` storage class of 100 GB capacity at 10 IOPS/GB, and billed at an hourly rate. If you need more image storage capacity, you can [update the volume size](/docs/openshift?topic=openshift-registry#openshift_internal_registry), which modifies the cost.
 * **VPC clusters**: A bucket in an existing {{site.data.keyword.cos_full_notm}} instance is created for you. For more information, see [Billing and pricing in the {{site.data.keyword.cos_short}} documentation](https://www.ibm.com/products/cloud-object-storage){: external}.
-
-
 
 ### Storage for apps
 {: #persistent_storage}
@@ -233,8 +225,6 @@ The following steps present a general process to manage costs for your {{site.da
     * Consider setting up a [monitoring tool](/docs/openshift?topic=openshift-health) such as {{site.data.keyword.mon_full_notm}} and creating alerts for your workloads when they need more resources.
 6. [View your usage](/docs/account?topic=account-viewingusage#viewingusage) to continuously refine how you consume {{site.data.keyword.cloud_notm}} services.
 7. [Set spending notifications](/docs/support?topic=support-spending).
-
-
 
 
 ## Pricing for clusters in {{site.data.keyword.satelliteshort}}

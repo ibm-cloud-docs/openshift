@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-08-04"
+lastupdated: "2026-12-17"
 
 
 keywords: critical, not ready, notready, troubleshooting, worker node status, status
@@ -100,7 +100,6 @@ Some steps are specific to a specialized area, such as networking or automation.
     {: pre}
 
 1. Review the output for webhooks that have `rejected="true"` status.
-
 
 1. Remove and regenerate any custom Docker pull secrets, which, if misconfigured, can prevent worker nodes from pulling images from Docker registries.
     1. Run the `oc delete secret -n openshift pull-secret` and `oc delete secret -n openshift-config pull-secret` commands to delete the custom Docker pull secrets.

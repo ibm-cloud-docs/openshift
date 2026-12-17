@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-23"
+lastupdated: "2026-12-17"
 
 
 keywords: portworx, kubernetes, openshift
@@ -39,7 +39,6 @@ Before you begin:
 - Make sure that your cluster meets the [minimum Portworx requirements](https://docs.portworx.com/portworx-enterprise/platform/prerequisites){: external} for compute, memory, and supported storage.
 - [Log in to your cluster](/docs/openshift?topic=openshift-access_cluster).
 - Provision and attach 320Gi of block storage to your cluster. See [Setting {{site.data.keyword.cloud_notm}} Block Storage](/docs/openshift?topic=openshift-block_storage) or [Setting up Block Storage for VPC](/docs/openshift?topic=openshift-vpc-block).
-
 
 If you are installing Portworx Backup in a newly provisioned cluster, [you must log in to it at least once](/docs/openshift?topic=openshift-access_cluster) before beginning the installation.
 {: important}

@@ -40,8 +40,6 @@ The state of the Ingress components are reported in an **Ingress Status** and **
 
 Example output
 
-
-
 ```sh
 Ingress Status:   healthy
 Message:          All Ingress components are healthy.
@@ -61,12 +59,6 @@ example-ae7743ca70a399d9cff4eaf617434c72-0000   ibm-cert-store      healthy
 example-ae7743ca70a399d9cff4eaf617434c72-0000   openshift-ingress   healthy
 ```
 {: screen}
-
-
-
-
-
-
 
 The **Ingress Status** and **Ingress Message** fields are also returned in the output of the `ibmcloud oc cluster get` command. 
 {: tip}

@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, file, debug, help
@@ -51,7 +51,6 @@ Follow the steps to review any error messages related to pod deployment.
     oc logs <pod_name>
     ```
     {: pre}
-    
 
 1. [Review the ODF troubleshooting documentation for steps to resolve common errors](/docs/openshift?topic=openshift-sitemap#sitemap_openshift_data_foundation).  
 
@@ -104,7 +103,6 @@ Some issues can be resolved by restarting and redeploying your pods. Follow the 
     ibmcloud plugin update
     ```
     {: pre}
-    
 
 ## Verifying that the storage driver and plug-in pods show a status of **Running**
 {: #debug_storage_ocs_driver_plugin}
@@ -120,7 +118,7 @@ Follow the steps to check the status of your storage driver and plug-in pods and
     {: pre}
 
 1. If the storage driver and plug-in pods don't show a **Running** status, get more details of the pod to find the root cause. Depending on the status of your pod, the following commands might fail.
-    
+
     1. Get the names of the containers that run in the driver pod.
 
         ```sh
@@ -141,7 +139,6 @@ Follow the steps to check the status of your storage driver and plug-in pods and
         cat logs.txt
         ```
         {: pre}
-        
 
 1. Check the latest logs for any error messages. [Review the ODF troubleshooting documentation for steps to resolve common errors](/docs/openshift?topic=openshift-sitemap#sitemap_openshift_data_foundation).
 

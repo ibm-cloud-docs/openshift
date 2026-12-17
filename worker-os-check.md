@@ -86,8 +86,6 @@ Log in to your cluster to check your cluster version.
 
 To check the Kubernetes server version of a cluster, log in to the cluster and run the following command.
 
-
-
 ```sh
 oc version
 ```
@@ -100,8 +98,6 @@ Server Version: 4.21.12
 Kubernetes Version: v1.35.2
 ```
 {: screen}
-
-
 
 ## Checking your worker node operating system in the CLI
 {: #worker-os-check}

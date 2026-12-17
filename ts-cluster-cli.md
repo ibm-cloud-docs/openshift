@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-02-18"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, openshift
@@ -85,8 +85,6 @@ To check your client `kubectl` version against the cluster server version, run `
 {: tsResolve}
 
 If you have multiple clusters at different versions or different container platforms such as {{site.data.keyword.redhat_openshift_notm}}, download each `kubectl` version binary file to a separate directory. Then, you can set up an alias in your local command-line interface (CLI) profile to point to the `kubectl` binary file directory that matches the `kubectl` version of the cluster that you want to work with, or you might be able to use a tool such as `brew switch kubernetes-cli <major.minor>`.
-
-
 
 
 

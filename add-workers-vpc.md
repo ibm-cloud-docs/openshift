@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, clusters, worker nodes, worker pools, add
@@ -143,7 +143,7 @@ Before you begin, make sure that you have the [**Operator** or **Administrator**
     :   Specify this  option if the worker pool is the first in the cluster.
 
     `--operating-system RHEL_9_64|REDHAT_8_64|RHCOS`
-:   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [{{site.data.keyword.openshiftshort}} version information](/docs/openshift?topic=openshift-openshift_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
+    :   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [{{site.data.keyword.openshiftshort}} version information](/docs/openshift?topic=openshift-openshift_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
 
     `--kms-account-id ACCOUNT`
     :   **Optional**: Specify the account where your KMS instance resides. Include the `--kms-instance-id` and `--crk` options as well.
@@ -262,6 +262,4 @@ If you have multiple worker pools in your cluster, add the zone to all them so t
     ```
     {: screen}
     
-
-
 1. To expose apps with [Ingress](/docs/openshift?topic=openshift-ingress-about-roks4), [update the VPC load balancer that exposes the router](/docs/openshift?topic=openshift-router-mzr-error) to include the subnet for the new zone in your cluster.

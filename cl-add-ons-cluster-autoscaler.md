@@ -36,8 +36,6 @@ ibmcloud oc cluster addon versions
 
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-cluster-autoscaler-supported-versions}
 
@@ -47,9 +45,6 @@ ibmcloud oc cluster addon versions
 | `1.2.4` | `>=4.15.0 <4.22.0` |
 | `1.1.0` | `>=4.6.0 <4.13.0` |
 {: caption="Supported Cluster autoscaler add-on versions" caption-side="bottom"}
-
-
-
 
 Review the version history for Cluster autoscaler.
 {: shortdesc}

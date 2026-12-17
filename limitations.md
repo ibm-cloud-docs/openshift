@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, http2, quota, limitations, caveats, rovs, virtualization, odf, rhacm, app protocol, application protocol
@@ -64,8 +64,6 @@ To view quota limits on cluster-related resources in your {{site.data.keyword.cl
 
 
 
-
-
 ### {{site.data.keyword.openshiftlong_notm}} cluster limitations
 {: #ocp4_limitations}
 
@@ -86,9 +84,6 @@ Review limitations that are specific to {{site.data.keyword.redhat_openshift_not
 | Service catalog | The service catalog is not supported. Use [Operators](/docs/openshift?topic=openshift-operators#operators_4) instead. Do not use the OperatorHub to install the service catalog. |
 | Service mesh | The Istio managed add-on is not supported. Instead, use the [Red Hat service mesh operator](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/service_mesh/index){: external}. **Note**: The default {{site.data.keyword.cloud_notm}} configuration of the routers enables host networking, which is not compatible with the service mesh network policy. For the service mesh ingress to work, [apply a network policy](https://gist.githubusercontent.com/kitch/39c504a2ed9e381c2aadea436d5b52e4/raw/d8efa69f41d41425b16bb363a881a98d40d3708c/mesh-policy.yaml){: external}.|
 {: caption="OpenShift Container Platform cluster limitations"}
-
-
-
 
 ## Classic cluster limitations
 {: #classic_limits}
@@ -219,8 +214,6 @@ Keep in mind that the [service](#tech_limits) limitations also apply.
 | -------- | ----------- |
 | IP address access | Restricting access for specific users by enabling IP address access is not supported by {{site.data.keyword.openshiftlong_notm}}. If you want to restrict user access or restrict which services and VPCs a user can access, consider [context-based restriction](/docs/openshift?topic=openshift-cbr-tutorial).  |
 {: caption="VPC cluster user access limitations"}
-
-
 
 ## {{site.data.keyword.satelliteshort}} cluster limitations
 {: #satellite_limits}

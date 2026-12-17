@@ -59,7 +59,6 @@ Follow these steps to check the health of your components. Networking issues mig
 
         Example output
 
-        
         ```txt
         NAMESPACE        NAME                               READY   STATUS     RESTARTS    AGE    IP              NODE           NOMINATED     READINESS GATES
         calico-system    calico-kube-controllers-1a1a1a1    1/1     Running     0          37m    172.17.61.195   10.245.0.5     <none>        <none>
@@ -70,7 +69,6 @@ Follow these steps to check the health of your components. Networking issues mig
         openshift-dns    dns-default-1a1a1a1                2/2     Running     0          33m    172.17.61.210   10.245.0.5     <none>        <none>
         ```
         {: screen}
-        
 
     3. If any of the listed pods are not present or are in an unhealthy state, go through the cluster and worker node trouble shooting documentation included in the previous steps. Make sure any issues with the pods in this step are resolved before moving on.
 

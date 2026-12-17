@@ -43,7 +43,6 @@ The private service endpoint URL for a cluster looks like `c<XXX>.private.<REGIO
    ```
    {: pre}
 
-   
    **Log in with an API key**: See [Accessing clusters from automation tools](/docs/openshift?topic=openshift-cluster-access-automation).
 
    **Log in with a passcode**:
@@ -54,7 +53,6 @@ The private service endpoint URL for a cluster looks like `c<XXX>.private.<REGIO
       oc login -u passcode -p IAM_PASSCODE --server=PRIVATE_SERVICE_ENDPOINT_URL
       ```
       {: pre}
-   
 
 1. Verify the connection.
    ```sh

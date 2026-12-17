@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -29,12 +29,8 @@ Troubleshoot persistent volume claims that fail for Cloud Object Storage.
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf}
 
-
 This troubleshooting topic applies only to {{site.data.keyword.redhat_openshift_notm}} clusters that run version 3.11.
 {: note}
-
-
-
 
 When you create the PVC, you see an error message similar to one of the following:
 {: tsSymptoms}

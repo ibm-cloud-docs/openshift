@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: ingress, expose apps, privately expose, private ingress, ingress vpc
@@ -54,11 +54,10 @@ Start by deploying your apps and creating Kubernetes services to expose them.
 
 2. For each app deployment that you want to expose, create a Kubernetes `ClusterIP` service. Your app must be exposed by a Kubernetes service to be included in the Ingress load balancing.
 
-```sh
-oc expose deploy <app_deployment_name> --name my-app-svc --port <app_port> -n <namespace>
-```
-{: pre}
-    
+   ```sh
+   oc expose deploy <app_deployment_name> --name my-app-svc --port <app_port> -n <namespace>
+   ```
+   {: pre}
 
 ### Step 2: Set up TLS termination with TLS certificates and Kubernetes secrets
 {: #ingress-private-tls}
@@ -279,11 +278,10 @@ Start by deploying your apps and creating Kubernetes services to expose them.
 
 2. For each app deployment that you want to expose, create a Kubernetes `ClusterIP` service. Your app must be exposed by a Kubernetes service to be included in the Ingress load balancing.
 
-```sh
-oc expose deploy <app_deployment_name> --name my-app-svc --port <app_port> -n <namespace>
-```
-{: pre}
-    
+   ```sh
+   oc expose deploy <app_deployment_name> --name my-app-svc --port <app_port> -n <namespace>
+   ```
+   {: pre}
 
 
 ### Step 2: Set up TLS termination with TLS certificates and Kubernetes secrets

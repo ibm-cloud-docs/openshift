@@ -37,14 +37,9 @@ To monitor user-initiated, Kubernetes administrative activity made within your c
 Before you set up a Kubernetes API audit configuration, review the following information.
 
 
-
-
 - **VPC clusters versions 4.15 and later**: Audit logs use the Red Hat OpenShift audit policy profile `default` (for default) and `WriteRequestBodies`(for verbose). For more information, see the [Audit log policy](https://docs.redhat.com/en/documentation/openshift_container_platform/4.15/html/security_and_compliance/audit-log-policy-config){: external}.
 
 - **All other cluster versions**: Audit logs use the `openshift-audit` policy in the [`kube-samples` repo](https://github.com/IBM-Cloud/kube-samples/blob/master/kube-audit/openshift-audit-policy.yaml){: external}{: external}.
-
-
-
 
 You can't modify the default policy or apply your own custom policy.
 {: note}
@@ -92,8 +87,6 @@ The Kubernetes audit system in your cluster consists of an audit webhook, a log 
 
 4. Create a configuration file named `ibmcloud-kube-audit.yaml`. This configuration file creates a log collection service and a deployment that pulls the `icr.io/ibm/ibmcloud-kube-audit-to-ibm-cloud-logs` image to create a log collection container. {: #apply-deployment}
 
-    
-  
     ```yaml
     apiVersion: v1
     kind: List
@@ -206,8 +199,6 @@ The Kubernetes audit system in your cluster consists of an audit webhook, a log 
     ```
     {: codeblock}
   
-    
-
 5. Create the deployment in the `ibm-kube-audit` namespace of your cluster.
     ```sh
     kubectl apply -f ibmcloud-kube-audit.yaml
@@ -698,8 +689,6 @@ Before you begin, ensure that you reviewed the [considerations and prerequisites
 
 After the master refresh completes, your logs are sent to the private IP address of your logging resource.
 
-
-
 ## Worker node audit logs
 {: #audit-worker}
 
@@ -728,14 +717,10 @@ The logs are stored in the `/var/log/audit` directory on the worker nodes. You c
 See [Forwarding logs to an {{site.data.keyword.logs_full_notm}} instance](/docs/containers?topic=containers-health).
 {: shortdesc}
 
-
-
 ## Service audit logs
 {: #audit-service}
 
 By default, {{site.data.keyword.openshiftlong_notm}} generates and sends events to {{site.data.keyword.logs_full_notm}}. To see these events, you must create an {{site.data.keyword.logs_full_notm}} instance. For more information, see [{{site.data.keyword.logs_full_notm}} events](/docs/openshift?topic=openshift-at_events_ref).
-
-
 
 ### Viewing `AuditWebhookError` alerts in auditing-enabled clusters
 {: #audit-webhook-error-410}

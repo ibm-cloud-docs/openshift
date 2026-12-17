@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-04"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, affinity, taint, edge node, edge
@@ -13,8 +13,6 @@ subcollection: openshift
 ---
 
 {{site.data.keyword.attribute-definition-list}}
-
-
 
 # Preventing app workloads from running on edge worker nodes
 {: #edge-workload-prevent}

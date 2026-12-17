@@ -36,8 +36,6 @@ ibmcloud oc cluster addon versions
 
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-static-route-supported-versions}
 
@@ -45,9 +43,6 @@ ibmcloud oc cluster addon versions
 |---|---|
 | `1.0.0` | `>=4.11.0 <4.23.0` |
 {: caption="Supported Static Route add-on versions" caption-side="bottom"}
-
-
-
 
 Review the version history for Static Route.
 {: shortdesc}

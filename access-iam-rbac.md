@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-13"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, infrastructure, rbac, policy, role-based access control
@@ -23,12 +23,8 @@ IAM service access roles correspond to Kubernetes role-based access control (RBA
 
 With {{site.data.keyword.cloud_notm}} IAM, you can automatically manage RBAC from {{site.data.keyword.cloud_notm}}, by assigning users IAM service access roles. You might want a deeper understanding of RBAC to customize access for resources within your cluster, like service accounts.
 
-
-
 All users of a {{site.data.keyword.redhat_openshift_notm}} cluster are added to the `basic-users` RBAC group.
 {: note}
-
-
 
 - {{site.data.keyword.cloud_notm}} IAM roles can't be assigned to a service account. Instead, you can directly [assign RBAC roles to service accounts](#rbac).
 - Users must run the `ibmcloud ks cluster config` command for their role changes to take effect.

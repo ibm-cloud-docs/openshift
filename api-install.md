@@ -50,7 +50,6 @@ API architectural style
 Supported container platforms
 :    v1 API: Use the {{site.data.keyword.openshiftlong_notm}} API to manage your {{site.data.keyword.cloud_notm}} infrastructure resources, such as worker nodes, for **both community Kubernetes and {{site.data.keyword.redhat_openshift_notm}} clusters**.
 :    v2 API: Use the {{site.data.keyword.openshiftlong_notm}} `v2` API to manage your {{site.data.keyword.cloud_notm}} infrastructure resources, such as worker nodes, for **both community Kubernetes and {{site.data.keyword.redhat_openshift_notm}} VPC clusters**.
-
   
 {{site.data.keyword.redhat_openshift_notm}} API
 :    v1 API: To use the {{site.data.keyword.redhat_openshift_notm}} API to manage {{site.data.keyword.redhat_openshift_notm}} and Kubernetes resources within the cluster, such as pods or namespaces, you must log in by exchanging an {{site.data.keyword.cloud_notm}} API key for a {{site.data.keyword.redhat_openshift_notm}} access token. See [Using an API key to log in to clusters](/docs/openshift?topic=openshift-cluster-access-automation#access-api-key).

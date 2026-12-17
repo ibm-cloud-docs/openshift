@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, infrastructure, rbac, policy, providers, benefits
@@ -85,7 +85,6 @@ Registry
 :   An image registry is a place to store, retrieve, and share container images. Registries can either be publicly available to anyone or privately available to a limited group of users. When it comes to enterprise applications, use a private registry like {{site.data.keyword.cloud_notm}} to protect your images from being used by unauthorized users.
 
 
-
 ## What is {{site.data.keyword.redhat_openshift_notm}}?
 {: #what-is-openshift-overview}
 
@@ -98,10 +97,8 @@ Registry
 
 With {{site.data.keyword.openshiftlong}}, you can create a cluster by using infrastructure from the following providers. All the worker nodes in a cluster must be from the same provider.
 
-
 For virtualization workloads, consider [OpenShift Virtualization Service](/docs/openshift?topic=openshift-rovs-overview), a pre-configured offering that delivers a ready-to-use virtualization platform with OpenShift Virtualization, storage, and optimized networking automatically configured.
 {: tip}
-
 
 | Component | Description |
 | --- | --- |
@@ -188,8 +185,6 @@ For virtualization workloads, consider [OpenShift Virtualization Service](/docs/
 ## What are the benefits of using the service?
 {: #benefits}
 
-
-
 With {{site.data.keyword.openshiftlong_notm}}, your developers have a fast and secure way to containerize and deploy enterprise workloads in Kubernetes clusters. {{site.data.keyword.redhat_openshift_notm}} clusters build on Kubernetes container orchestration that offers consistency and flexibility for your development lifecycle operations.
 
 Your {{site.data.keyword.redhat_openshift_notm}} workloads can scale across IBM's global footprint of data centers and multizone regions. At the same time, you're able to uniformly monitor, log, and secure apps. Because IBM manages the service, you can focus on innovating with high-value {{site.data.keyword.cloud_notm}} services and middleware, such as Artificial Intelligence (AI) and analytics. You also have access to Red Hat packaged open-source tools, including your favorite app runtimes, frameworks, databases, and more.
@@ -267,8 +262,6 @@ Both {{site.data.keyword.openshiftlong_notm}} and {{site.data.keyword.containerl
 |Secured routes encrypted with {{site.data.keyword.hscrypto}} | | Yes |
 {: caption="Characteristics of Kubernetes and {{site.data.keyword.redhat_openshift_notm}} clusters" caption-side="bottom"}
 {: #iks-os-table}
-
-
 
 ## Comparison between clusters that run in {{site.data.keyword.cloud_notm}} and standard OCP
 {: #compare_ocp}
@@ -366,15 +359,11 @@ What are an app developer's main tasks and technical skills?
 {{site.data.keyword.redhat_openshift_notm}} and {{site.data.keyword.openshiftlong_notm}} provide multiple options for how to [expose an app and keep an app private](/docs/containers?topic=containers-cs_network_planning), [add persistent storage](/docs/openshift?topic=openshift-storage-plan), [integrate other services](/docs/openshift?topic=openshift-ibm-3rd-party-integrations), and how you can [secure your workloads and protect sensitive data](/docs/openshift?topic=openshift-security#container). Before you move your app to a cluster in {{site.data.keyword.openshiftlong_notm}}, verify that you can run your app as a containerized app on the supported operating system and that {{site.data.keyword.redhat_openshift_notm}} and {{site.data.keyword.openshiftlong_notm}} provide the capabilities that your workload needs.
 
 
-
-
-
 ## Related resources
 {: #kubernetes-resources}
 
 Review how you can learn about Kubernetes concepts and the terminology.
 {: shortdesc}
-
 
 * Familiarize yourself with the product by completing the [Creating clusters tutorial](/docs/openshift?topic=openshift-openshift_tutorial).
 * Learn how Kubernetes and {{site.data.keyword.openshiftlong_notm}} work together by completing this [course](https://cognitiveclass.ai/courses/kubernetes-course){: external}.

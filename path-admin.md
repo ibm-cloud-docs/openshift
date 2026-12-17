@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, red hat, red hat openshift, admin
@@ -53,10 +53,8 @@ Looking for serverless? Try [{{site.data.keyword.codeengineshort}}](/docs/codeen
 Create a cluster with infrastructure, network, and availability setups that are customized to your use case and cloud environment.
 {: shortdesc}
 
-
 For virtualization workloads, consider [OpenShift Virtualization Service](/docs/openshift?topic=openshift-rovs-overview), which provides a pre-configured cluster with OpenShift Virtualization, storage, and networking automatically set up for running virtual machines.
 {: tip}
-
 
 1. **Firewall**: If you have corporate firewalls, make sure that you [open the required ports and IP addresses](/docs/openshift?topic=openshift-firewall#corporate) to work with {{site.data.keyword.openshiftlong_notm}}.
 2. **CLI and API**:
@@ -115,16 +113,9 @@ Use built-in security features to protect your cluster infrastructure and networ
 Set up logging and monitoring to help you troubleshoot issues and improve the health and performance of your Kubernetes clusters and apps.
 {: shortdesc}
 
-
-
-
 1. **Understand options**: [Choose solutions for app and cluster logging, audit logging, and monitoring](/docs/openshift?topic=openshift-health#oc_logmet_options) based on your needs.
 
 2. **{{site.data.keyword.logs_full_notm}} and {{site.data.keyword.mon_short}}**: To monitor cluster health, forward logs to [{{site.data.keyword.logs_full_notm}}](/docs/openshift?topic=openshift-health) and metrics to [{{site.data.keyword.mon_full_notm}}](/docs/openshift?topic=openshift-health-monitor).
-
-
-
-
 
 
 ## Add a registry and CI/CD

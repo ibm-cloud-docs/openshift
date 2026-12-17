@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-30"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, kubernetes, help, network, connectivity, ingress, must gather
@@ -45,8 +45,6 @@ Run the following commands to gather the required logs and details for debugging
     {: pre}
     
 
-
-
 1. List your routes.
     ```sh
     oc get route -n openshift-ingress
@@ -82,8 +80,6 @@ Run the following commands to gather the required logs and details for debugging
     oc describe svc router-default -n openshift-ingress
     ```
     {: pre}
-
-
 
 1. List your cluster subdomains.
     ```sh

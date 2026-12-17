@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-17"
 
 keywords: openshift, error messages, error codes, troubleshooting reference
 
@@ -244,7 +244,6 @@ The following error codes appear in the output of the `ibmcloud oc ingress statu
 | `kp.Error: ... msg='Unauthorized: The user does not have access to the specified resource'` | [Why does encryption fail with an invalid KMS endpoint?](/docs/openshift?topic=openshift-px-kms-endpoint) |
 {: caption="Portworx Storage error messages" caption-side="bottom"}
 
-
 ## {{site.data.keyword.openshiftlong_notm}} Data Foundation (ODF)
 {: #ts-errors-odf}
 
@@ -275,7 +274,6 @@ The following error codes appear in the output of the `ibmcloud oc ingress statu
 | Virtual machine performance is poor | [Why is virtual machine performance poor?](/docs/openshift?topic=openshift-ts-virt-vm-performance-is-poor) |
 | Live migration is slow | [Why is live migration slow?](/docs/openshift?topic=openshift-ts-virt-live-migration-is-slow) |
 {: caption="OpenShift Virtualization error messages (Red Hat OpenShift on IBM Cloud only)" caption-side="bottom"}
-
 
 ## Related links
 {: #ts-errors-related}

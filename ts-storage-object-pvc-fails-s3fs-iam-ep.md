@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -28,12 +28,8 @@ Troubleshoot persistent volume claims that fail with S3FS and IAM endpoint error
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf}
 
-
 This troubleshooting topic applies only to {{site.data.keyword.redhat_openshift_notm}} clusters that run version 3.11.
 {: note}
-
-
-
 
 When you create the PVC, the PVC remains in a pending state. After you run the `oc describe pvc <pvc_name>` command, you see one of the following error messages:
 {: tsSymptoms}
