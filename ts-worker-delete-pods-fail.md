@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-02"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -32,7 +32,6 @@ Troubleshoot worker node deletion failures and stuck pods.
 You deleted all worker nodes in your cluster so that zero worker nodes exist. Then, you added one or more worker nodes. When you run the following command, several pods for Kubernetes components are stuck in the `ContainerCreating` status, and the `calico-node` pods are stuck in the `CrashLoopBackOff` status.
 {: tsSymptoms}
 
-
 ```sh
 oc -n calico-system get pods
 ```
@@ -56,7 +55,6 @@ Delete the existing `calico-node` worker node entries so that new pods can be cr
 
 2. For the `calico-node` pods that are stuck in the `CrashLoopBackOff` status, note the `NODE` IP addresses.
 
-    
     ```sh
     oc -n calico-system get pods -o wide
     ```
@@ -86,7 +84,6 @@ Delete the existing `calico-node` worker node entries so that new pods can be cr
 
 5. Verify that the Kubernetes component pods, including the `calico-node` pods, are now running. It might take a few minutes for the `calico-node` pods to be scheduled and for new component pods to be created.
 
-    
     ```sh
     oc -n calico-system get pods
     ```

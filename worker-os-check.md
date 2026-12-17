@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, allowlist, operating system, rhel, ubuntu
@@ -85,7 +85,6 @@ Log in to your cluster to check your cluster version.
 
 
 To check the Kubernetes server version of a cluster, log in to the cluster and run the following command.
-
 
 
 

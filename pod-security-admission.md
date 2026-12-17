@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-08-25"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, deploy, openshift, pod security admission, pod security, security profiles
@@ -136,8 +136,6 @@ exemptions:
   namespaces: []
 ```
 {: codeblock}
-
-
 
 
 

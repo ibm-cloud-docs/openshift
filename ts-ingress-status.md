@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-27"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift
@@ -39,7 +39,6 @@ ibmcloud oc ingress status-report get -c CLUSTER_NAME_OR_ID
 The state of the Ingress components are reported in an **Ingress Status** and **Ingress Message**.
 
 Example output
-
 
 
 

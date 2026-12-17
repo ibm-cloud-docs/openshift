@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, kernel, performance
@@ -162,8 +162,6 @@ To revert your worker nodes `sysctl` parameters to the default values, follow th
 1. [Reboot all worker nodes in the cluster](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-reboot-cli). The worker nodes come back online with the default values applied.
 
 
-
-
 ## Optimizing network keepalive `sysctl` settings
 {: #keepalive-iks}
 
@@ -225,7 +223,6 @@ spec:
 {: pre}
       
 
-
 ## Changing the maximum transmission unit (MTU) for clusters using Calico
 {: #calico-mtu}
 
@@ -265,7 +262,6 @@ Before you begin
         oc debug node/<NODE_NAME>
         ```
         {: pre}
-        
         
 
 
@@ -355,7 +351,6 @@ Before you begin
     oc debug node/<NODE_NAME>
     ```
     {: pre}
-    
     
 
     ```sh

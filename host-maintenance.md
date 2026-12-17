@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-09-28"
+lastupdated: "2026-12-17"
 
 
 keywords: maintenance, host maintenance, notification, workers, offline
@@ -68,7 +68,6 @@ Follow the steps to reboot the worker before the maintenance period begins.
 1. Cordon the worker.
 
 
-
     ```sh
     oc adm cordon <worker_id>
     ```
@@ -77,7 +76,6 @@ Follow the steps to reboot the worker before the maintenance period begins.
 
 
 2. Drain the worker.
-
 
 
 
@@ -105,7 +103,6 @@ Follow the steps to reboot the worker before the maintenance period begins.
 4. Mark the worker as available to be scheduled.
 
 
-
     ```sh
     oc adm uncordon <worker_id>
     ```
@@ -125,7 +122,6 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 
 
 
-
     ```sh
     oc adm cordon <worker_id>
     ```
@@ -134,7 +130,6 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 
 
 2. Drain the worker. In some scenarios, such as Cloud Pak for Data, you might need to specify additional drain options.
-
 
 
 
@@ -163,7 +158,6 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 4. Mark the worker as available to be scheduled.
 
 
-
     ```sh
     oc adm uncordon <worker_id>
     ```
@@ -185,7 +179,6 @@ VPC bare metal workers support the `worker reload` command, which reloads the no
 
 
 
-
     ```sh
     oc adm cordon <worker_id>
     ```
@@ -194,7 +187,6 @@ VPC bare metal workers support the `worker reload` command, which reloads the no
 
 
 3. Drain the worker to evict existing workloads. In some scenarios, such as Cloud Pak for Data, you might need to specify additional drain options.
-
 
 
 

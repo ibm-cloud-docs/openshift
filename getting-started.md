@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-09-09"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes cluster, red hat openshift, openshift container platform, red hat, create openshift cluster, vpc cluster, classic cluster, clusters
@@ -110,7 +110,6 @@ After you create your cluster, deploy a sample app from the {{site.data.keyword.
     {: screen}
 
 1. To clean up the resources that you created, delete your deployment from the **Topology** pane.
-
 
 
 

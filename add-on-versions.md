@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2022, 2026
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-17"
 
 keywords: openshift, add-ons, cluster addon
 
@@ -16,8 +16,6 @@ subcollection: openshift
 
 Review the supported cluster add-ons. Each add-on version can be used on any cluster version included in the range of supported cluster versions.
 {: shortdesc}
-
-
 
 
 

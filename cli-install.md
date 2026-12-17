@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
 keywords: openshift, oc, installing oc, openshift cli, installing oc cli
@@ -59,7 +59,6 @@ ibmcloud plugin install ks
 {: step}
 
 You can use the `oc` CLI to deploy and manage resources in your {{site.data.keyword.openshiftlong_notm}} cluster.
-
 
 
 

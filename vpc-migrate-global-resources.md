@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 keywords: openshift, classic, vpc, migrate, global resources, IAM policies, add-ons, clusterMigrationStatus
 
@@ -39,8 +39,6 @@ The migration service runs the following sub-operations automatically after clus
 | **Add-on migration** | Migrates the `cluster-autoscaler`, `image-key-synchronizer`, and `static-route` add-ons to the VPC cluster. The `vpc-file-csi-driver` add-on is enabled by default on the VPC cluster. |
 | **Global resources migration** | Migrates the NodeLocal DNS Cache ConfigMap, the CoreDNS and DNS Operator configuration, the Kubernetes Metrics Server ConfigMap, the Ingress controller configuration, and MTU settings. |
 {: caption="Automatic migration sub-operations" caption-side="bottom"}
-
-
 
 
 **Ingress Controllers (OpenShift clusters only)**: The migration service migrates the Ingress Controllers that you created in the Classic cluster to the VPC cluster only if they use an {{site.data.keyword.cloud_notm}}-managed domain in the format `<cluster_name>-<globally_unique_account_HASH>-0000.<region>.containers.appdomain.cloud`. Ingress Controllers that use a custom domain are not migrated. After you switch your custom domains from the Classic cluster to the VPC cluster, you must create a custom Ingress Controller in the VPC cluster. For more information, see [Migrate custom domain Ingress Controllers](#vpc-migrate-global-custom-ingress).
