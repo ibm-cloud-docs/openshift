@@ -2094,6 +2094,7 @@ To clean up persistent data:
     oc get pv
     ```
     {: pre}
+
 1. List the physical storage instance that your PV pointed to and note the **`id`** of the physical storage instance. {: #sl_delete_storage}
 
     ```sh
