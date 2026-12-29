@@ -156,9 +156,6 @@ CLI version 1.0.904 is available.
 CLI version 1.0.901 is available.
 :   For more information, see the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-New! VPC bare metal worker node flavors are available for {{site.data.keyword.containerlong_notm}} version 1.35 with Ubuntu 24.
-:   New VPC bare metal worker node flavors are now available in select regions and provide high-performance bare metal infrastructure for demanding workloads. For more information, see [VPC flavors](/docs/openshift?topic=openshift-vpc-flavors).
-
 IBM Object CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver).
 
@@ -306,13 +303,6 @@ IBM Storage Operator cluster add-on patch updates.
 
 CLI version 1.0.864 is available.
 :   For more information, see the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-### 11 September 2026
-{: #openshift-sep1126}
-{: release-note}
-
-New! VPC bare metal worker node flavors are available for {{site.data.keyword.containerlong_notm}} version 1.36 with Ubuntu 24.
-:   New VPC bare metal worker node flavors are now available in select regions and provide high-performance bare metal infrastructure for demanding workloads. For more information, see [VPC flavors](/docs/openshift?topic=openshift-vpc-flavors).
 
 ### 2 September 2026
 {: #openshift-sep0226}
@@ -555,13 +545,6 @@ VPC Block CSI Driver cluster add-on patch updates.
 VPC File CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver).
 
-### 27 May 2026
-{: #openshift-may2726}
-{: release-note}
-
-Kubernetes version 1.32 is no longer supported.
-:   Kubernetes version 1.32 is unsupported as of 27 May 2026. Update your cluster to at least version 1.33 as soon as possible.
-
 ### 25 May 2026
 {: #openshift-may2526}
 {: release-note}
@@ -677,13 +660,6 @@ IBM Object CSI Driver cluster add-on patch updates.
 CLI version 1.0.762 is available
 :   For more information, see the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-### 22 April 2026
-{: #openshift-apr2226}
-{: release-note}
-
-Kubernetes version 1.31 is unsupported
-:   Kubernetes version 1.31 is unsupported as of 22 April 2026. Update your cluster to at least version 1.33 as soon as possible.
-
 ### 21 April 2026
 {: #openshift-apr2126}
 {: release-note}
@@ -779,9 +755,6 @@ Cluster autoscaler cluster add-on patch updates.
 ### 17 March 2026
 {: #openshift-mar1726}
 {: release-note}
-
-{{site.data.keyword.containerlong_notm}} version 1.32 is deprecated.
-:   Support for 1.32 ends on {{site.data.keyword.kubernetes_132_unsupported_date}}. Update your cluster to version 1.33 as soon as possible.
 
 {{site.data.keyword.cos_full_notm}} plug-in updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
@@ -920,35 +893,12 @@ Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_no
 ## November 2025
 {: #openshift-nov25}
 
-### 18 November 2025
-{: #openshift-nov1825}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
 ### 17 November 2025
 {: #openshift-nov1725}
 {: release-note}
 
 {{site.data.keyword.cos_full_notm}} add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-object-csi-driver).
-
-### 16 November 2025
-{: #openshift-nov1625}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} version 1.30 is unsupported.
-:   Update your cluster to at least version 1.33 as soon as possible.
-
-### 15 November 2025
-{: #openshift-nov1525}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-:   Version 1.33 change log
 
 ### 12 November 2025
 {: #openshift-nov1225}
@@ -980,16 +930,6 @@ VPC File CSI Driver cluster add-on patch updates.
 The strongSwan IPSec VPN Service is deprecated
 :    Support the strongSwan IPSec VPN Service ends on 20 December 2025. If you are using the strongSwan IPSec VPN Service in your Classic cluster you must switch to an alternative way to connect your classic cluster to a separate network. For more information, see [Setting up classic VPN connectivity](https://cloud.ibm.com/docs/openshift?topic=openshift-vpn).
 
-### 27 October 2025
-{: #openshift-oct2725}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} version 1.31 is deprecated.
-:   Support for 1.31 ends on {{site.data.keyword.kubernetes_131_unsupported_date}}. Update your cluster to version 1.33 as soon as possible.
-
-{{site.data.keyword.containerlong_notm}} version 1.30 is deprecated.
-:   Support for 1.30 ends on {{site.data.keyword.kubernetes_130_unsupported_date}}. Update your cluster to version 1.33 as soon as possible.
-
 ### 23 October 2025
 {: #openshift-oct2325}
 {: release-note}
@@ -1004,44 +944,12 @@ The Diagnostics and Debug Tool is deprecated and support ends on 20 December 202
 CLI version `1.0.727` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-### 21 October 2025
-{: #openshift-oct2125}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
 ### 13 October 2025
 {: #openshift-oct1325}
 {: release-note}
 
 New! General availability of the {{site.data.keyword.cos_full_notm}} cluster add-on
 :   For more information, see the [Installing the {{site.data.keyword.cos_full_notm}} cluster add-on](/docs/openshift?topic=openshift-storage-cos-install-addon).
-
-### 08 October 2025
-{: #openshift-oct0825}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
-### 07 October 2025
-{: #openshift-oct0725}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
-### 03 October 2025
-{: #openshift-oct0325}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-:   Version 1.33 change log
 
 ### 02 October 2025
 {: #openshift-oct0225}
@@ -1053,27 +961,12 @@ CLI version `1.0.724` is available.
 ## September 2025
 {: #openshift-sep25}
 
-### 30 September 2025
-{: #openshift-sep3025}
-{: release-note}
-
-Security Bulletin: {{site.data.keyword.containerlong_notm}} is affected by Kubernetes API server security vulnerabilities
-:   For more information, see the [Security Bulletin for CVE-2025-5187](https://www.ibm.com/support/pages/node/7245968){: external}.
-
 ### 25 September 2025
 {: #openshift-sep2525}
 {: release-note}
 
 CLI version `1.0.718` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-### 23 September 2025
-{: #openshift-sep2325}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
 
 ### 22 September 2025
 {: #openshift-sep2225}
@@ -1088,14 +981,6 @@ VPC File CSI Driver cluster add-on patch updates.
 IBM Storage Operator cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator).
 
-### 09 September 2025
-{: #openshift-sep0925}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
 ### 04 September 2025
 {: #openshift-sep0425}
 {: release-note}
@@ -1106,14 +991,6 @@ CLI version `1.0.717` is available.
 ## August 2025
 {: #openshift-aug25}
 
-### 26 August 2025
-{: #openshift-aug2625}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
 ### 22 August 2025
 {: #openshift-aug2225}
 {: release-note}
@@ -1123,10 +1000,6 @@ IBM Storage Operator cluster add-on patch updates.
 
 VPC File CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver).
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-:   Version 1.33 change log
 
 ### 20 August 2025
 {: #openshift-aug2025}
@@ -1139,19 +1012,8 @@ VPC File CSI Driver cluster add-on patch updates.
 {: #openshift-aug1425}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.33 change log
-
 CLI version `1.0.715` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-### 12 August 2025
-{: #openshift-aug1225}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} version 1.33 Kubernetes certification
-:   {{site.data.keyword.containerlong_notm}} version 1.33 is now Kubernetes certified.
 
 ### 08 August 2025
 {: #openshift-aug0825}
@@ -1173,31 +1035,6 @@ CLI version `1.0.714` is available.
 ## July 2025
 {: #openshift-jul25}
 
-### 31 July 2025
-{: #openshift-31july25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-
-New! {{site.data.keyword.containerlong_notm}} version 1.33.
-:   You can now create or update clusters to Kubernetes version 1.33. With Kubernetes 1.33, you get the latest stable enhancements from the Kubernetes community as well as enhancements to the {{site.data.keyword.cloud_notm}} product.
-
-{{site.data.keyword.containerlong_notm}} version 1.30 is deprecated.
-:   Support for 1.30 ends on {{site.data.keyword.kubernetes_130_unsupported_date}}. Update your cluster to version 1.33 as soon as possible.
-
-{{site.data.keyword.containerlong_notm}} version 1.29 is unsupported.
-:   Update your cluster to at least version 1.30 as soon as possible.
-
-### 30 July 2025
-{: #openshift-30july25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
 ### 25 July 2025
 {: #openshift-25july25}
 {: release-note}
@@ -1218,15 +1055,6 @@ VPC File CSI Driver cluster add-on patch updates.
 Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 :   For more information, see [Cluster autoscaler add-on change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
 
-### 15 July 2025
-{: #openshift-15july25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-
 ### 14 July 2025
 {: #openshift-14july25}
 {: release-note}
@@ -1238,22 +1066,8 @@ VPC Block CSI Driver cluster add-on patch updates.
 {: #openshift-01july25}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-
 ## June 2025
 {: #openshift-jun25}
-
-### 18 June 2025
-{: #openshift-june1825}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
 
 ### 16 June 2025
 {: #openshift-16june25}
@@ -1262,26 +1076,11 @@ VPC Block CSI Driver cluster add-on patch updates.
 CLI version `1.0.706` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-
 IBM Storage Operator cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator).
 
 VPC File CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver).
-
-### 04 June 2025
-{: #openshift-04jun25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 02 June 2025
 {: #openshift-02jun25}
@@ -1292,43 +1091,6 @@ VPC Block CSI Driver cluster add-on patch updates.
 
 ## May 2025
 {: #openshift-may25}
-
-### 30 May 2025
-{: #openshift-30may25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} version 1.28 is unsupported.
-:   Update your cluster to at least version 1.29 as soon as possible.
-
-### 28 May 2025
-{: #openshift-28may25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 20 May 2025
-{: #openshift-may2025}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 15 May 2025
-{: #openshift-may1525}
-{: release-note}
-
-New! Montreal multizone region
-:   You can now [create VPC clusters](/docs/openshift?topic=openshift-cluster-create-vpc-gen2) in [Montreal](/docs/openshift?topic=openshift-regions-and-zones).
-:   In this MZR, you can only create clusters at version 1.31 and later clusters and can only use Ubuntu 24 work nodes.
-:   Also note that in this MZR, only webhooks that access an in-cluster service work. Webhooks that directly access an external, out of cluster, URL are blocked.
-:   The default installation method for Portworx Enterprise and Portworx Backup is not yet supported for private-only clusters in the Montreal region. Contact Portworx Support if you need to install Portworx Enterprise or Portworx Backup in a private-only cluster in Montreal. For more information, see [Portworx Support](/docs/openshift?topic=openshift-storage_portworx_about#portworx-billing-support).
 
 ### 09 May 2025
 {: #openshift-09may25}
@@ -1341,24 +1103,8 @@ VPC Block CSI Driver cluster add-on patch updates.
 {: #openshift-07may25}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ## April 2025
 {: #openshift-apr25}
-
-### 30 April 2025
-{: #openshift-30april25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 24 April 2025
 {: #openshift-24april25}
@@ -1374,12 +1120,6 @@ VPC Block CSI Driver cluster add-on patch updates.
 Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 :   For more information, see [Cluster autoscaler add-on change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ### 08 April 2025
 {: #openshift-08april25}
 {: release-note}
@@ -1394,42 +1134,12 @@ Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_no
 ## March 2025
 {: #openshift-mar25}
 
-### 27 March 2025
-{: #openshift-27march25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 24 March 2025
-{: #openshift-24march25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ### 13 March 2025
 {: #openshift-13march25}
 {: release-note}
 
 CLI version `1.0.687` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-### 11 March 2025
-{: #openshift-11march25}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 10 March 2025
 {: #openshift-10mar25}
@@ -1455,26 +1165,12 @@ Migrating from the Observability plug-in to {{site.data.keyword.logs_full_notm}}
 ## February 2025
 {: #openshift-feb25}
 
-### 24 February 2025
-{: #openshift-feb2425}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-
 ### 19 February 2025
 {: #openshift-feb1925}
 {: release-note}
 
 {{site.data.keyword.filestorage_vpc_full_notm}} cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver).
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
 
 ### 17 February 2025
 {: #openshift-feb1725}
@@ -1485,15 +1181,6 @@ CLI version `1.0.679` is available.
 
 {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
 :   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver).
-
-### 12 February 2025
-{: #openshift-feb1225}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
 
 ### 11 February 2025
 {: #openshift-feb1125}
@@ -1520,22 +1207,6 @@ Static Route cluster add-on patch updates.
 ## January 2025
 {: #openshift-jan25}
 
-### 30 January 2025
-{: #openshift-jan3025}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-
-### 29 January 2025
-{: #openshift-jan2925}
-{: release-note}
-
-New! {{site.data.keyword.containerlong_notm}} version 1.32.
-:   You can now create or update clusters to Kubernetes version 1.32. With Kubernetes 1.32, you get the latest stable enhancements from the Kubernetes community as well as enhancements to the {{site.data.keyword.cloud_notm}} product.
-
 ### 24 January 2025
 {: #openshift-jan2425}
 {: release-note}
@@ -1543,48 +1214,12 @@ New! {{site.data.keyword.containerlong_notm}} version 1.32.
 {{site.data.keyword.cos_full_notm}} plug-in updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
 
-### 23 January 2025
-{: #openshift-jan2325}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 13 January 2025
-{: #openshift-jan1325}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ### 06 January 2025
 {: #openshift-jan0625}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ## December 2024
 {: #openshift-dec24}
-
-### 16 December 2024
-{: #openshift-dec1624}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 11 December 2024
 {: #openshift-dec1124}
@@ -1598,26 +1233,6 @@ New! {{site.data.keyword.containerlong_notm}} version 1.32.
 
 Storage Operator cluster add-on patch update.
 :  For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator).
-
-### 05 December 2024
-{: #openshift-dec0524}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 04 December 2024
-{: #openshift-dec0424}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 03 December 2024
 {: #openshift-dec0324}
@@ -1647,35 +1262,12 @@ Storage Operator cluster add-on patch update.
 CLI version `1.0.674` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-### 18 November 2024
-{: #openshift-nov1824}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ### 14 November 2024
 {: #openshift-nov1424}
 {: release-note}
 
-Secure by default networking can now be enabled on VPC clusters that were created before 1.30.
-:   Secure by default networking introduced new security group configurations and behaviors for new VPC clusters beginning with 1.30. Clusters created at versions 1.29 and earlier did not get the secure by default security group configurations when updating to 1.30. However, you can now update your cluster's security group configurations for clusters that were created at versions 1.29 and earlier. For more information, see [Enabling secure by default for clusters created at 1.29 and earlier](/docs/openshift?topic=openshift-vpc-sbd-enable-existing).
-
 CLI version `1.0.673` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-### 13 November 2024
-{: #openshift-nov1324}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 07 November 2024
 {: #openshift-nov0724}
@@ -1688,44 +1280,8 @@ New! A new tutorial is available for {{site.data.keyword.containerlong_notm}} th
 {: #openshift-nov0524}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ## October 2024
 {: #openshift-oct24}
-
-### 30 October 2024
-{: #openshift-oct3024}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 21 October 2024
-{: #openshift-oct2124}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 09 October 2024
-{: #openshift-oct0924}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
 
 ### 07 October 2024
 {: #openshift-oct0724}
@@ -1767,16 +1323,6 @@ New! The {{site.data.keyword.cos_full_notm}} cluster add-on is available in Beta
 {{site.data.keyword.cos_full_notm}} plug-in updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
 
-### 25 September 2024
-{: #openshift-sep2524}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
 ### 24 September 2024
 {: #openshift-sep2424}
 {: release-note}
@@ -1784,38 +1330,12 @@ New! The {{site.data.keyword.cos_full_notm}} cluster add-on is available in Beta
 {{site.data.keyword.cos_full_notm}} plug-in updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
 
-### 23 September 2024
-{: #openshift-23september24}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-
-:   Version 1.29 change log
-:   Version 1.28 change log
-
-### 20 September 2024
-{: #openshift-sep2024}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} version 1.31 Kubernetes certification
-:   {{site.data.keyword.containerlong_notm}} version 1.31 is now Kubernetes certified.
-
 ### 18 September 2024
 {: #openshift-sep1824}
 {: release-note}
 
 {{site.data.keyword.containerlong_notm}} CLI plug-in version `1.0.665` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-New! {{site.data.keyword.containerlong_notm}} version 1.31.
-:   You can now create or update clusters to Kubernetes version 1.31. With Kubernetes 1.31, you get the latest stable enhancements from the Kubernetes community as well as enhancements to the {{site.data.keyword.cloud_notm}} product.
-
-{{site.data.keyword.containerlong_notm}} version 1.28 is deprecated.
-:   Support for 1.28 ends on {{site.data.keyword.kubernetes_128_unsupported_date}}. Update your cluster to at least version 1.29 as soon as possible.
-
-{{site.data.keyword.containerlong_notm}} version 1.27 is unsupported.
-:   Update your cluster to at least version 1.28 as soon as possible.
 
 ### 16 September 2024
 {: #openshift-sep1624}
@@ -1831,13 +1351,6 @@ New! The {{site.data.keyword.cloud}} and Compliance Center Workload Protection i
 CLI version `1.0.657` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.30 change log
-:   Version 1.29 change log
-:   Version 1.28 change log
-:   Version 1.27 change log
-
 ## August 2024
 {: #openshift-aug24}
 
@@ -1848,17 +1361,6 @@ CLI version `1.0.657` is available.
 {{site.data.keyword.cos_full_notm}} plug-in updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
 
-### 28 August 2024
-{: #openshift-aug2824}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-:   Version 1.30 change log
-:   Version 1.29 change log
-:   Version 1.28 change log
-:   Version 1.27 change log
-
 ### 26 August 2024
 {: #openshift-aug2624}
 {: release-note}
@@ -1868,13 +1370,6 @@ CLI version `1.0.657` is available.
 
 Storage Operator cluster add-on patch update.
 :  For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator).
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   Version 1.30 change log
-:   Version 1.29 change log
-:   Version 1.28 change log
-:   Version 1.27 change log
 
 ### 23 August 2024
 {: #openshift-aug2324}
@@ -1901,26 +1396,8 @@ New audit events for cluster operations
 {: #openshift-july3124}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
-:   Version 1.30 change log
-:   Version 1.29 change log
-:   Version 1.28 change log
-:   Version 1.27 change log
-
 {{site.data.keyword.cos_full_notm}} plug-in updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
-
-### 29 July 2024
-{: #openshift-july2924}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.30
-:   1.29
-:   1.28
-:   1.27
 
 ### 17 July 2024
 {: #openshift-july1724}
@@ -1935,13 +1412,6 @@ New audit events for cluster operations
 ### 15 July 2024
 {: #openshift-july1524}
 {: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.30
-:   1.29
-:   1.28
-:   1.27
 
 {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver).
@@ -1975,13 +1445,6 @@ Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_no
 
 {{site.data.keyword.containerlong_notm}} CLI version `1.0.632` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.30
-:   1.29
-:   1.28
-:   1.27
 
 ### 3 July 2024
 {: #openshift-july324}
@@ -2023,17 +1486,6 @@ Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_no
 Cluster autoscaler add-on patch update for {{site.data.keyword.containerlong_notm}}.
 :   For more information, see [Cluster autoscaler add-on change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
 
-### 19 June 2024
-{: #openshift-june1924}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} master and worker node fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.30
-:   1.29
-:   1.28
-:   1.27
-
 ### 17 June 2024
 {: #openshift-june1724}
 {: release-note}
@@ -2048,66 +1500,12 @@ Cluster autoscaler add-on patch update for {{site.data.keyword.containerlong_not
 {{site.data.keyword.cos_full_notm}} plug-in version `2.2.26`.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
 
-### 4 June 2024
-{: #openshift-june0424}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.30
-:   1.29
-:   1.28
-:   1.27
-
 ### 3 June 2024
 {: #openshift-june0324}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} version 1.26 is no longer supported.
-:   Update your cluster to at least version 1.27 as soon as possible.
-
 ## May 2024
 {: #openshift-may24}
-
-### 29 May 2024
-{: #openshift-may2924}
-{: release-note}
-
-New! {{site.data.keyword.containerlong_notm}} version 1.30.
-:   You can now create or update clusters to Kubernetes version 1.30. With Kubernetes 1.30, you get the latest stable enhancements from the Kubernetes community as well as enhancements to the {{site.data.keyword.cloud_notm}} product.
-
-{{site.data.keyword.containerlong_notm}} version 1.30 Kubernetes certification
-:   {{site.data.keyword.containerlong_notm}} version 1.30 is now Kubernetes certified.
-
-Important networking changes for {{site.data.keyword.containerlong_notm}} VPC clusters created at version 1.30.
-:   For more information, see the 130 version information and [Understanding Secure by Default Cluster VPC Networking](/docs/openshift?topic=openshift-vpc-security-group-reference).
-
-Important changes to the default cluster provisioning behavior for new VPC clusters beginning with version 1.30.
-:   Beginning with version 1.30, there is a new option available at cluster creation time via the UI, CLI, API, and Terraform. This new option manages outbound traffic protection for the cluster. The default behavior is to have outbound traffic protection enabled, which means new version 1.30 VPC clusters won't have access the public internet by default. If your cluster needs access to the public internet, you must specifically include the option (from the UI, CLI, API, and Terraform) to disable outbound traffic protection. Note that you can also disable outbound traffic protection after your cluster is created. You can also selectively allow outbound traffic as needed after your cluster is created. If you provision clusters via automation, make sure to adjust your automation accordingly.
-:   For more information, see the 1.30 version information, [Understanding Secure by Default Cluster VPC Networking](/docs/openshift?topic=openshift-vpc-security-group-reference), and [Managing outbound traffic protection in VPC clusters](/docs/openshift?topic=openshift-sbd-allow-outbound).
-
-Managing outbound traffic protection in new version 1.30 VPC clusters.
-:   With the introduction of Secure by Default Cluster VPC networking in version 1.30 and later clusters, there are several scenarios where you might need to adjust the security group settings for your clusters to allow outbound traffic to certain resources. For more information, see [Managing outbound traffic protection in VPC clusters](/docs/openshift?topic=openshift-sbd-allow-outbound).
-
-{{site.data.keyword.containerlong_notm}} version 1.27 is deprecated.
-:   Support for 1.27 ends on {{site.data.keyword.kubernetes_127_unsupported_date}}. Update your cluster to at least version 1.28 as soon as possible.
-
-{{site.data.keyword.containerlong_notm}} master fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-
-### 23 May 2024
-{: #openshift-may2324}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
 
 ### 10 May 2024
 {: #openshift-may1024}
@@ -2118,17 +1516,6 @@ Managing outbound traffic protection in new version 1.30 VPC clusters.
 
 {{site.data.keyword.filestorage_vpc_full_notm}} add-on patch update.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver).
-
-### 07 May 2024
-{: #openshift-may0724}
-{: release-note}
-
-{{site.data.keyword.containerlong_notm}} worker node fix packs.
-:   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
 
 ### 05 May 2024
 {: #openshift-may0524}
@@ -2151,13 +1538,6 @@ Managing outbound traffic protection in new version 1.30 VPC clusters.
 {: #openshift-apr2424}
 {: release-note}
 
-{{site.data.keyword.containerlong_notm}} master and worker node fix packs.
-:   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
-
 {{site.data.keyword.cos_full_notm}} plug-in version `2.2.25`.
 :   For more information, see the [change log](/docs/openshift?topic=openshift-cl-object-storage-plug-in).
 
@@ -2171,17 +1551,6 @@ Managing outbound traffic protection in new version 1.30 VPC clusters.
 {{site.data.keyword.containerlong_notm}} CLI version `1.0.613` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
 
-### 09 April 2024
-{: #openshift-apr0924}
-{: release-note}
-
-Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-:    Worker node updates can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
-
 ### 03 April 2024
 {: #openshift-apr0324}
 {: release-note}
@@ -2194,42 +1563,6 @@ Version 1.0.9 of the cluster autoscaler add-on is deprecated with an end of supp
 
 ## March 2024
 {: #openshift-mar24}
-
-### 27 March 2024
-{: #openshift-mar2724}
-{: release-note}
-
-Master patch updates for {{site.data.keyword.containerlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
-
-### 25 March 2024
-{: #openshift-mar2524}
-{: release-note}
-
-Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-:    Worker node updates can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
-
-New! NVIDIA L40 GPU support. You can now create VPC clusters with worker nodes which have NVIDIA L40 GPUs.
-:   L40 GPU support is available in {{site.data.keyword.containerlong_notm}} clusters at version 1.28 or later with `gx3` worker nodes.
-:   When you provision a version 1.28 or later VPC cluster with `gx3` worker nodes, or add a `gx3` worker pool to an existing 1.28 or later VPC cluster, the GPU drivers are automatically installed and you can get started right away. For more information, see [Deploying an app on a GPU machine](/docs/openshift?topic=openshift-deploy_app#gpu_app).
-
-### 15 March 2024
-{: #openshift-mar1524}
-{: release-note}
-
-Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-:    Worker node updates can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
 
 ### 08 March 2024
 {: #openshift-mar0824}
@@ -2258,23 +1591,9 @@ CLI version `1.0.601` is available.
 {{site.data.keyword.containerlong_notm}} cluster autoscaler version 1.2.1 is available.
 :   Version 1.2.1 of the autoscaler adds support for cluster version 1.29. For more information, see [the change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
 
-Master patch updates for {{site.data.keyword.containerlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
-:   1.29
-:   1.28
-:   1.27
-:   1.26
-
 ### 27 February 2024
 {: #openshift-feb2724}
 {: release-note}
-
-Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-:    Worker node updates can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure.
-:    Review the following change logs for your cluster version.
-    - 1.29.2_1529
-    - 1.28.7_1547
-    - 1.27.11_1567
-    - 1.26.14_1576
 
 CLI version `1.0.597` is available.
 :   For more information, see [Updating the CLI](/docs/openshift?topic=openshift-cli-update) and the [CLI change log](/docs/openshift?topic=openshift-cs_cli_changelog).
@@ -2282,10 +1601,6 @@ CLI version `1.0.597` is available.
 ### 26 February 2024
 {: #openshift-feb2624}
 {: release-note}
-
-New! NVIDIA L4 GPU support. You can now create VPC clusters with worker nodes which have NVIDIA L4 GPUs.
-:   L4 GPU support is available in {{site.data.keyword.containerlong_notm}} clusters at version 1.28 or later with `gx3` worker nodes.
-:   When you provision a version 1.28 or later VPC cluster with `gx3` worker nodes, or add a `gx3` worker pool to an existing 1.28 or later VPC cluster, the GPU drivers are automatically installed and you can get started right away. For more information, see [Deploying an app on a GPU machine](/docs/openshift?topic=openshift-deploy_app#gpu_app).
 
 New worker node flavors are available with L4 GPUs.
 :   The following worker node flavors with L4 GPUs are now available. For more information, see [VPC flavors](/docs/openshift?topic=openshift-vpc-flavors).
@@ -2304,9 +1619,6 @@ New worker node flavors are available with L4 GPUs.
 {: #openshift-feb2124}
 {: release-note}
 
-Kubernetes version 1.29 certification
-:   Version 1.29 release is now certified.
-
 {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch updates `1.0.9_377` and `1.2.0_365`.
 :   For more information, see [the change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
 
@@ -2316,30 +1628,3 @@ Kubernetes version 1.29 certification
 
 {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch update `1.1.0_362`.
 :   For more information, see [the change log](/docs/openshift?topic=openshift-cl-add-ons-cluster-autoscaler).
-
-### 14 February 2024
-{: #openshift-feb1424}
-{: release-note}
-
-New! {{site.data.keyword.containerlong_notm}} version 1.29.
-:   You can create or update clusters to Kubernetes version 1.29. With Kubernetes 1.29, you get the latest stable enhancements from the Kubernetes community as well as enhancements to the {{site.data.keyword.cloud_notm}} product.
-
-Master fix pack `1.29.1_1524` and worker node fix pack `1.29.1_1525`.
-:   For more information, see the 1.29 change log.
-
-Starting with {{site.data.keyword.containerlong_notm}} version 1.29, Calico components run in the `calico-system` namespace and the Tigera operator components run in the `tigera-operator` namespace.
-:   For more information, see 1.29 version information and update actions.
-
-{{site.data.keyword.containerlong_notm}} version 1.26 is deprecated.
-:   Update your cluster to at least version 1.27 as soon as possible.
-
-### 13 February 2024
-{: #openshift-feb1324}
-{: release-note}
-
-Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-:    Worker node updates can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure.
-:    Review the following change logs for your cluster version.
-    - 1.28.6_1544
-    - 1.27.10_1563
-    - 1.26.13_1571

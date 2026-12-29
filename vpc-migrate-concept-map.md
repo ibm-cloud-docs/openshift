@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-29"
 
 keywords: openshift, classic, vpc, migrate, concept map, mapping, equivalent, comparison
 
@@ -116,5 +116,4 @@ In Classic infrastructure, data centers (such as `dal10`, `dal12`, and `dal13`) 
 | `ibmcloud oc worker-add` | `ibmcloud oc worker-pool resize` | Workers are added by resizing a worker pool on VPC. |
 | `ibmcloud oc vlan-spanning-get` | N/A | Not applicable on VPC; routing is implicit. |
 | `ibmcloud oc nlb-dns-create` | `ibmcloud oc nlb-dns create` | Command structure is the same; NLB IPs differ. |
-| `ibmcloud oc alb-autoupdate-enable` | `ibmcloud oc ingress alb autoupdate enable` | Ingress CLI commands use the `ingress` subgroup on VPC. |
 {: caption="Classic-to-VPC CLI command mapping" caption-side="bottom"}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-29"
 
 keywords: openshift, classic, vpc, migrate, migration, manual, single-zone
 
@@ -131,7 +131,7 @@ Perform the final data sync and complete the traffic switchover.
 2. Perform a final backup and restore cycle with your chosen backup method to capture any writes made after the initial data replication.
 3. Confirm that the VPC cluster is serving all traffic and that no traffic is reaching the Classic cluster.
 
-If cutover validation fails, roll back by pointing your external DNS back to the Classic cluster ALB addresses.
+If cutover validation fails, roll back by pointing your external DNS back to the Classic cluster.
 
 ## Step 10: Monitor and optimize
 {: #vpc-migrate-manual-monitor}

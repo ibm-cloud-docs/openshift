@@ -44,7 +44,7 @@ The migration tool automates the infrastructure and workload migration steps lis
 |---|---|
 | Global Network Policies (GNPs) | Manually re-create equivalent rules as VPC security groups. See [What network policies are migrated?](#vpc-migrate-overview-limitations-networking). |
 | Cluster-scoped customer resources | Export and apply custom `ClusterRole`, `ClusterRoleBinding`, `PriorityClass`, `CustomResourceDefinition`, and admission webhooks to the VPC cluster before migrating workloads. See [Migrate workloads](/docs/openshift?topic=openshift-vpc-migrate-workloads#vpc-migrate-workloads-cluster-scoped). |
-| `alb-oauth-proxy`, `istio`, `openshift-ai`, `hpcs-router`, `openshift-data-foundation` add-ons | Re-enable each add-on after migration. See [Which add-ons are migrated?](#vpc-migrate-overview-limitations-addons). |
+| `openshift-ai`, `hpcs-router`, `openshift-data-foundation` add-ons | Re-enable each add-on after migration. See [Which add-ons are migrated?](#vpc-migrate-overview-limitations-addons). |
 | Portworx and ODF storage | Install Portworx or ODF on the VPC cluster **before** you start workload migration. See [What happens to my storage?](#vpc-migrate-overview-limitations-storage). |
 | Classic VPN and Direct Link 1.0 connectivity | Set up VPC VPN or Direct Link 2.0 **before** you start workload migration. See [What do I need before I start?](#vpc-migrate-overview-prereqs). |
 | Ingress subdomain | Update Ingress resources, CI/CD pipelines, and app configuration to use the new VPC Ingress subdomain after cutover. |
@@ -214,7 +214,7 @@ BRS copies PVC data from Classic Block and File storage to new VPC volumes. Clas
 Cutting over traffic and deleting the Classic cluster are manual processes. The migration wizard does not do them for you.
 {: important}
 
-After all workloads run on the VPC cluster, you quiesce stateful writes, perform a final data sync, update your external DNS to point to the VPC cluster ALB addresses, and validate your applications. Keep the Classic cluster running for a stabilization period before you finish the wizard. When you click **Finish migration**, a checklist confirms that all cutover steps are complete. The wizard is complete after you confirm the checklist.
+After all workloads run on the VPC cluster, you quiesce stateful writes, perform a final data sync, update your external DNS to point to the VPC cluster, and validate your applications. Keep the Classic cluster running for a stabilization period before you finish the wizard. When you click **Finish migration**, a checklist confirms that all cutover steps are complete. The wizard is complete after you confirm the checklist.
 
 Deleting the Classic cluster is a separate step after the wizard. Deleting the Classic cluster removes all associated worker nodes, VLANs (if they are not shared), and load balancers, and it cannot be undone. See [Cut over and validate](/docs/openshift?topic=openshift-vpc-migrate-cutover) and [Deleting Classic clusters](/docs/openshift?topic=openshift-vpc-migrate-decommission).
 
@@ -224,7 +224,7 @@ Deleting the Classic cluster is a separate step after the wizard. Deleting the C
 
 Migration is non-disruptive. Your Classic cluster continues to run and serve traffic throughout. The only planned downtime is the final data sync during cutover, when stateful applications are temporarily quiesced to prevent data divergence. You control when that window occurs. The length of the window depends on your data volume.
 
-You cannot stop a workload migration after it starts. If you encounter issues, do not delete the Classic cluster. It remains fully operational and continues to serve traffic. If cutover validation fails, roll back by pointing your DNS back to the Classic cluster ALB addresses.
+You cannot stop a workload migration after it starts. If you encounter issues, do not delete the Classic cluster. It remains fully operational and continues to serve traffic. If cutover validation fails, roll back by pointing your DNS back to the Classic cluster.
 
 ## Does migration affect my pricing or license?
 {: #vpc-migrate-faq-pricing}

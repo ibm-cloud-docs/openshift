@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, upgrade, version, update cluster, update worker nodes, update cluster components, update cluster master, update checklist
@@ -38,7 +38,7 @@ Not sure which infrastructure type you have? In the {{site.data.keyword.cloud_no
     * [VPC worker nodes](/docs/openshift?topic=openshift-update-workers-vpc)
     * [Classic worker nodes](/docs/openshift?topic=openshift-update-workers-classic)
     * [Satellite worker nodes](/docs/satellite?topic=satellite-host-update-workers)
-5. [Update cluster components and managed add-ons](/docs/openshift?topic=openshift-update-components), such as Fluentd and Ingress ALBs if you manage them manually.
+5. [Update cluster components and managed add-ons](/docs/openshift?topic=openshift-update-components), such as Fluentd if you manage it manually.
 
 Some versions require add-on updates at a different point in the sequence. Always check the version information page for your target version for _Update before master_ and _Update after master_ actions.
 
