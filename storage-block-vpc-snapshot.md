@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-03-31"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, block storage for vpc, snapshot, restore snapshot, create snapshot
@@ -35,7 +35,7 @@ By default, the {{site.data.keyword.block_storage_is_short}} cluster add-on crea
 Create an example Persistent Volume Claim (PVC) and deploy a pod that references that claim. 
 {: shortdesc}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Verify that the add-on state is `normal` and the status is `Ready`.
     

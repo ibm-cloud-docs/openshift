@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, satellite, distributed cloud, on-prem, hybrid, images,
@@ -83,7 +83,7 @@ Create a bucket to use when you set up your image registry. Your bucket must be 
         
 In the CLI, create a secret with the service credentials you created and saved.
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 2. Create the secret.
     ```sh
     oc create secret generic image-registry-private-configuration-user --from-literal=REGISTRY_STORAGE_S3_ACCESSKEY=<access_key_id> --from-literal=REGISTRY_STORAGE_S3_SECRETKEY=<secret_access_key> --namespace openshift-image-registry

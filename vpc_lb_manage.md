@@ -1,7 +1,7 @@
 ---
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-29"
 
 
 keywords: load balancer, vpc, vpc load balancer, lb, persistent, nlb, alb, vpc cluster, manage load balancer, move load balancer
@@ -113,7 +113,7 @@ Want to avoid the complexity of specifying additional TCP ports for health check
 After you have created a VPC NLB, you cannot reconfigure the listening subnet it was created with. If you want to change the listening subnet of an existing VPC NLB, you must delete, update, and reapply the corresponding Kubernetes `LoadBalancer` service.
 {: shortdesc}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. List your Kubernetes services and find the name of the `LoadBalancer` service you want to change.
 

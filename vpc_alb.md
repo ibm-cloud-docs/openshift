@@ -1,7 +1,7 @@
 ---
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-09-09"
+lastupdated: "2026-12-29"
 
 keywords: alb, application load balancer, vpc alb, dns, public lb, private lb
 
@@ -17,7 +17,7 @@ subcollection: openshift
 Expose your app to the public or to the private network by setting up a Kubernetes `LoadBalancer` service in your cluster. When you expose your app, an Application Load Balancer for VPC (VPC ALB) that routes requests to your app is automatically created for you in your VPC outside of your cluster. Then, you can optionally [register the VPC ALB with a DNS record and TLS certificate](#vpc_lb_dns). VPC ALBs support the TCP protocol only. 
 {: shortdesc}
 
-Do not confuse the Application Load Balancer for VPC with {{site.data.keyword.openshiftlong_notm}} Ingress applications load balancers. Application Load Balancers for VPC (VPC ALBs) run outside your cluster in your VPC and are configured by Kubernetes `LoadBalancer` services that you create. [Ingress applications load balancers (ALBs)](/docs/containers?topic=containers-comm-ingress-annotations) are Ingress controllers that run on worker nodes in your cluster.
+Do not confuse the Application Load Balancer for VPC with the {{site.data.keyword.openshiftlong_notm}} [Ingress controller](/docs/openshift?topic=openshift-ingress-about-roks4). Application Load Balancers for VPC (VPC ALBs) run outside your cluster in your VPC and are configured by Kubernetes `LoadBalancer` services that you create. The Ingress controller runs on worker nodes in your cluster.
 {: note}
 
 ## Setting up a public or private VPC ALB

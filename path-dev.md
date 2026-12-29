@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, red hat, red hat openshift, dev
@@ -146,7 +146,7 @@ Publicly expose an app in your cluster to the internet or privately expose an ap
 
     - Routes: [Create a route to expose your app on a subdomain.](/docs/openshift?topic=openshift-openshift_routes)
 
-Need help? Check out [Troubleshooting Ingress](/docs/containers?topic=containers-ingress-debug) and [Troubleshooting load balancers](/docs/openshift?topic=openshift-cs_loadbalancer_fails).
+Need help? Check out [Troubleshooting Ingress](/docs/openshift?topic=openshift-ingress-debug-roks4) and [Troubleshooting load balancers](/docs/openshift?topic=openshift-cs_loadbalancer_fails).
 {: tip}
 
 ## Add app storage
@@ -167,7 +167,7 @@ Enhance app capabilities by integrating various external services and catalog se
 
 1. **Review supported integrations**:
 
-    - [All supported integrations](/docs/containers?topic=containers-supported_integrations#supported_integrations)
+    - [All supported integrations](/docs/openshift?topic=openshift-ibm-3rd-party-integrations)
 
     - [{{site.data.keyword.openshiftlong_notm}} partners](/docs/openshift?topic=openshift-ibm-3rd-party-integrations)
 

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-18"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, help, network, connectivity, openshift
@@ -98,7 +98,7 @@ Retrieve the IAM key or IBM Cloud infrastructure API key that is stored in the `
 
 
 1. If you want to change the credentials, update the API key that is used.
-    1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+    1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
     1. To update the IAM API key, use the `ibmcloud oc api-key reset` [command](/docs/openshift?topic=openshift-kubernetes-service-cli#api-key-reset-cli). To update the IBM Cloud infrastructure key, use the `ibmcloud oc credential set` [command](/docs/openshift?topic=openshift-kubernetes-service-cli#credential-set-classic-cli).
     1. Wait about 10 - 15 minutes for the `storage-secret-store` Kubernetes secret to update, then verify that the key is updated.
         ```sh

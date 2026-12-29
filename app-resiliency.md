@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-23"
+lastupdated: "2026-12-29"
 
 keywords: openshift, resiliency, high availability, control plane, patch, master refresh, replica set, pod disruption budget, probes
 
@@ -21,7 +21,7 @@ Learn how {{site.data.keyword.openshiftlong_notm}} handles control plane mainten
 ## Overview of cluster architecture and responsibilities
 {: #app-resiliency-overview}
 
-{{site.data.keyword.openshiftlong_notm}} is a managed Kubernetes service. In every cluster, architecture is divided into two planes with [distinct ownership responsibilities](/docs/openshift?topic=openshift-responsibilities_{{site.data.keyword.containershort}}):
+{{site.data.keyword.openshiftlong_notm}} is a managed Kubernetes service. In every cluster, architecture is divided into two planes with [distinct ownership responsibilities](/docs/openshift?topic=openshift-responsibilities_iks):
 
 Control plane
 :   Managed by {{site.data.keyword.IBM_notm}}. Includes the Kubernetes API server, etcd, controller manager, and scheduler.

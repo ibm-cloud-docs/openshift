@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, openshift data foundation, openshift container storage, ocs, worker update
@@ -45,7 +45,7 @@ Skipping versions during an upgrade, such as from 4.8 to 4.12 is not supported.
 {: important}
 
 
-[Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+[Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 Before updating your worker nodes, make sure to back up your app data. Also, plan to complete the following steps for one worker node at a time. Repeat the steps for each worker node that you want to update.
 {: important}

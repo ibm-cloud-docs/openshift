@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-01-27"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, migration, block storage for vpc, snapshots
@@ -94,7 +94,7 @@ In Account 2, from the [IAM Users page](https://cloud.ibm.com/iam/users){: exter
 
 If you don't already have an app to migrate, you can deploy the following example app.
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Verify that the add-on state is `normal` and the status is `Ready`.
     

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, worker nodes, state
@@ -98,7 +98,7 @@ The master is not operational. IBM is automatically notified and takes action to
 
 All worker nodes in a cluster are up and running. You can access the cluster and deploy apps to the cluster. This state is considered healthy and does not require an action from you.
 
-Although the worker nodes might be normal, other infrastructure resources, such as [networking](/docs/containers?topic=containers-coredns_lameduck) and [storage](/docs/openshift?topic=openshift-debug_storage_file), might still need attention. If you just created the cluster, some parts of the cluster that are used by other services such as Ingress secrets or registry image pull secrets, might still be in process.
+Although the worker nodes might be normal, other infrastructure resources, such as networking and [storage](/docs/openshift?topic=openshift-debug_storage_file), might still need attention. If you just created the cluster, some parts of the cluster that are used by other services such as Ingress secrets or registry image pull secrets, might still be in process.
 {: note}
 
 
@@ -141,7 +141,7 @@ The master might not be accessible, which means some actions such as resizing a 
 ## Unsupported
 {: #cluster-state-unsupported}
 
-The [Kubernetes version](/docs/containers?topic=containers-cs_versions#cs_versions) that the cluster runs is no longer supported. Your cluster's health is no longer actively monitored or reported. Additionally, you can't add or reload worker nodes. To continue receiving important security updates and support, you must update your cluster. Review the [version update preparation actions](/docs/containers?topic=containers-cs_versions#prep-up), then [update your cluster](/docs/openshift?topic=openshift-update#update) to a supported Kubernetes version.
+The [Kubernetes version](/docs/openshift?topic=openshift-openshift_versions) that the cluster runs is no longer supported. Your cluster's health is no longer actively monitored or reported. Additionally, you can't add or reload worker nodes. To continue receiving important security updates and support, you must update your cluster. Review the [version update preparation actions](/docs/openshift?topic=openshift-update-prepare), then [update your cluster](/docs/openshift?topic=openshift-update#update) to a supported Kubernetes version.
 
 ## Warning
 {: #cluster-state-warning}

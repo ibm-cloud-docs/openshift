@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-27"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, app access
@@ -47,7 +47,7 @@ The following diagram shows how communication is directed from the internet to a
 
 4. The request is forwarded to the private IP address of the pod where the app is deployed. If multiple app instances are deployed in the cluster, the NodePort service routes the requests between the app pods.
 
-The public IP address of the worker node is not permanent. When a worker node is removed or re-created, a new public IP address is assigned to the worker node. You can use the NodePort service for testing the public access for your app or when public access is needed for a short amount of time only. When you require a stable public IP address and more availability for your service, expose your app by using a [network load balancer (NLB) service](/docs/openshift?topic=openshift-loadbalancer) or [Ingress](/docs/containers?topic=containers-managed-ingress-about).
+The public IP address of the worker node is not permanent. When a worker node is removed or re-created, a new public IP address is assigned to the worker node. You can use the NodePort service for testing the public access for your app or when public access is needed for a short amount of time only. When you require a stable public IP address and more availability for your service, expose your app by using a [network load balancer (NLB) service](/docs/openshift?topic=openshift-loadbalancer) or [Ingress](/docs/openshift?topic=openshift-ingress-about-roks4).
 {: note}
 
 
@@ -57,7 +57,7 @@ The public IP address of the worker node is not permanent. When a worker node is
 Expose your app as a Kubernetes NodePort service.
 {: shortdesc}
 
-Because worker nodes in VPC clusters don't have a public IP address, you can access an app through a NodePort only if you are connected to your private VPC network, such as through a VPN connection. To access an app from the internet, you must use a [VPC load balancer](/docs/openshift?topic=openshift-vpclb-about) or [Ingress](/docs/containers?topic=containers-managed-ingress-about) service instead.
+Because worker nodes in VPC clusters don't have a public IP address, you can access an app through a NodePort only if you are connected to your private VPC network, such as through a VPN connection. To access an app from the internet, you must use a [VPC load balancer](/docs/openshift?topic=openshift-vpclb-about) or [Ingress](/docs/openshift?topic=openshift-ingress-about-roks4) service instead.
 {: note}
 
 If you don't already have an app ready, you can use a Kubernetes example app called [Guestbook](https://github.com/kubernetes/examples/blob/master/web/guestbook/all-in-one/guestbook-all-in-one.yaml){: external}.
@@ -96,7 +96,7 @@ To use a NodePort,
     
     | Component | Description |
     | ----- | -------- |
-    | `name` | Replace `<my-nodeport-service>` with a name for your NodePort service. Learn more about [securing your personal information](/docs/containers?topic=containers-security#pi) when you work with Kubernetes resources. |
+    | `name` | Replace `<my-nodeport-service>` with a name for your NodePort service. Learn more about [securing your personal information](/docs/openshift?topic=openshift-security#pi) when you work with Kubernetes resources. |
     | `labels` | Replace `<my-label-key>` and `<my-label-value>` with the label that you want to use for your service. |
     | `selector` | Replace `<my-selector-key>` and `<my-selector-value>` with the key/value pair that you used in the `spec.template.metadata.labels` section of your deployment YAML. To associate the service with the deployment, the selector must match the deployment labels. |
     | `port` | Replace `<8081>` with the port that your service listens on. |

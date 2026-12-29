@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 keywords: kubernetes, kubernetes environment, moving to kubernetes, moving to containers, clusters, cluster sizing, openshift, {{site.data.keyword.openshiftlong_notm}}
 
@@ -38,7 +38,7 @@ The number of clusters that you create depends on your workload, company policie
     * Achieve higher performance for users in different geographical areas.
     * Simplify user access to control access within a cluster by configuring access on the cluster-instance level instead of customizing and managing multiple RBAC policies at the namespace level.
     * Keep the number of worker nodes lower. Network bandwidth on scaling virtual machines is around 1000 Mbps. If you need hundreds of worker nodes in a cluster, you can split the configuration up into multiple clusters with fewer nodes, or order bare metal nodes.
-    * Allow for a larger number of [services integrations](/docs/containers?topic=containers-supported_integrations#supported_integrations), such as more than 5,000 service.
+    * Allow for a larger number of [services integrations](/docs/openshift?topic=openshift-ibm-3rd-party-integrations), such as more than 5,000 service.
     * Provide higher availability to an app. Similar to using 3 zones in multizone clusters, you can provide more availability to your app by setting up three clusters across zones.
     * Reduce costs by purchasing smaller machines to handle your workload.
 
@@ -78,7 +78,7 @@ A multi-region cluster requires several cloud resources, and depending on your a
 
 To protect your app from a master failure, you can create multiple clusters in different zones within a region, and connect them with a global load balancer. This option is useful if you must provision a cluster in Classic data center with only one zone, but you still want the benefits of multizone availability. 
 
-To connect multiple clusters with a global load balancer, the clusters must be set up with public network connectivity and your apps must be exposed through [Ingress](/docs/containers?topic=containers-managed-ingress-about), [routes](/docs/openshift?topic=openshift-openshift_routes), or with a [Kubernetes load balancer service](/docs/openshift?topic=openshift-cs_network_planning).
+To connect multiple clusters with a global load balancer, the clusters must be set up with public network connectivity and your apps must be exposed through [Ingress](/docs/openshift?topic=openshift-ingress-about-roks4), [routes](/docs/openshift?topic=openshift-openshift_routes), or with a [Kubernetes load balancer service](/docs/openshift?topic=openshift-cs_network_planning).
 
 To balance your workload across multiple clusters, you must [set up a global load balancer](/docs/cis?topic=cis-configure-glb) through [{{site.data.keyword.cis_short}}](/docs/cis?topic=cis-getting-started) and add the public IP addresses of your router services or load balancer services to your domain. By adding these IP addresses, you can route incoming traffic between your clusters. 
 
@@ -280,7 +280,7 @@ Make sure that [your `oc` CLI](/docs/openshift?topic=openshift-cli-install) clie
 ### Regularly rotate your CA certificates
 {: #bp-ca}
 
-Regular rotation of certificate authority (CA) certificates is recommended for security purposes. The steps for CA rotation include reloading or replacing worker nodes, so consider rotating CA certificates whenever you update your worker nodes. For more information, see [Rotating CA certificates in your cluster](/docs/containers?topic=containers-cert-rotate).
+Regular rotation of certificate authority (CA) certificates is recommended for security purposes. The steps for CA rotation include reloading or replacing worker nodes, so consider rotating CA certificates whenever you update your worker nodes. For more information, see [Rotating CA certificates in your cluster](/docs/openshift?topic=openshift-cert-rotate).
 
 ### Document your environment architecture
 {: #bp-3}

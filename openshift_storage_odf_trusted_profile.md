@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, openshift data foundation, openshift container storage, trusted profile
@@ -31,7 +31,7 @@ You can use trusted profiles for ODF to limit the access that running pods in yo
 ## Enabling the OpenShift Data Foundation add-on
 {: #odf-addon-enable-trusted}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Enable the add-on in your cluster. Review the [Parameter Reference](/docs/openshift?topic=openshift-openshift_storage_parameters).
 
@@ -112,7 +112,7 @@ You can use trusted profiles for ODF to limit the access that running pods in yo
     ```
     {: codeblock}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Create the secret in your cluster.
     

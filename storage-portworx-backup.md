@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: portworx, kubernetes, openshift
@@ -122,7 +122,7 @@ For public classic clusters
 1. Log in to the Portworx Backup console. If you are the first user to access the console, you must log in with the username `admin` and the password `admin`. You are redirected to a registration page to set a unique username and password. Subsequent users must register a new account to access the console.
 
 
-For private classic clusters, [expose the **px-backup-ui** service on your private cluster to access the Portworx Backup console](/docs/containers?topic=containers-managed-ingress-setup).
+For private classic clusters, [expose the **px-backup-ui** service on your private cluster to access the Portworx Backup console](/docs/openshift?topic=openshift-ingress-domains).
 {: note}
 
 ## Adding a backup location to your Portworx Backup service
@@ -166,7 +166,7 @@ Add the {{site.data.keyword.openshiftlong_notm}} cluster that you want to back u
 
 Before you begin:
 - [Log in to the Portworx Backup console](#px-backup-ui).
-- [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+- [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 The `kubeconfig` in clusters with Portworx Backup expires after 24 hours. To prevent your cluster's `kubeconfig` file from expiring, set the context with your cluster using the `--admin` option.
 
