@@ -45,6 +45,7 @@ Add-on Image Key Synchronizer version `1.0.0` is available.
 Add-on OpenShift AI add-on updates are available.
 :   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
 
+
 ### 22 December 2026
 {: #openshift-dec2226}
 {: release-note}

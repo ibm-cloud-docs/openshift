@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2026
-lastupdated: "2026-12-28"
+lastupdated: "2026-12-29"
 
 keywords: openshift, kubernetes, satellite, graphql, api, reference
 

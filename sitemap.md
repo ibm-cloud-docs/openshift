@@ -9605,6 +9605,8 @@ subcollection: openshift
 
 * [Version 418](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-418)
 
+    * [28 December 2026, Version 418 - 418.1.9_392676763](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41819_392676763)
+
     * [14 December 2026, Version 418 - 418.1.8_389339069](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41818_389339069)
 
     * [10 November 2026, Version 418 - 418.1.7_383999661](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41817_383999661)
@@ -9626,6 +9628,8 @@ subcollection: openshift
     * [11 November 2025, Version 418 - v418.0.0_295927267](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-v41800_295927267)
 
 * [Version 417](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-417)
+
+    * [28 December 2026, Version 417 - 417.1.9_392676778](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41719_392676778)
 
     * [14 December 2026, Version 417 - 417.1.8_389289933](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai#cl-add-ons-openshift-ai-41718_389289933)
 
