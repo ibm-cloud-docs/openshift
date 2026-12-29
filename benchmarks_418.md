@@ -1,8 +1,8 @@
 ---
 
 copyright: 
-  years: 2025, 2025
-lastupdated: "2025-10-14"
+  years: 2025, 2026
+lastupdated: "2026-12-29"
 
 keywords: openshift, benchmarks, 4.18, openshift benchmarks, openshift 4.18
 
@@ -193,7 +193,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: #4-worker-node-security-configuration-rhcos-418}
 
 ### 4.1 Worker node configuration files
-{: #41-worker-node-configuration-files-418}
+{: #41-worker-node-configuration-files-418-rhcos}
 
 | Section | Recommendation | Scored? | Level | Result | Responsibility |
 | --- | --- | --- | --- | --- | --- |
@@ -210,7 +210,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: caption="Section 4.1 Worker node configuration files benchmark results" caption-side="bottom"}
 
 ### 4.2 Kubelet
-{: #42-kubelet-418}
+{: #42-kubelet-418-rhcos}
 
 | Section | Recommendation | Scored? | Level | Result | Responsibility |
 | --- | --- | --- | --- | --- | --- |

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, OpenShift Data Foundation
@@ -762,7 +762,7 @@ Review the version history for OpenShift Data Foundation.
 
 
 ### 14 April 2025, Version 4.16.0 - 4.16.10
-{: #cl-add-ons-openshift-data-foundation-41610}
+{: #cl-add-ons-openshift-data-foundation-41610-2}
 
 - Resolves the following CVEs: [CVE-2025-24528](https://nvd.nist.gov/vuln/detail/cve-2025-24528){: external}, [CVE-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535){: external}, and [CVE-2020-11023](https://nvd.nist.gov/vuln/detail/cve-2020-11023){: external}.
 

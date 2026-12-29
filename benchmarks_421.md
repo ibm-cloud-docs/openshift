@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2026, 2026
-lastupdated: "2026-06-30"
+lastupdated: "2026-12-29"
 
 keywords: openshift, benchmarks, 4.21, openshift benchmarks, openshift 4.21
 
@@ -199,7 +199,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: #4-worker-node-security-configuration-rhcos-421}
 
 ### 4.1 Worker node configuration files
-{: #41-worker-node-configuration-files-421}
+{: #41-worker-node-configuration-files-421-rhcos}
 
 | Section | Recommendation. | Scored? | Level | Result | Responsibility |
 | ------ | --------------------------------------------------------------------------------------------------------------- | ----------------- | ----- | ------ | -------------- |
@@ -216,7 +216,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: caption="Section 4.1 Worker node configuration files benchmark results" caption-side="bottom"}
 
 ### 4.2 Kubelet
-{: #42-kubelet-421}
+{: #42-kubelet-421-rhcos}
 
 | Section | Recommendation. | Scored? | Level | Result                                     | Responsibility |
 | ------ | ------------------------------------------------------------------------------------------------- | ----------------- | ----- | ------------------------------------------ | -------------- |
@@ -237,7 +237,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: caption="Section 4.2 Kubelet benchmark results" caption-side="bottom"}
 
 ### 4.3 Kube-proxy
-{: #43-kube-proxy-421}
+{: #43-kube-proxy-421-rhcos}
 
 | Section| Recommendation. | Scored? | Level | Result | Responsibility |
 | ----- | ---------------------------------------------------------------- | ----------------- | ----- | ------ | -------------- |
