@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-29"
 
 keywords: object storage, openshift, cos, FlexVolume, CSI, migrate, migration, cos-flex-to-csi, flex-to-csi, csi driver, object storage migration
 
@@ -67,7 +67,7 @@ Before you install and run the migration tool, confirm that your environment mee
 - At least one worker node in your cluster runs Ubuntu or Red Hat CoreOS (RHCOS).
 - The {{site.data.keyword.cos_full_notm}} CSI driver add-on is installed in your cluster. To install it, see [Installing the {{site.data.keyword.cos_full_notm}} cluster add-on](/docs/openshift?topic=openshift-storage-cos-install-addon).
 - Your `KUBECONFIG` environment variable is set and you have `kubectl` (or `oc`) access to your cluster.
-- The `cos-flex-to-csi` tool is run from a Linux (amd64 or arm64) or macOS (amd64 or arm64) machine with outbound internet access to GitHub. If your environment does not have internet access, use the `--no-upgrade` flag on the `migrate` command to skip the automatic self-upgrade check during migration.
+- The `cos-flex-to-csi` tool is run from a Linux (amd64 or arm64) or macOS (amd64 or arm64) machine. Outbound internet access to GitHub is required to install the tool and to check for newer versions. If your environment does not have internet access, disable the version check by setting `--check-version=false` or the `COS_FLEX_TO_CSI_VERSION_CHECK=false` environment variable.
 - The identity used to run the tool has the [required RBAC permissions](#cos-flex-to-csi-permissions).
 
 ## Required permissions
@@ -103,42 +103,10 @@ The tool is available for the following platforms. Archive names follow the patt
 | macOS arm64 | `cos-flex-to-csi-v<version>-darwin-arm64.tar.gz` |
 {: caption="Supported platforms and archive file names" caption-side="bottom"}
 
-The install script in the following steps detects your operating system and architecture automatically.
-
-1. Save the following script to a file named `install-cos-flex-to-csi.sh`.
+1. Run the following command in your terminal. The script automatically detects your operating system and architecture, downloads the latest release from GitHub, and extracts the `cos-flex-to-csi` binary into your current working directory.
 
     ```sh
-    #!/bin/bash
-    HOST_UNAME="$(uname -s)"
-    case "$HOST_UNAME" in
-      Linux)  HOST_OS="linux"  ;;
-      Darwin) HOST_OS="darwin" ;;
-      *)      echo "Unsupported OS: $HOST_UNAME"; exit 1 ;;
-    esac
-
-    HOST_MACHINE="$(uname -m)"
-    case "$HOST_MACHINE" in
-      x86_64)          HOST_ARCH="amd64" ;;
-      arm64|aarch64)   HOST_ARCH="arm64" ;;
-      *)               echo "Unsupported architecture: $HOST_MACHINE"; exit 1 ;;
-    esac
-
-    GITHUB_REPO="IBM/ibmcloud-object-storage-plugin"
-    COS_FLEX_TO_CSI_ARCHIVE="$(curl -fsSL \
-      "https://api.github.com/repos/${GITHUB_REPO}/releases/latest" \
-      | grep -o "cos-flex-to-csi-v[^\"[:space:]]*-${HOST_OS}-${HOST_ARCH}\.tar\.gz" \
-      | grep -v '\.sha256$' \
-      | head -n 1)"
-
-    curl -fL -O "https://github.com/${GITHUB_REPO}/releases/latest/download/${COS_FLEX_TO_CSI_ARCHIVE}"
-    tar -xzf "$COS_FLEX_TO_CSI_ARCHIVE"
-    ```
-    {: codeblock}
-
-1. Make the script executable and run it to download and extract the latest release.
-
-    ```sh
-    chmod +x install-cos-flex-to-csi.sh && ./install-cos-flex-to-csi.sh
+    curl -fsSL https://raw.githubusercontent.com/IBM/ibmcloud-object-storage-plugin/master/scripts/install-cos-flex-to-csi.sh | sh
     ```
     {: pre}
 
@@ -171,6 +139,8 @@ Before migrating, scan your cluster to identify all FlexVolume-based PVCs and th
         ./cos-flex-to-csi discover --all-namespaces
         ```
         {: pre}
+
+    A version check runs after `discover` completes. For more information, see [Version check and self-upgrade](#cos-flex-to-csi-upgrade).
 
 1. Review the discovery output table.
 
@@ -241,6 +211,8 @@ Before applying changes to your cluster, use the `--dry-run` flag to preview exa
     ```
     {: pre}
 
+    A version check also runs after the dry run completes. For more information, see [Version check and self-upgrade](#cos-flex-to-csi-upgrade).
+
 1. Review the output to verify that the generated resource names match your expectations before running the live migration. Pay particular attention to the naming convention described in [Understanding migrated resource names](#cos-flex-to-csi-naming).
 
 ## Migrating your PVCs
@@ -248,7 +220,7 @@ Before applying changes to your cluster, use the `--dry-run` flag to preview exa
 
 After reviewing the dry-run output, run the `migrate` command for each PVC you want to migrate. The tool creates a new CSI secret and PVC alongside the existing FlexVolume resources without removing the originals.
 
-At the start of every `migrate` run, the tool automatically checks the GitHub Releases API for a newer release and upgrades itself if one is available. If your environment does not have internet access to GitHub, include the `--no-upgrade` flag on the `migrate` command. For more information, see [Self-upgrade](#cos-flex-to-csi-upgrade).
+After the `migrate` command completes, the tool checks the GitHub Releases API for a newer release and prompts you to update. To skip the check, such as in an air-gapped environment, include `--check-version=false`. For more information, see [Version check and self-upgrade](#cos-flex-to-csi-upgrade).
 {: note}
 
 1. Run the `migrate` command to create the CSI resources.
@@ -260,10 +232,10 @@ At the start of every `migrate` run, the tool automatically checks the GitHub Re
         ```
         {: pre}
 
-    - Migrate a PVC in an air-gapped environment, skipping the self-upgrade check.
+    - Migrate a PVC in an air-gapped environment, skipping the version check.
 
         ```sh
-        ./cos-flex-to-csi migrate -n production --pvc my-pvc --no-upgrade
+        ./cos-flex-to-csi migrate -n production --pvc my-pvc --check-version=false
         ```
         {: pre}
 
@@ -352,27 +324,33 @@ Secret names are unique per migrated PVC, and PVC names are unique per original 
 ## CLI reference
 {: #cos-flex-to-csi-cli-reference}
 
-The following table lists the top-level flag of the `cos-flex-to-csi` tool.
+The following table lists the top-level flag, the `discover` and `migrate` flags, and the environment variable of the `cos-flex-to-csi` tool that relate to the version check and self-upgrade.
 
 | Command or flag | Description |
 |---|---|
-| `./cos-flex-to-csi --upgrade` | Upgrades the migration tool binary to the latest release from GitHub without running a migration. This command is independent of the automatic upgrade check that runs with `migrate`. |
-{: caption="cos-flex-to-csi top-level flags" caption-side="bottom"}
+| `./cos-flex-to-csi --upgrade` | Upgrades the migration tool binary to the latest release from GitHub. This command is independent of the version check that runs after `discover` and `migrate`. |
+| `--check-version` (`discover`, `migrate`) | Checks GitHub for a newer release after the command completes. Default: `true`. Use `--check-version=false` to disable. |
+| `--force-update` (`discover`, `migrate`) | Updates the tool without prompting if a newer release is found. Default: `false`. |
+| `COS_FLEX_TO_CSI_VERSION_CHECK=false` | Environment variable that disables the version check. |
+{: caption="cos-flex-to-csi commands, flags, and environment variable" caption-side="bottom"}
 
-## Self-upgrade
+## Version check and self-upgrade
 {: #cos-flex-to-csi-upgrade}
 
-The tool can upgrade itself to the latest release. The self-upgrade mechanism downloads the new binary from GitHub over HTTPS and automatically verifies its integrity against the SHA-256 checksum archive (`*.sha256`) that is distributed alongside each release. You do not need to verify the checksum manually.
+The tool can upgrade itself to the latest release. By default, the tool only checks for a newer release after `discover` or `migrate` completes, and it upgrades only if you confirm or use `--force-update`. The self-upgrade mechanism downloads the new binary from GitHub over HTTPS and automatically verifies its integrity against the SHA-256 checksum archive (`*.sha256`) that is distributed alongside each release. You do not need to verify the checksum manually.
 
-The behavior depends on how you run the tool.
+After `discover` or `migrate` (including `migrate --dry-run`) completes and displays its results, the tool checks the GitHub Releases API for a newer release. Because the check runs last, it does not delay or interrupt discovery or migration.
 
 | Invocation | Upgrade behavior | How to skip |
 |---|---|---|
-| `./cos-flex-to-csi migrate ...` | Checks the GitHub Releases API for a newer binary at the start of every run and upgrades if one is available. | Include the `--no-upgrade` flag on the `migrate` command. |
+| `./cos-flex-to-csi discover ...` or `migrate ...` | If a newer release is found, shows the new version and changelog link, and prompts `Do you want to update? [y/N]`. Enter `y` or `yes` to download, verify the checksum, and install the update. Any other input exits without updating. | `--check-version=false`, or set `COS_FLEX_TO_CSI_VERSION_CHECK=false`. |
+| `./cos-flex-to-csi discover ... --force-update` or `migrate ... --force-update` | If a newer release is found, updates automatically without prompting. | `--check-version=false` |
 | `./cos-flex-to-csi --upgrade` | Explicitly fetches and installs the latest release from GitHub. | Not applicable. Upgrading is the primary action of this command. |
-{: caption="Self-upgrade behavior" caption-side="bottom"}
+{: caption="Version check and self-upgrade behavior" caption-side="bottom"}
 
-The `--no-upgrade` flag applies only to the `migrate` command. It has no effect on `./cos-flex-to-csi --upgrade`. In air-gapped environments, use `--no-upgrade` with `migrate`, and manually download a specific verified release when you need to upgrade.
+The version check is enabled by default. The command-line flag takes precedence over the environment variable, which takes precedence over the default. For example, if you set `COS_FLEX_TO_CSI_VERSION_CHECK=false`, passing `--check-version` on the command line still runs the check. `--check-version=false` also takes precedence over `--force-update`.
+
+If the tool cannot reach GitHub, for example in an air-gapped environment or when the GitHub API rate limit is reached, it skips the check without displaying an error. Your command results are not affected. The flags and the environment variable do not apply to `./cos-flex-to-csi --upgrade`.
 
 ## Troubleshooting
 {: #cos-flex-to-csi-troubleshooting}
@@ -463,7 +441,7 @@ The following scenarios are not supported in the current version of the migratio
 - **Classic infrastructure clusters** are not supported. The {{site.data.keyword.cos_full_notm}} CSI driver add-on is available only on VPC Gen 2 clusters, so migration is not possible on Classic clusters. The FlexVolume driver continues to be supported on Classic clusters.
 - **Cleanup of original FlexVolume resources** is not automated. You must manually remove the original PVCs and secrets after verifying the migration and updating your workloads. Because an original secret can be in a different namespace than the PVC and can be used by other PVCs, check that no other PVC still uses a secret before you delete it.
 - **Unsupported node operating systems:** At least one worker node in the cluster must run Ubuntu or Red Hat CoreOS (RHCOS). Clusters with only RHEL nodes are not supported.
-- **Air-gapped environments:** The automatic self-upgrade feature requires outbound internet access to GitHub. Use the `--no-upgrade` flag on the `migrate` command to skip the upgrade check in air-gapped environments. Do not run `./cos-flex-to-csi --upgrade` in air-gapped environments. Instead, manually download a specific verified release.
+- **Air-gapped environments:** The version check and self-upgrade require outbound internet access to GitHub. In air-gapped environments, disable the check with `--check-version=false` or `COS_FLEX_TO_CSI_VERSION_CHECK=false`. Do not run `./cos-flex-to-csi --upgrade` in air-gapped environments. Instead, manually download a specific verified release.
 - **Backing PVs with `ibm.io/auto-delete-bucket: true`:** Migration is blocked for any FlexVolume PVC whose backing PV has the `ibm.io/auto-delete-bucket: true` annotation. You must manually patch the annotation to `false` on the PV before you can migrate. For more information, see [Resolving blocked PVCs](#cos-flex-to-csi-auto-delete-bucket).
 
 If your cluster configuration is not listed as supported, do not proceed with migration until support is confirmed in a future release.

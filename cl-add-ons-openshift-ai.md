@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, OpenShift AI
@@ -209,10 +209,18 @@ Review the version history for OpenShift AI.
 {: #cl-add-ons-openshift-ai-418}
 
 
-### 14 December 2026, Version 418 - 418.1.8_389339069
-{: #cl-add-ons-openshift-ai-41818_389339069}
+### 28 December 2026, Version 418 - 418.1.9_392676763
+{: #cl-add-ons-openshift-ai-41819_392676763}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-150494](https://nvd.nist.gov/vuln/detail/cve-2026-150494){: external}, [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/cve-2026-146838){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, and [CVE-2026-97044](https://nvd.nist.gov/vuln/detail/cve-2026-97044){: external}.
+- Updates Go to version `1.27.4`.
+- This build fixes the OLMv0 role aggregation privilege escalation critical vulnerability. 
+
+
+### 14 December 2026, Version 418 - 418.1.8_389339069
+{: #cl-add-ons-openshift-ai-41818_389339069}
 
 - Resolves the following CVEs: [CVE-2025-23267](https://nvd.nist.gov/vuln/detail/cve-2025-23267){: external}, [CVE-2025-23266](https://nvd.nist.gov/vuln/detail/cve-2025-23266){: external}, [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
 - Updates Go to version `1.27.4`.
@@ -291,10 +299,18 @@ Review the version history for OpenShift AI.
 {: #cl-add-ons-openshift-ai-417}
 
 
-### 14 December 2026, Version 417 - 417.1.8_389289933
-{: #cl-add-ons-openshift-ai-41718_389289933}
+### 28 December 2026, Version 417 - 417.1.9_392676778
+{: #cl-add-ons-openshift-ai-41719_392676778}
 
 [Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-150494](https://nvd.nist.gov/vuln/detail/cve-2026-150494){: external}, [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/cve-2026-146838){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, and [CVE-2026-97044](https://nvd.nist.gov/vuln/detail/cve-2026-97044){: external}.
+- Updates Go to version `1.27.4`.
+- This build fixes the OLMv0 role aggregation privilege escalation critical vulnerability. 
+
+
+### 14 December 2026, Version 417 - 417.1.8_389289933
+{: #cl-add-ons-openshift-ai-41718_389289933}
 
 - Resolves the following CVEs: [CVE-2025-23267](https://nvd.nist.gov/vuln/detail/cve-2025-23267){: external}, [CVE-2025-23266](https://nvd.nist.gov/vuln/detail/cve-2025-23266){: external}, [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
 - Updates Go to version `1.27.4`.

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, ACM
@@ -41,6 +41,14 @@ Review the version history for ACM.
 
 ## Version 2.17.0
 {: #cl-add-ons-acm-2.17.0}
+
+
+### 22 December 2026, Version 2.17.0 - 2.17.11
+{: #cl-add-ons-acm-21711}
+
+- Resolves the following CVEs: [CVE-2026-33818](https://nvd.nist.gov/vuln/detail/cve-2026-33818){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78660](https://nvd.nist.gov/vuln/detail/cve-2026-78660){: external}, [CVE-2026-78667](https://nvd.nist.gov/vuln/detail/cve-2026-78667){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-56851](https://nvd.nist.gov/vuln/detail/cve-2026-56851){: external}, [CVE-2026-84445](https://nvd.nist.gov/vuln/detail/cve-2026-84445){: external}, and [CVE-2026-116591](https://nvd.nist.gov/vuln/detail/cve-2026-116591){: external}.
+- Updates Go to version `1.27.5`.
+- VA fixes. Bumped Go to 1.27.5 and builder image to golang-1.27-builder v9.9.16. Bumped golang.org/x/net to v0.65.0, golang.org/x/crypto to v0.61.0 and golang.org/x/text to v0.45.0 (along with golang.org/x/sys, term, mod and tools). 
 
 
 ### 01 December 2026, Version 2.17.0 - 2.17.10
@@ -123,6 +131,14 @@ Review the version history for ACM.
 
 ## Version 2.16.0
 {: #cl-add-ons-acm-2.16.0}
+
+
+### 22 December 2026, Version 2.16.0 - 2.16.22
+{: #cl-add-ons-acm-21622}
+
+- Resolves the following CVEs: [CVE-2026-33818](https://nvd.nist.gov/vuln/detail/cve-2026-33818){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78660](https://nvd.nist.gov/vuln/detail/cve-2026-78660){: external}, [CVE-2026-78667](https://nvd.nist.gov/vuln/detail/cve-2026-78667){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-56851](https://nvd.nist.gov/vuln/detail/cve-2026-56851){: external}, [CVE-2026-84445](https://nvd.nist.gov/vuln/detail/cve-2026-84445){: external}, and [CVE-2026-116591](https://nvd.nist.gov/vuln/detail/cve-2026-116591){: external}.
+- Updates Go to version `1.27.5`.
+- VA fixes. Bumped Go to 1.27.5 and builder image to golang-1.27-builder v9.9.16. Bumped golang.org/x/net to v0.65.0, golang.org/x/crypto to v0.61.0 and golang.org/x/text to v0.45.0 (along with golang.org/x/sys, term, mod and tools). 
 
 
 ### 01 December 2026, Version 2.16.0 - 2.16.21

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, Cluster autoscaler
@@ -45,6 +45,8 @@ ibmcloud oc cluster addon versions
 | `1.2.4` | `>=4.15.0 <4.22.0` |
 | `1.1.0` | `>=4.6.0 <4.13.0` |
 {: caption="Supported Cluster autoscaler add-on versions" caption-side="bottom"}
+
+
 
 Review the version history for Cluster autoscaler.
 {: shortdesc}

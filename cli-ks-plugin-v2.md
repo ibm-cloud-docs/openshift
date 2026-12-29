@@ -2,9 +2,9 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-29"
 
-keywords: containers, openshift, cli reference, kubernetes cli, {{site.data.keyword.openshiftlong_notm}}
+keywords: openshift, openshift, cli reference, kubernetes cli, {{site.data.keyword.openshiftlong_notm}}
 
 subcollection: openshift
 
@@ -5986,7 +5986,7 @@ ibmcloud ks ingress domain create --cluster CLUSTER [--crn CRN] [--domain DOMAIN
 :    The Ingress domain. To see existing domains, run `ibmcloud ks ingress domain ls`.
 
 `--domain-provider`
-:    The DNS provider. The default DNS provider is our internal one. For supported providers see our documentation: https://ibm.biz/containers-ingress-domains
+:    The DNS provider. The default DNS provider is our internal one. For supported providers see our documentation: https://ibm.biz/openshift-ingress-domains
 
 `--domain-zone`
 :    The ZoneID for CIS.

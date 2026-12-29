@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, VPC Block CSI Driver
@@ -45,12 +45,22 @@ ibmcloud oc cluster addon versions
 | `5.1` | `>=4.9.0 <4.23.0` |
 {: caption="Supported VPC Block CSI Driver add-on versions" caption-side="bottom"}
 
+
+
 Review the version history for VPC Block CSI Driver.
 {: shortdesc}
 
 
 ## Version 5.2
 {: #cl-add-ons-vpc-block-csi-driver-5.2}
+
+
+### 21 December 2026, Version 5.2 - v5.2.66_389482961
+{: #cl-add-ons-vpc-block-csi-driver-v5266_389482961}
+
+- Resolves the following CVEs: [CVE-2026-124851](https://nvd.nist.gov/vuln/detail/cve-2026-124851){: external}, [CVE-2026-77696](https://nvd.nist.gov/vuln/detail/cve-2026-77696){: external}, [CVE-2026-102010](https://nvd.nist.gov/vuln/detail/cve-2026-102010){: external}, [CVE-2026-75806](https://nvd.nist.gov/vuln/detail/cve-2026-75806){: external}, [CVE-2026-114690](https://nvd.nist.gov/vuln/detail/cve-2026-114690){: external}, [CVE-2026-34743](https://nvd.nist.gov/vuln/detail/cve-2026-34743){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-75804](https://nvd.nist.gov/vuln/detail/cve-2026-75804){: external}, [CVE-2026-54875](https://nvd.nist.gov/vuln/detail/cve-2026-54875){: external}, [CVE-2026-124709](https://nvd.nist.gov/vuln/detail/cve-2026-124709){: external}, [CVE-2026-54873](https://nvd.nist.gov/vuln/detail/cve-2026-54873){: external}, [CVE-2026-53613](https://nvd.nist.gov/vuln/detail/cve-2026-53613){: external}, [CVE-2026-107494](https://nvd.nist.gov/vuln/detail/cve-2026-107494){: external}, [CVE-2026-84784](https://nvd.nist.gov/vuln/detail/cve-2026-84784){: external}, [CVE-2026-53615](https://nvd.nist.gov/vuln/detail/cve-2026-53615){: external}, [CVE-2026-108472](https://nvd.nist.gov/vuln/detail/cve-2026-108472){: external}, [CVE-2026-75805](https://nvd.nist.gov/vuln/detail/cve-2026-75805){: external}, [CVE-2026-72897](https://nvd.nist.gov/vuln/detail/cve-2026-72897){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-114691](https://nvd.nist.gov/vuln/detail/cve-2026-114691){: external}, [CVE-2026-95619](https://nvd.nist.gov/vuln/detail/cve-2026-95619){: external}, [CVE-2026-42772](https://nvd.nist.gov/vuln/detail/cve-2026-42772){: external}, [CVE-2026-35191](https://nvd.nist.gov/vuln/detail/cve-2026-35191){: external}, [CVE-2026-115456](https://nvd.nist.gov/vuln/detail/cve-2026-115456){: external}, [CVE-2026-35189](https://nvd.nist.gov/vuln/detail/cve-2026-35189){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-114406](https://nvd.nist.gov/vuln/detail/cve-2026-114406){: external}, [CVE-2026-13595](https://nvd.nist.gov/vuln/detail/cve-2026-13595){: external}, [CVE-2026-54872](https://nvd.nist.gov/vuln/detail/cve-2026-54872){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-84445](https://nvd.nist.gov/vuln/detail/cve-2026-84445){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, and [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}.
+- `armada-storage-secret v1.3.76`
+- `ibm-csi-init-container v1.0.43`
 
 
 ### 23 October 2026, Version 5.2 - v5.2.65_379715753
@@ -296,6 +306,14 @@ Review the version history for VPC Block CSI Driver.
 
 ## Version 5.1
 {: #cl-add-ons-vpc-block-csi-driver-5.1}
+
+
+### 21 December 2026, Version 5.1 - v5.1.66_389509907
+{: #cl-add-ons-vpc-block-csi-driver-v5166_389509907}
+
+- Resolves the following CVEs: [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-115456](https://nvd.nist.gov/vuln/detail/cve-2026-115456){: external}, [CVE-2026-42772](https://nvd.nist.gov/vuln/detail/cve-2026-42772){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-77696](https://nvd.nist.gov/vuln/detail/cve-2026-77696){: external}, [CVE-2026-34743](https://nvd.nist.gov/vuln/detail/cve-2026-34743){: external}, [CVE-2026-75806](https://nvd.nist.gov/vuln/detail/cve-2026-75806){: external}, [CVE-2026-35189](https://nvd.nist.gov/vuln/detail/cve-2026-35189){: external}, [CVE-2026-114690](https://nvd.nist.gov/vuln/detail/cve-2026-114690){: external}, [CVE-2026-84784](https://nvd.nist.gov/vuln/detail/cve-2026-84784){: external}, [CVE-2026-53613](https://nvd.nist.gov/vuln/detail/cve-2026-53613){: external}, [CVE-2026-54875](https://nvd.nist.gov/vuln/detail/cve-2026-54875){: external}, [CVE-2026-35191](https://nvd.nist.gov/vuln/detail/cve-2026-35191){: external}, [CVE-2026-102010](https://nvd.nist.gov/vuln/detail/cve-2026-102010){: external}, [CVE-2026-114406](https://nvd.nist.gov/vuln/detail/cve-2026-114406){: external}, [CVE-2026-114691](https://nvd.nist.gov/vuln/detail/cve-2026-114691){: external}, [CVE-2026-72897](https://nvd.nist.gov/vuln/detail/cve-2026-72897){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-75804](https://nvd.nist.gov/vuln/detail/cve-2026-75804){: external}, [CVE-2026-124851](https://nvd.nist.gov/vuln/detail/cve-2026-124851){: external}, [CVE-2026-54872](https://nvd.nist.gov/vuln/detail/cve-2026-54872){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-75805](https://nvd.nist.gov/vuln/detail/cve-2026-75805){: external}, [CVE-2026-53615](https://nvd.nist.gov/vuln/detail/cve-2026-53615){: external}, [CVE-2026-13595](https://nvd.nist.gov/vuln/detail/cve-2026-13595){: external}, [CVE-2026-108472](https://nvd.nist.gov/vuln/detail/cve-2026-108472){: external}, [CVE-2026-54873](https://nvd.nist.gov/vuln/detail/cve-2026-54873){: external}, [CVE-2026-95619](https://nvd.nist.gov/vuln/detail/cve-2026-95619){: external}, [CVE-2026-111943](https://nvd.nist.gov/vuln/detail/cve-2026-111943){: external}, [CVE-2026-84445](https://nvd.nist.gov/vuln/detail/cve-2026-84445){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, and [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}.
+- `armada-storage-secret v1.3.76`
+- `ibm-csi-init-container v1.0.43`
 
 
 ### 23 October 2026, Version 5.1 - v5.1.65_379715791
