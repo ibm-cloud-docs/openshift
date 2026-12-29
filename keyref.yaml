@@ -1,80 +1,4 @@
 keyword:
-  kubernetes_122_deprecated: 'True'
-  kubernetes_122_release_date: 29 September 2021
-  kubernetes_122_unsupported_certainty: tentative
-  kubernetes_122_unsupported_date: 18 January 2023
-  kubernetes_123_deprecated: 'True'
-  kubernetes_123_release_date: 09 February 2022
-  kubernetes_123_unsupported_certainty: tentative
-  kubernetes_123_unsupported_date: 08 May 2023
-  kubernetes_124_deprecated: 'True'
-  kubernetes_124_release_date: 09 June 2022
-  kubernetes_124_unsupported_certainty: tentative
-  kubernetes_124_unsupported_date: 14 December 2023
-  kubernetes_125_deprecated: 'True'
-  kubernetes_125_release_date: 06 October 2022
-  kubernetes_125_unsupported_certainty: tentative
-  kubernetes_125_unsupported_date: 31 January 2024
-  kubernetes_126_deprecated: 'True'
-  kubernetes_126_release_date: 01 February 2023
-  kubernetes_126_unsupported_certainty: tentative
-  kubernetes_126_unsupported_date: 31 May 2024
-  kubernetes_127_deprecated: 'True'
-  kubernetes_127_release_date: 24 May 2023
-  kubernetes_127_unsupported_certainty: tentative
-  kubernetes_127_unsupported_date: 18 September 2024
-  kubernetes_128_deprecated: 'True'
-  kubernetes_128_release_date: 20 September 2023
-  kubernetes_128_unsupported_certainty: tentative
-  kubernetes_128_unsupported_date: 31 May 2025
-  kubernetes_129_deprecated: 'True'
-  kubernetes_129_release_date: 14 February 2024
-  kubernetes_129_unsupported_certainty: tentative
-  kubernetes_129_unsupported_date: 31 July 2025
-  kubernetes_130_deprecated: 'True'
-  kubernetes_130_release_date: 29 May 2024
-  kubernetes_130_unsupported_certainty: tentative
-  kubernetes_130_unsupported_date: 16 November 2025
-  kubernetes_131_deprecated: 'True'
-  kubernetes_131_release_date: 18 September 2024
-  kubernetes_131_unsupported_certainty: tentative
-  kubernetes_131_unsupported_date: 22 April 2026
-  kubernetes_132_deprecated: 'True'
-  kubernetes_132_release_date: 29 January 2025
-  kubernetes_132_unsupported_certainty: tentative
-  kubernetes_132_unsupported_date: 27 May 2026
-  kubernetes_133_deprecated: 'True'
-  kubernetes_133_release_date: 31 July 2025
-  kubernetes_133_unsupported_certainty: tentative
-  kubernetes_133_unsupported_date: 14 October 2026
-  kubernetes_134_deprecated: 'True'
-  kubernetes_134_release_date: 20 November 2025
-  kubernetes_134_unsupported_certainty: tentative
-  kubernetes_134_unsupported_date: 20 January 2027
-  kubernetes_135_deprecated: 'False'
-  kubernetes_135_release_date: 05 March 2026
-  kubernetes_135_unsupported_certainty: tentative
-  kubernetes_135_unsupported_date: 28 April 2027
-  kubernetes_136_deprecated: 'False'
-  kubernetes_136_release_date: 26 June 2026
-  kubernetes_136_unsupported_certainty: tentative
-  kubernetes_136_unsupported_date: 01 August 2027
-  kubernetes_137_deprecated: 'False'
-  kubernetes_137_release_date: 03 November 2026
-  kubernetes_137_unsupported_certainty: tentative
-  kubernetes_137_unsupported_date: 26 October 2027
-  kubernetes_default_deprecated: 'False'
-  kubernetes_default_docs: /docs/openshift?topic=openshift-changelog_136
-  kubernetes_default_release_date: 26 June 2026
-  kubernetes_default_unsupported_certainty: tentative
-  kubernetes_default_unsupported_date: 01 August 2027
-  kubernetes_default_version: '1.36'
-  kubernetes_latest_deprecated: 'False'
-  kubernetes_latest_docs: /docs/openshift?topic=openshift-changelog_137
-  kubernetes_latest_release_date: 03 November 2026
-  kubernetes_latest_unsupported_certainty: tentative
-  kubernetes_latest_unsupported_date: 26 October 2027
-  kubernetes_latest_version: '1.37'
   openshift_418_RHEL_9_unsupported_date: ''
   openshift_418_deprecated: ''
   openshift_418_kube_version: ''
@@ -116,11 +40,11 @@ keyword:
   openshift_default_unsupported_certainty: tentative
   openshift_default_unsupported_date: ''
   openshift_default_version: '4.21'
-  openshift_latest_deprecated: ''
+  openshift_latest_deprecated: null
   openshift_latest_docs: /docs/openshift?topic=openshift-openshift_changelog_422
-  openshift_latest_release_date: ''
+  openshift_latest_release_date: null
   openshift_latest_unsupported_certainty: tentative
-  openshift_latest_unsupported_date: ''
+  openshift_latest_unsupported_date: null
   openshift_latest_version: '4.22'
   satellite_418_RHEL_9_unsupported_date: ''
   satellite_418_deprecated: ''
@@ -164,9 +88,9 @@ keyword:
   satellite_default_unsupported_certainty: tentative
   satellite_default_unsupported_date: ''
   satellite_default_version: '4.21'
-  satellite_latest_deprecated: ''
+  satellite_latest_deprecated: null
   satellite_latest_docs: /docs/openshift?topic=openshift-openshift_changelog_422
-  satellite_latest_release_date: ''
+  satellite_latest_release_date: null
   satellite_latest_unsupported_certainty: tentative
-  satellite_latest_unsupported_date: ''
+  satellite_latest_unsupported_date: null
   satellite_latest_version: '4.22'

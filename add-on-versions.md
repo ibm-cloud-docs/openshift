@@ -95,9 +95,3 @@ VPC Block CSI Driver `5.2`
 
 VPC File CSI Driver `2.0`
 :   Supported OpenShift versions: `>=4.14.0 <4.23.0` | Supported OpenShift Virtualization Service range: `>=4.20.0 <4.23.0`
-
-csutil `1.0.0`
-:   Supported OpenShift versions: `>=4.6.0 <4.23.0` | Supported OpenShift Virtualization Service range: `>=4.20.0 <4.23.0`
-
-csutil-experimental `1.0.0`
-:   Supported OpenShift versions: `>=4.6.0 <4.23.0` | Supported OpenShift Virtualization Service range: `>=4.20.0 <4.23.0`
