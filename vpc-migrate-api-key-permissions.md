@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-29"
 
 keywords: openshift, classic, vpc, migrate, replatform, api key, IAM, permissions, access policies, prerequisites
 
@@ -121,7 +121,7 @@ The API key owner must have the following access for all migration operations.
 
 | Service | `--service-name` | Required role | Used for |
 |---------|------------------|---------------|----------|
-| {{site.data.keyword.openshiftlong_notm}} | `containers-kubernetes` | **Administrator** platform role and **Manager** service role (`cluster-admin`) on both Classic and VPC clusters | Cluster, worker pool, ALB, add-on, kubeconfig, and KMS operations. Applying RBAC and workloads. Copying cluster IAM policies. |
+| {{site.data.keyword.openshiftlong_notm}} | `containers-kubernetes` | **Administrator** platform role and **Manager** service role (`cluster-admin`) on both Classic and VPC clusters | Cluster, worker pool, add-on, kubeconfig, and KMS operations. Applying RBAC and workloads. Copying cluster IAM policies. |
 | Classic infrastructure | Not applicable (Classic infrastructure permissions) | Permissions to read VLAN subnets and cluster details | Reading Classic subnets by VLAN for Classic clusters. |
 | {{site.data.keyword.vpc_full}} | `is` | **Editor** | Creating VPCs, subnets, address prefixes, and public gateways. Reading zones and load balancers. |
 | {{site.data.keyword.cos_full_notm}} | `cloud-object-storage` | **Writer**, with permission to create buckets | Creating the `mig-CLUSTER_ID` bucket and reading and writing cluster metadata objects. |

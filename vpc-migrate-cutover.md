@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-29"
 
 keywords: openshift, classic, vpc, migrate, cut over, cutover, validate, decommission, dns, traffic
 
@@ -134,71 +134,13 @@ For each stateful application, patch the deployment replica count using the Kube
    ```
    {: screen}
 
-## Step 2: Get the VPC cluster Ingress ALB addresses
-{: #vpc-migrate-cutover-alb}
-
-Before you update DNS, retrieve the VPC cluster's ALB IP addresses. Note the **ALB IP** or **hostname** values for the public ALBs — you need these to update your DNS records to point to the VPC cluster.
-
-### From the console
-{: #vpc-migrate-cutover-alb-ui}
-{: ui}
-
-1. From the [{{site.data.keyword.cloud_notm}} console](https://cloud.ibm.com/containers/cluster-management/clusters){: external}, click your VPC cluster.
-2. Click **Networking** > **Ingress** in the left navigation menu.
-3. Note the **Ingress subdomain** and the **ALB IP addresses** listed for the public ALBs.
-
-### From the CLI
-{: #vpc-migrate-cutover-alb-cli}
-{: cli}
-
-1. List the ALBs on the VPC cluster. Note the **ALB IP** or **Hostname** values in the `public` rows.
-
-   ```sh
-   ibmcloud oc ingress alb ls --cluster VPC_CLUSTER_NAME
-   ```
-   {: pre}
-
-   Example output:
-   ```text
-   ALB ID                                            Status    Type      ALB IP          Zone         Build
-   private-cra1b2c3d4-alb1                           enabled   private   10.240.0.6      us-south-1   ingress:/2458
-   public-cra1b2c3d4-alb1                            enabled   public    169.46.45.100   us-south-1   ingress:/2458
-   public-cra1b2c3d4-alb2                            enabled   public    169.46.109.200  us-south-2   ingress:/2458
-   public-cra1b2c3d4-alb3                            enabled   public    169.48.200.150  us-south-3   ingress:/2458
-   ```
-   {: screen}
-
-### From the API
-{: #vpc-migrate-cutover-alb-api}
-{: api}
-
-1. Retrieve the public ALB IP addresses for the VPC cluster.
-
-   ```sh
-   curl -X GET "https://REGION.containers.cloud.ibm.com/v1/albs?cluster=VPC_CLUSTER_ID" \
-     -H "Authorization: Bearer $(ibmcloud iam oauth-tokens --output json | jq -r '.iam_token')"
-   ```
-   {: pre}
-
-   Example response (truncated to public ALBs):
-   ```json
-   [
-     { "albID": "public-cra1b2c3d4-alb1", "albType": "public", "enable": true, "albIP": "169.46.45.100",   "zone": "us-south-1" },
-     { "albID": "public-cra1b2c3d4-alb2", "albType": "public", "enable": true, "albIP": "169.46.109.200",  "zone": "us-south-2" },
-     { "albID": "public-cra1b2c3d4-alb3", "albType": "public", "enable": true, "albIP": "169.48.200.150",  "zone": "us-south-3" }
-   ]
-   ```
-   {: screen}
-
-   Note the `albIP` values for the public ALBs. You need them in step 3.
-
-## Step 3: Redirect DNS
+## Step 2: Redirect DNS
 {: #vpc-migrate-cutover-dns}
 
 DNS record updates are performed in your external DNS provider's interface or API. The specific steps vary by provider.
 {: note}
 
-Update your external DNS provider to point application hostnames to the VPC cluster's ALB IP addresses or hostname. The migration plan generated in the [Migrate step](/docs/openshift?topic=openshift-vpc-migrate-workloads) lists the Classic-to-VPC Ingress host mappings.
+Update your external DNS provider to point application hostnames to the Ingress subdomain of the VPC cluster. To find the subdomain, in the [console](https://cloud.ibm.com/containers/cluster-management/clusters){: external}, click your VPC cluster, and then click **Networking** > **Ingress**. The migration plan generated in the [Migrate step](/docs/openshift?topic=openshift-vpc-migrate-workloads) lists the Classic-to-VPC Ingress host mappings.
 
 Because you lowered DNS TTLs 24–48 hours before cutover, propagation completes within the TTL window (60–300 seconds).
 
@@ -213,7 +155,7 @@ For applications using IBM-managed Ingress subdomains with a custom domain, dere
 3. From the **Clusters** page in the console, click your VPC cluster.
 4. In the left navigation, click **Ingress** > **Domains**. Register the same custom domain with the VPC cluster.
 
-## Step 4: Validate workloads
+## Step 3: Validate workloads
 {: #vpc-migrate-cutover-validate}
 
 After DNS has propagated, validate each application from outside the cluster.
@@ -226,7 +168,7 @@ After DNS has propagated, validate each application from outside the cluster.
 2. Check the **Node status**, **Control plane status**, and **Ingress status** tiles. All should show **Healthy**.
 3. Click **Kubernetes dashboard** to navigate to **Workloads** > **Pods**. Filter by each migrated namespace and confirm all pods show **Running** or **Completed**.
 4. Test each application endpoint from a browser or external tool to confirm HTTP responses are correct.
-5. If any application is not working as expected, roll back by updating your DNS records to point back to the Classic cluster ALB addresses and investigate the issue before retrying.
+5. If any application is not working as expected, roll back by updating your DNS records to point back to the Classic cluster and investigate the issue before retrying.
 
 ### From the CLI
 {: #vpc-migrate-cutover-validate-cli}
@@ -276,7 +218,7 @@ After DNS has propagated, validate each application from outside the cluster.
    ```
    {: screen}
 
-5. If any application is not working as expected, roll back by updating the DNS records to point back to the Classic cluster ALB addresses and investigate the issue before retrying.
+5. If any application is not working as expected, roll back by updating the DNS records to point back to the Classic cluster and investigate the issue before retrying.
 
 ### From the API
 {: #vpc-migrate-cutover-validate-api}
@@ -311,9 +253,9 @@ After DNS has propagated, validate each application from outside the cluster.
 
    An empty array `[]` confirms all pods are in a running or completed state. Investigate any pods listed.
 
-3. If any application is not working as expected, roll back by updating your DNS records to point back to the Classic cluster ALB addresses and investigate the issue before retrying.
+3. If any application is not working as expected, roll back by updating your DNS records to point back to the Classic cluster and investigate the issue before retrying.
 
-## Step 5: Stabilization period
+## Step 4: Stabilization period
 {: #vpc-migrate-cutover-stabilize}
 
 Keep the Classic cluster running but idle. Do not delete the Classic cluster until you are confident that:
@@ -354,7 +296,7 @@ During the stabilization period, run the following checks periodically:
    ```
    {: screen}
 
-2. Check for any DNS caching in client systems that might still resolve to Classic ALB addresses by querying the Classic cluster's subdomain and confirming it is no longer receiving traffic.
+2. Check for any DNS caching in client systems that might still resolve to the Classic cluster by querying the Classic cluster's subdomain and confirming it is no longer receiving traffic.
 
 ### From the API
 {: #vpc-migrate-cutover-stabilize-api}
@@ -379,12 +321,12 @@ Expected output:
 ```
 {: screen}
 
-## Step 6: Restore DNS TTLs
+## Step 5: Restore DNS TTLs
 {: #vpc-migrate-cutover-ttl}
 
 After the stabilization period, restore DNS TTLs to their original values (typically 300–3600 seconds). Update these settings in your external DNS provider's interface or API.
 
-## Step 7: Finish migration
+## Step 6: Finish migration
 {: #vpc-migrate-cutover-finish}
 
 The **Finish migration** button is active only after all checklist items are selected. After you confirm, the migration wizard closes and you return to the eligible clusters list. Your Classic cluster continues to run until you delete it separately.
@@ -397,7 +339,7 @@ When you are ready to close out the migration, click **Finish migration** in the
 - Validated all workloads on the VPC cluster
 - Kept the Classic cluster running.
 - Restored DNS TTLs to their original values
-- Using `nslookup`, confirmed the domain points to the VPC ALB or NLB and all features work
+- Using `nslookup`, confirmed the domain points to the VPC cluster and all features work
 
 ## Next steps
 {: #vpc-migrate-cutover-next}

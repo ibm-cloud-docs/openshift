@@ -2,10 +2,10 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-29"
 
 
-keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, update cluster components, Fluentd, Ingress ALB, managed add-ons, update add-ons
+keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, update cluster components, Fluentd, managed add-ons, update add-ons
 
 subcollection: openshift
 
@@ -28,7 +28,6 @@ Your {{site.data.keyword.openshiftlong_notm}} cluster comes with components, suc
 What default components can I update separately from the cluster?
 :   You can optionally disable automatic updates for the following components:
     * [Fluentd for logging](#logging-up)
-    * [Ingress application load balancer (ALB)](#alb)
 
 Are there components that I can't update separately from the cluster?
 :   Yes. Your cluster is deployed with the following managed components and associated resources that can't be changed, except to scale pods or edit configmaps for certain performance benefits. If you try to change one of these deployment components, their original settings are restored on a regular interval when they are updated with the cluster master. However, note that resources that you create that are associated with these components, such as Calico network policies that you create to be implemented by the Calico deployment components, are not updated.
@@ -74,12 +73,6 @@ You can manage automatic updates of the Fluentd component in the following ways.
         ibmcloud oc logging config update --cluster CLUSTER --id LOG-CONFIG-ID --type LOG-TYPE --force-update
         ```
         {: pre}
-
-## Managing automatic updates for Ingress ALBs
-{: #alb}
-
-Control when the Ingress application load balancer (ALB) component is updated. For information about keeping ALBs up-to-date, see [Managing the Ingress ALB lifecycle](/docs/openshift?topic=openshift-ingress-about-roks4).
-{: shortdesc}
 
 ## Updating managed add-ons
 {: #addons-update}

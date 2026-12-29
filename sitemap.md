@@ -659,8 +659,6 @@ subcollection: openshift
 
         * CLI version 1.0.901 is available.
 
-        * New! VPC bare metal worker node flavors are available for {{site.data.keyword.containerlong_notm}} version 1.35 with Ubuntu 24.
-
         * IBM Object CSI Driver cluster add-on patch updates.
 
     * [26 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2626)
@@ -748,10 +746,6 @@ subcollection: openshift
     * [14 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1426)
 
         * CLI version 1.0.864 is available.
-
-    * [11 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1126)
-
-        * New! VPC bare metal worker node flavors are available for {{site.data.keyword.containerlong_notm}} version 1.36 with Ubuntu 24.
 
     * [2 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0226)
 
@@ -895,10 +889,6 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-    * [27 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2726)
-
-        * Kubernetes version 1.32 is no longer supported.
-
     * [25 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2526)
 
         * IBM Object CSI Driver cluster add-on patch updates.
@@ -967,10 +957,6 @@ subcollection: openshift
 
         * CLI version 1.0.762 is available
 
-    * [22 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2226)
-
-        * Kubernetes version 1.31 is unsupported
-
     * [21 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2126)
 
         * CLI version 1.0.760 is available
@@ -1026,8 +1012,6 @@ subcollection: openshift
         * Cluster autoscaler cluster add-on patch updates.
 
     * [17 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1726)
-
-        * {{site.data.keyword.containerlong_notm}} version 1.32 is deprecated.
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
@@ -1111,21 +1095,9 @@ subcollection: openshift
 
 * [November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov25)
 
-    * [18 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1825)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [17 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1725)
 
         * {{site.data.keyword.cos_full_notm}} add-on patch updates.
-
-    * [16 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1625)
-
-        * {{site.data.keyword.containerlong_notm}} version 1.30 is unsupported.
-
-    * [15 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1525)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [12 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1225)
 
@@ -1145,12 +1117,6 @@ subcollection: openshift
 
         * The strongSwan IPSec VPN Service is deprecated
 
-    * [27 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2725)
-
-        * {{site.data.keyword.containerlong_notm}} version 1.31 is deprecated.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.30 is deprecated.
-
     * [23 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2325)
 
         * The Diagnostics and Debug Tool is deprecated and support ends on 20 December 2025.
@@ -1159,25 +1125,9 @@ subcollection: openshift
 
         * CLI version `1.0.727` is available.
 
-    * [21 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2125)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [13 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1325)
 
         * New! General availability of the {{site.data.keyword.cos_full_notm}} cluster add-on
-
-    * [08 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0825)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
-    * [07 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0725)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
-    * [03 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0325)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [02 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0225)
 
@@ -1185,17 +1135,9 @@ subcollection: openshift
 
 * [September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep25)
 
-    * [30 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep3025)
-
-        * Security Bulletin: {{site.data.keyword.containerlong_notm}} is affected by Kubernetes API server security vulnerabilities
-
     * [25 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2525)
 
         * CLI version `1.0.718` is available.
-
-    * [23 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2325)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [22 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2225)
 
@@ -1205,19 +1147,11 @@ subcollection: openshift
 
         * IBM Storage Operator cluster add-on patch updates.
 
-    * [09 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0925)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [04 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0425)
 
         * CLI version `1.0.717` is available.
 
 * [August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug25)
-
-    * [26 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2625)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [22 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2225)
 
@@ -1225,21 +1159,13 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
     * [20 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2025)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
     * [14 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1425)
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
         * CLI version `1.0.715` is available.
-
-    * [12 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1225)
-
-        * {{site.data.keyword.containerlong_notm}} version 1.33 Kubernetes certification
 
     * [08 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0825)
 
@@ -1253,20 +1179,6 @@ subcollection: openshift
 
 * [July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul25)
 
-    * [31 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-31july25)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
-        * New! {{site.data.keyword.containerlong_notm}} version 1.33.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.30 is deprecated.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.29 is unsupported.
-
-    * [30 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30july25)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [25 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-25july25)
 
         * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
@@ -1279,37 +1191,21 @@ subcollection: openshift
 
         * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
-    * [15 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-15july25)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [14 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-14july25)
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
     * [01 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-01july25)
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
 * [June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun25)
-
-    * [18 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1825)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [16 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-16june25)
 
         * CLI version `1.0.706` is available.
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
         * IBM Storage Operator cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
-
-    * [04 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-04jun25)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [02 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-02jun25)
 
@@ -1317,35 +1213,13 @@ subcollection: openshift
 
 * [May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may25)
 
-    * [30 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30may25)
-
-        * {{site.data.keyword.containerlong_notm}} version 1.28 is unsupported.
-
-    * [28 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-28may25)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
-    * [20 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2025)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
-    * [15 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1525)
-
-        * New! Montreal multizone region
-
     * [09 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-09may25)
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
     * [07 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-07may25)
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
 * [April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr25)
-
-    * [30 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30april25)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [24 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-24april25)
 
@@ -1355,8 +1229,6 @@ subcollection: openshift
 
         * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [08 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-08april25)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
@@ -1365,21 +1237,9 @@ subcollection: openshift
 
 * [March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar25)
 
-    * [27 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-27march25)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
-    * [24 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-24march25)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [13 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-13march25)
 
         * CLI version `1.0.687` is available.
-
-    * [11 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-11march25)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [10 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-10mar25)
 
@@ -1395,25 +1255,15 @@ subcollection: openshift
 
 * [February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb25)
 
-    * [24 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2425)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [19 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1925)
 
         * {{site.data.keyword.filestorage_vpc_full_notm}} cluster add-on patch updates.
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [17 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1725)
 
         * CLI version `1.0.679` is available.
 
         * {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
-
-    * [12 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1225)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [11 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1125)
 
@@ -1429,35 +1279,13 @@ subcollection: openshift
 
 * [January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan25)
 
-    * [30 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan3025)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
-    * [29 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2925)
-
-        * New! {{site.data.keyword.containerlong_notm}} version 1.32.
-
     * [24 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2425)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-    * [23 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2325)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
-    * [13 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan1325)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [06 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan0625)
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
 * [December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec24)
-
-    * [16 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1624)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [11 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1124)
 
@@ -1466,14 +1294,6 @@ subcollection: openshift
         * {{site.data.keyword.filestorage_vpc_full_notm}} cluster add-on patch updates.
 
         * Storage Operator cluster add-on patch update.
-
-    * [05 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0524)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
-    * [04 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0424)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [03 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0324)
 
@@ -1491,19 +1311,9 @@ subcollection: openshift
 
         * CLI version `1.0.674` is available.
 
-    * [18 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1824)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
     * [14 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1424)
 
-        * Secure by default networking can now be enabled on VPC clusters that were created before 1.30.
-
         * CLI version `1.0.673` is available.
-
-    * [13 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1324)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [07 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0724)
 
@@ -1511,21 +1321,7 @@ subcollection: openshift
 
     * [05 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0524)
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
 * [October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct24)
-
-    * [30 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct3024)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
-    * [21 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2124)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
-
-    * [09 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0924)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [07 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0724)
 
@@ -1551,31 +1347,13 @@ subcollection: openshift
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-    * [25 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2524)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
     * [24 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2424)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-    * [23 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-23september24)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
-
-    * [20 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2024)
-
-        * {{site.data.keyword.containerlong_notm}} version 1.31 Kubernetes certification
-
     * [18 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1824)
 
         * {{site.data.keyword.containerlong_notm}} CLI plug-in version `1.0.665` is available.
-
-        * New! {{site.data.keyword.containerlong_notm}} version 1.31.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.28 is deprecated.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.27 is unsupported.
 
     * [16 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1624)
 
@@ -1585,25 +1363,17 @@ subcollection: openshift
 
         * CLI version `1.0.657` is available.
 
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
-
 * [August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug24)
 
     * [29 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2924)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-    * [28 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2824)
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
     * [26 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2624)
 
         * {{site.data.keyword.filestorage_vpc_full_notm}} cluster add-on patch updates.
 
         * Storage Operator cluster add-on patch update.
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [23 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2324)
 
@@ -1619,13 +1389,7 @@ subcollection: openshift
 
     * [31 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july3124)
 
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
-
-    * [29 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july2924)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [17 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1724)
 
@@ -1634,8 +1398,6 @@ subcollection: openshift
         * {{site.data.keyword.containerlong_notm}} CLI version `1.0.640` is available.
 
     * [15 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1524)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
         * {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
 
@@ -1656,8 +1418,6 @@ subcollection: openshift
     * [9 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july924)
 
         * {{site.data.keyword.containerlong_notm}} CLI version `1.0.632` is available.
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [3 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july324)
 
@@ -1683,10 +1443,6 @@ subcollection: openshift
 
         * Cluster autoscaler add-on patch update for {{site.data.keyword.containerlong_notm}}.
 
-    * [19 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1924)
-
-        * {{site.data.keyword.containerlong_notm}} master and worker node fix packs.
-
     * [17 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1724)
 
         * {{site.data.keyword.containerlong_notm}} CLI version `1.0.628` is available.
@@ -1695,45 +1451,15 @@ subcollection: openshift
 
         * {{site.data.keyword.cos_full_notm}} plug-in version `2.2.26`.
 
-    * [4 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june0424)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
-
     * [3 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june0324)
 
-        * {{site.data.keyword.containerlong_notm}} version 1.26 is no longer supported.
-
 * [May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may24)
-
-    * [29 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2924)
-
-        * New! {{site.data.keyword.containerlong_notm}} version 1.30.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.30 Kubernetes certification
-
-        * Important networking changes for {{site.data.keyword.containerlong_notm}} VPC clusters created at version 1.30.
-
-        * Important changes to the default cluster provisioning behavior for new VPC clusters beginning with version 1.30.
-
-        * Managing outbound traffic protection in new version 1.30 VPC clusters.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.27 is deprecated.
-
-        * {{site.data.keyword.containerlong_notm}} master fix packs.
-
-    * [23 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2324)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [10 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1024)
 
         * {{site.data.keyword.block_storage_is_short}} add-on patch update.
 
         * {{site.data.keyword.filestorage_vpc_full_notm}} add-on patch update.
-
-    * [07 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0724)
-
-        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [05 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0524)
 
@@ -1747,8 +1473,6 @@ subcollection: openshift
 
     * [24 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2424)
 
-        * {{site.data.keyword.containerlong_notm}} master and worker node fix packs.
-
         * {{site.data.keyword.cos_full_notm}} plug-in version `2.2.25`.
 
         * {{site.data.keyword.containerlong_notm}} CLI version `1.0.617` is available.
@@ -1757,10 +1481,6 @@ subcollection: openshift
 
         * {{site.data.keyword.containerlong_notm}} CLI version `1.0.613` is available.
 
-    * [09 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0924)
-
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-
     * [03 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0324)
 
         * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch updates.
@@ -1768,20 +1488,6 @@ subcollection: openshift
         * Version 1.0.9 of the cluster autoscaler add-on is deprecated with an end of support date of 30 April 2024.
 
 * [March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar24)
-
-    * [27 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar2724)
-
-        * Master patch updates for {{site.data.keyword.containerlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
-
-    * [25 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar2524)
-
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
-
-        * New! NVIDIA L40 GPU support. You can now create VPC clusters with worker nodes which have NVIDIA L40 GPUs.
-
-    * [15 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1524)
-
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [08 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0824)
 
@@ -1799,17 +1505,11 @@ subcollection: openshift
 
         * {{site.data.keyword.containerlong_notm}} cluster autoscaler version 1.2.1 is available.
 
-        * Master patch updates for {{site.data.keyword.containerlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
-
     * [27 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2724)
-
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
         * CLI version `1.0.597` is available.
 
     * [26 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2624)
-
-        * New! NVIDIA L4 GPU support. You can now create VPC clusters with worker nodes which have NVIDIA L4 GPUs.
 
         * New worker node flavors are available with L4 GPUs.
 
@@ -1819,27 +1519,11 @@ subcollection: openshift
 
     * [21 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2124)
 
-        * Kubernetes version 1.29 certification
-
         * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch updates `1.0.9_377` and `1.2.0_365`.
 
     * [16 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1624)
 
         * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch update `1.1.0_362`.
-
-    * [14 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1424)
-
-        * New! {{site.data.keyword.containerlong_notm}} version 1.29.
-
-        * Master fix pack `1.29.1_1524` and worker node fix pack `1.29.1_1525`.
-
-        * Starting with {{site.data.keyword.containerlong_notm}} version 1.29, Calico components run in the `calico-system` namespace and the Tigera operator components run in the `tigera-operator` namespace.
-
-        * {{site.data.keyword.containerlong_notm}} version 1.26 is deprecated.
-
-    * [13 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1324)
-
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
 
 ## Container tutorials
@@ -2341,8 +2025,6 @@ subcollection: openshift
 * [Understanding cluster components](/docs/openshift?topic=openshift-update-components#components)
 
 * [Managing automatic updates for Fluentd](/docs/openshift?topic=openshift-update-components#logging-up)
-
-* [Managing automatic updates for Ingress ALBs](/docs/openshift?topic=openshift-update-components#alb)
 
 * [Updating managed add-ons](/docs/openshift?topic=openshift-update-components#addons-update)
 
@@ -2907,19 +2589,11 @@ subcollection: openshift
 
     * [From the API](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-sync-api)
 
-* [Step 2: Get the VPC cluster Ingress ALB addresses](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-alb)
-
-    * [From the console](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=ui#vpc-migrate-cutover-alb-ui)
-
-    * [From the CLI](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=cli#vpc-migrate-cutover-alb-cli)
-
-    * [From the API](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-alb-api)
-
-* [Step 3: Redirect DNS](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-dns)
+* [Step 2: Redirect DNS](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-dns)
 
     * [Transfer custom domains](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=ui#vpc-migrate-cutover-dns-domains)
 
-* [Step 4: Validate workloads](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=ui#vpc-migrate-cutover-validate)
+* [Step 3: Validate workloads](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=ui#vpc-migrate-cutover-validate)
 
     * [From the console](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=ui#vpc-migrate-cutover-validate-ui)
 
@@ -2927,7 +2601,7 @@ subcollection: openshift
 
     * [From the API](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-validate-api)
 
-* [Step 5: Stabilization period](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-stabilize)
+* [Step 4: Stabilization period](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-stabilize)
 
     * [From the console](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=ui#vpc-migrate-cutover-stabilize-ui)
 
@@ -2935,9 +2609,9 @@ subcollection: openshift
 
     * [From the API](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-stabilize-api)
 
-* [Step 6: Restore DNS TTLs](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-ttl)
+* [Step 5: Restore DNS TTLs](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-ttl)
 
-* [Step 7: Finish migration](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-finish)
+* [Step 6: Finish migration](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-finish)
 
 * [Next steps](/docs/openshift?topic=openshift-vpc-migrate-cutover&interface=api#vpc-migrate-cutover-next)
 
