@@ -5536,7 +5536,7 @@ subcollection: openshift
 
 * [CLI reference](/docs/openshift?topic=openshift-storage-cos-flex-to-csi#cos-flex-to-csi-cli-reference)
 
-* [Self-upgrade](/docs/openshift?topic=openshift-storage-cos-flex-to-csi#cos-flex-to-csi-upgrade)
+* [Version check and self-upgrade](/docs/openshift?topic=openshift-storage-cos-flex-to-csi#cos-flex-to-csi-upgrade)
 
 * [Troubleshooting](/docs/openshift?topic=openshift-storage-cos-flex-to-csi#cos-flex-to-csi-troubleshooting)
 
