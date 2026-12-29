@@ -1,9 +1,9 @@
 ---
 copyright:
   years: 2026
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-28"
 
-keywords: containers, kubernetes, satellite, graphql, api, reference
+keywords: openshift, kubernetes, satellite, graphql, api, reference
 
 subcollection: openshift
 ---
@@ -13,7 +13,7 @@ subcollection: openshift
 # IBM Cloud Kubernetes Service GraphQL API reference
 {: #cs-graphql-api}
 
-The {{site.data.keyword.containerlong_notm}} GraphQL API is available at `https://containers.cloud.ibm.com/graphql`. Use this API to manage Satellite Connectors, Kubernetes clusters, and bare metal worker nodes programmatically.
+The {{site.data.keyword.containerlong_notm}} GraphQL API is available at `https://openshift.cloud.ibm.com/graphql`. Use this API to manage Satellite Connectors, Kubernetes clusters, and bare metal worker nodes programmatically.
 {: shortdesc}
 
 This page is auto-generated from the live schema.
@@ -22,7 +22,7 @@ This page is auto-generated from the live schema.
 ## Queries
 {: #queries}
 
-Queries retrieve data without modifying any resources. Send a `POST` request to `https://containers.cloud.ibm.com/graphql` with your query in the request body.
+Queries retrieve data without modifying any resources. Send a `POST` request to `https://openshift.cloud.ibm.com/graphql` with your query in the request body.
 
 
 ### `node`
@@ -42,7 +42,7 @@ Find a Node for the given ID. Use fragments to select additional fields.
 {: #example-request-node}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -83,7 +83,7 @@ Get the details for a resource group by specifying its ID.
 {: #example-request-resourcegroup}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -134,7 +134,7 @@ List the Satellite Connectors you have access to.
 {: #example-request-satelliteconnectors}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -214,7 +214,7 @@ Adds a virtual network interface (VNI) to a bare metal Kubernetes worker node.
 {: #example-request-addvirtualnetworkinterfacetobaremetalnode}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -257,7 +257,7 @@ Adds a virtual network interface (VNI) to a virtual Kubernetes worker node.
 {: #example-request-addvirtualnetworkinterfacetovirtualnode}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -300,7 +300,7 @@ Create a workload migration plan for classic cluster.
 {: #example-request-createkubernetesworkloadmigrationplan}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -346,7 +346,7 @@ Create a Satellite Connector.
 {: #example-request-createsatelliteconnector}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -408,7 +408,7 @@ Create a VPC cluster from a classic cluster.
 {: #example-request-createvpckubernetesclusterfromtemplate}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -453,7 +453,7 @@ Generate VPC meta data
 {: #example-request-createvpckubernetesclustertemplate}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -549,7 +549,7 @@ Reinitialize a Kubernetes node. Not supported on VPC virtual server instances to
 {: #example-request-reinitializekubernetesnode}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -592,7 +592,7 @@ Remove a Satellite Connector.
 {: #example-request-removesatelliteconnector}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -654,7 +654,7 @@ Removes a virtual network interface from a Kubernetes worker node.
 {: #example-request-removevirtualnetworkinterfacefromnode}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -777,7 +777,7 @@ Sets the trusted-profile for a Kubernetes cluster.
 {: #example-request-setkubernetesclustertrustedprofile}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -822,7 +822,7 @@ Sets the default trusted-profile for a Kubernetes resource-group.
 {: #example-request-setresourcegroupdefaulttrustedprofile}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -867,7 +867,7 @@ Start workload migration for a classic-to-VPC cluster pair using BRS.
 {: #example-request-startkubernetesworkloadmigration}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -913,7 +913,7 @@ Update a Satellite Location.
 {: #example-request-updatesatellitelocation}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -2237,7 +2237,7 @@ Globally searchable results for the IBM Global Search service. Internal use only
 {: #example-request-globalsearchsatelliteconnectoraccounts}
 
 ```sh
-curl -X POST https://containers.cloud.ibm.com/graphql \
+curl -X POST https://openshift.cloud.ibm.com/graphql \
   -H "Authorization: Bearer $IAM_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{

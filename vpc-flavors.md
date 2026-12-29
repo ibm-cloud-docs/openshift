@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-29"
 
 
-keywords: openshift, node scaling, ca, autoscaler
+keywords: kubernetes, node scaling, ca, autoscaler
 
 subcollection: openshift
 
@@ -24,15 +24,14 @@ subcollection: openshift
 Review VPC worker node flavors by metro, including available configurations and limitations. Check flavor availability for your cluster.
 {: shortdesc}
 
-The flavors listed here might differ from what is actually available for your cluster. You can find a list of available flavors specific to your clusters by running **`ibmcloud oc flavor ls`** [command](/docs/openshift?topic=openshift-kubernetes-service-cli#flavor-ls-cli) or review the list of flavors when creating a cluster in the console.
+The flavors listed here might differ from what is actually available for your cluster. You can find a list of available flavors specific to your clusters by running **`ibmcloud ks flavor ls`** [command](/docs/openshift?topic=openshift-kubernetes-service-cli#flavor-ls-cli) or review the list of flavors when creating a cluster in the console.
 
 These conditions might impact cluster flavor availability:
 - **Allowlisted accounts**: GPU flavors are available for allowlisted accounts only. To request access to allowlisted flavors, first get your full [account ID](https://cloud.ibm.com/account/settings){: external} from the console, then follow the steps to [request access to the allowlist](/docs/openshift?topic=openshift-allowlist-request).
 - **Region limitations**: The `gx2` bare metal flavors are not available in all zones within a region. For more information, see the [Generation 2 (x2) bare metal profiles availability by region](/docs/vpc?topic=vpc-bare-metal-servers-profile&interface=ui#bare-metal-profile-availability-by-region).
-- **Version compatibility**: The Intel AI Accelerator (Gaudi 3) flavor is only compatible with {{site.data.keyword.openshiftlong_notm}} 4.18.
 - **Operating system specifications**: Some flavors have specific operating system requirements. When selecting a flavor in the console, make sure that you have the correct zone and operating system selections for your needs.
 - **Bandwidth limitations**: The bandwidth available for VPC instances is shared between storage and network traffic. By default, the storage allocation is 25% of maximum bandwidth. Network speed, as shown in the tables below, is the network bandwidth available to a worker with a single network interface after deducting the default 25% storage bandwidth allocation.
-- **Pricing**: For pricing information, see the [{{site.data.keyword.openshiftlong_notm}} console](https://cloud.ibm.com/containers/cluster-management/catalog/pricing?platformType=openshift){: external}.
+- **Pricing**: For pricing information, see the [{{site.data.keyword.containerlong_notm}} console](https://cloud.ibm.com/openshift/cluster-management/catalog/pricing?platformType=kubernetes){: external}.
 
 
 
@@ -145,7 +144,7 @@ These conditions might impact cluster flavor availability:
 
 | Name | Data centers | Resources | OS | Primary storage | Secondary storage | Secondary storage options (GB / iops-tier)|
 | ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- | 
-| bx2.metal.96x384  \n(Balanced) | us-south-1  \nus-south-3 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
+| bx2.metal.96x384  \n(Balanced) | us-south-1  \nus-south-2  \nus-south-3 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | bx2d.metal.96x384  \n(Balanced) | us-south-1  \nus-south-2  \nus-south-3 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | bx3.metal.48x256  \n(Balanced) | us-south-1  \nus-south-2  \nus-south-3 | 24 cores  \n256GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 480GB SSD | N/A | N/A|
 | bx3.metal.64x256  \n(Balanced) | us-south-1  \nus-south-2  \nus-south-3 | 32 cores  \n256GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 480GB SSD | N/A | N/A|
@@ -416,9 +415,11 @@ These conditions might impact cluster flavor availability:
 
 | Name | Data centers | Resources | OS | Primary storage | Secondary storage | Secondary storage options (GB / iops-tier)|
 | ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- | 
+| bx2.metal.96x384  \n(Balanced) | eu-gb-1 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | bx2d.metal.96x384  \n(Balanced) | eu-gb-1 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | cx2d.metal.96x192  \n(Compute) | eu-gb-1 | 48 cores  \n192GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | mx2d.metal.96x768  \n(Memory) | eu-gb-1 | 48 cores  \n768GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
+| mx2de.metal.96x768  \n(Memory) | eu-gb-1 | 48 cores  \n768GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 {: class="simple-tab-table"}
 {: caption="Bare metal flavors in London." caption-side="bottom"}
 {: #eu-gb-physical-table}
@@ -1264,7 +1265,7 @@ These conditions might impact cluster flavor availability:
 | ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- | 
 | bx2.metal.96x384  \n(Balanced) | us-east-1  \nus-east-2 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | bx2d.metal.96x384  \n(Balanced) | us-east-1  \nus-east-2 | 48 cores  \n384GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
-| bx3d.metal.192x1024  \n(Balanced) | us-east-1  \nus-east-3 | 96 cores  \n1024GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 480GB SSD | N/A | N/A|
+| bx3d.metal.192x1024  \n(Balanced) | us-east-1  \nus-east-2  \nus-east-3 | 96 cores  \n1024GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 480GB SSD | N/A | N/A|
 | cx2d.metal.96x192  \n(Compute) | us-east-1  \nus-east-2 | 48 cores  \n192GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | mx2.metal.96x768  \n(Memory) | us-east-1 | 48 cores  \n768GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|
 | mx2d.metal.96x768  \n(Memory) | us-east-1  \nus-east-2 | 48 cores  \n768GB memory  \n100Gbps network speed  \n No GPUs |  RHCOS  \n| 960GB SSD | N/A | N/A|

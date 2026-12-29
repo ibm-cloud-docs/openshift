@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, kubernetes, mzr, szr, multizone, multi az
@@ -29,19 +29,16 @@ VPC resources are provisioned in a region, which is a separate group of zones wi
 {: shortdesc}
 
 Mumbai (`in-mum`) VPC MZR limitations
-:   **Operating systems**: You can only create clusters at version 4.16 and later in Mumbai and can only use RHEL 9 or RHCOS workers nodes.
 :   **Baremetal workers**: Baremetal VPC worker nodes are not available in Mumbai.
 
 Chennai (`in-che`) VPC MZR limitations
-:   **Operating systems**: You can only create clusters at version 4.16 and later in Chennai and can only use RHEL 9 or RHCOS workers nodes.
 :   **Baremetal workers**: Baremetal VPC worker nodes are not available in Chennai.
 
 Montreal (`ca-mon`) VPC MZR limitations
 :   **Webhooks**: Only webhooks that access an in-cluster service work. Webhooks that directly access an external, out of cluster, URL are blocked.
-:   **Operating systems**: You can only create clusters at version 4.16 and later in Montreal and can only use RHEL 9 or RHCOS workers nodes.
 :   **Portworx Enterprise** and **Portworx Backup**: The default installation method for Portworx Enterprise and Portworx Backup is not yet supported for private-only clusters in the Montreal region. Contact Portworx Support if you need to install Portworx Enterprise or Portworx Backup in a private-only cluster in Montreal. For more information, see [Portworx Support](/docs/openshift?topic=openshift-storage_portworx_about#portworx-billing-support).
 
-![{{site.data.keyword.openshiftlong_notm}} VPC multizone regions](images/locations-vpc.svg){: caption="{{site.data.keyword.openshiftlong_notm}} locations" caption-side="bottom"}
+![{{site.data.keyword.containerlong_notm}} VPC multizone regions](images/locations-vpc.svg){: caption="{{site.data.keyword.containerlong_notm}} locations" caption-side="bottom"}
 
 This image is an artistic representation and does not reflect actual political or geographic boundaries.
 {: note}
@@ -80,10 +77,10 @@ The term `zone` in this document refers to different things depending the type o
 ### Classic regions with multiple data centers
 {: #zones-mz}
 
-If you create a classic cluster with multiple data centers, the replicas of the highly available Kubernetes master are automatically spread across the data centers. You have the option to spread your worker nodes across classic zones (data centers) to protect your apps from a zone failure. To determine whether a classic region has multiple data centers from the CLI, your can run `ibmcloud oc locations` and look for the value in the `Multizone Metro` column.
+If you create a classic cluster with multiple data centers, the replicas of the highly available Kubernetes master are automatically spread across the data centers. You have the option to spread your worker nodes across classic zones (data centers) to protect your apps from a zone failure. To determine whether a classic region has multiple data centers from the CLI, your can run `ibmcloud ks locations` and look for the value in the `Multizone Metro` column.
 {: shortdesc}
 
-![{{site.data.keyword.openshiftlong_notm}} Classic regions](images/locations-classic-multi.svg){: caption="{{site.data.keyword.openshiftlong_notm}} locations" caption-side="bottom"}
+![{{site.data.keyword.containerlong_notm}} Classic regions](images/locations-classic-multi.svg){: caption="{{site.data.keyword.containerlong_notm}} locations" caption-side="bottom"}
 
 This image is an artistic representation and does not reflect actual political or geographic boundaries.
 {: note}
@@ -105,6 +102,11 @@ This image is an artistic representation and does not reflect actual political o
 
 
 
+`*` lon05 replaces lon02. New clusters must use lon05, which supports highly available masters that are spread across zones.
+{: note}
+
+
+
 ### Classic regions with one data center
 {: #zones-sz}
 
@@ -113,7 +115,7 @@ If you create a classic cluster in a region with only one data center, the highl
 
 Classic regions with one data center are managed from the regional endpoint located in the nearest region that supports classic data centers, such as `mon01` to `us-east` or `sao01` to `us-south`.
 
-![{{site.data.keyword.openshiftlong_notm}} Classic regions](images/locations-classic-single.svg){: caption="{{site.data.keyword.openshiftlong_notm}} locations" caption-side="bottom"}
+![{{site.data.keyword.containerlong_notm}} Classic regions](images/locations-classic-single.svg){: caption="{{site.data.keyword.containerlong_notm}} locations" caption-side="bottom"}
 
 This image is an artistic representation and does not reflect actual political or geographic boundaries.
 {: note}
@@ -136,11 +138,6 @@ This image is an artistic representation and does not reflect actual political o
 
 
 
-## {{site.data.keyword.satelliteshort}} regions
-{: #sat-regions-openshift}
-
-To see a list of the supported `Managed from` regions for {{site.data.keyword.satelliteshort}} clusters, [Supported {{site.data.keyword.satelliteshort}} locations](/docs/satellite?topic=satellite-sat-regions).
-
 ## Where are the resources?
 {: #regions_resources}
 
@@ -152,11 +149,11 @@ Where your resources are stored in the cluster depends on the availability of th
 Your cluster's resources remain in the data center in which the cluster is deployed, but management operations might be routed through a regional endpoint.
 {: shortdesc}
 
-Your cluster's resources, including the master and worker nodes, are in the same zone that you deployed the cluster to. When you initiate local container orchestration actions, such as `oc` commands, the information is exchanged between your master and worker nodes within the same zone.
+Your cluster's resources, including the master and worker nodes, are in the same zone that you deployed the cluster to. When you initiate local container orchestration actions, such as `kubectl` commands, the information is exchanged between your master and worker nodes within the same zone.
 
 If you set up other cluster resources, such as storage, networking, compute, or apps running in pods, the resources and their data remain in the data center that you deployed your cluster to.
 
-When you initiate cluster management actions, such as running **`ibmcloud oc`** commands, basic information about the cluster such as name, ID, user, the command is routed through a regional endpoint and the global endpoint. 
+When you initiate cluster management actions, such as running **`ibmcloud ks`** commands, basic information about the cluster such as name, ID, user, the command is routed through a regional endpoint and the global endpoint. 
 
 ### Resources in multizone clusters
 {: #regions_multizone}
@@ -164,12 +161,12 @@ When you initiate cluster management actions, such as running **`ibmcloud oc`** 
 In multizone clusters, the cluster's resources are spread across multiple locations (zones for VPC and data centers for Classic) for higher availability.
 {: shortdesc}
 
-Worker nodes are spread across multiple VPC zones or Classic data centers in the region to provide more availability for your cluster. The Kubernetes master replicas are also spread across zones or classic data centers. When you initiate local container orchestration actions, such as **`oc`** commands, the information is exchanged between your master and worker nodes through the global endpoint.
+Worker nodes are spread across multiple VPC zones or Classic data centers in the region to provide more availability for your cluster. The Kubernetes master replicas are also spread across zones or classic data centers. When you initiate local container orchestration actions, such as **`kubectl`** commands, the information is exchanged between your master and worker nodes through the global endpoint.
 
 Other cluster resources, such as storage, networking, compute, or apps running in pods, vary in how they deploy to the zones in your cluster. For more information, review these topics:
 *   Setting up [file storage](/docs/openshift?topic=openshift-file_storage#add_file) and [block storage](/docs/openshift?topic=openshift-block_storage#add_block) in clusters, or [choosing a multizone persistent storage solution](/docs/openshift?topic=openshift-storage-plan).
 *   [Enabling public or private access to an app by using a network load balancer (NLB) service in a cluster](/docs/openshift?topic=openshift-loadbalancer#multi_zone_config).
-*   [Managing network traffic by using Ingress](/docs/containers?topic=containers-managed-ingress-about).
+*   [Managing network traffic by using Ingress](/docs/openshift?topic=openshift-managed-ingress-about).
 *   [Increasing the availability of your app](/docs/openshift?topic=openshift-app).
 
-When you initiate cluster management actions, such as running [`ibmcloud oc` commands](/docs/openshift?topic=openshift-kubernetes-service-cli), basic information about the cluster, such as name, ID, user, the command is routed through the global endpoint.
+When you initiate cluster management actions, such as running [`ibmcloud ks` commands](/docs/openshift?topic=openshift-kubernetes-service-cli), basic information about the cluster, such as name, ID, user, the command is routed through the global endpoint.

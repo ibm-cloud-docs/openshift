@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, VPC File CSI Driver
@@ -44,12 +44,22 @@ ibmcloud oc cluster addon versions
 | `2.0` | `>=4.14.0 <4.23.0` |
 {: caption="Supported VPC File CSI Driver add-on versions" caption-side="bottom"}
 
+
+
 Review the version history for VPC File CSI Driver.
 {: shortdesc}
 
 
 ## Version 2.0
 {: #cl-add-ons-vpc-file-csi-driver-2.0}
+
+
+### 22 December 2026, Version 2.0 - v2.0.66_389889489
+{: #cl-add-ons-vpc-file-csi-driver-v2066_389889489}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-82049](https://nvd.nist.gov/vuln/detail/cve-2026-82049){: external}, [CVE-2026-121482](https://nvd.nist.gov/vuln/detail/cve-2026-121482){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-124851](https://nvd.nist.gov/vuln/detail/cve-2026-124851){: external}, [CVE-2026-95691](https://nvd.nist.gov/vuln/detail/cve-2026-95691){: external}, [CVE-2026-35190](https://nvd.nist.gov/vuln/detail/cve-2026-35190){: external}, [CVE-2026-95692](https://nvd.nist.gov/vuln/detail/cve-2026-95692){: external}, [CVE-2026-107493](https://nvd.nist.gov/vuln/detail/cve-2026-107493){: external}, [CVE-2026-107496](https://nvd.nist.gov/vuln/detail/cve-2026-107496){: external}, [CVE-2026-116566](https://nvd.nist.gov/vuln/detail/cve-2026-116566){: external}, [CVE-2026-88823](https://nvd.nist.gov/vuln/detail/cve-2026-88823){: external}, [CVE-2026-88822](https://nvd.nist.gov/vuln/detail/cve-2026-88822){: external}, [CVE-2026-95690](https://nvd.nist.gov/vuln/detail/cve-2026-95690){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-84785](https://nvd.nist.gov/vuln/detail/cve-2026-84785){: external}, [CVE-2026-124709](https://nvd.nist.gov/vuln/detail/cve-2026-124709){: external}, [CVE-2026-84786](https://nvd.nist.gov/vuln/detail/cve-2026-84786){: external}, and [CVE-2026-107494](https://nvd.nist.gov/vuln/detail/cve-2026-107494){: external}.
 
 
 ### 12 December 2026, Version 2.0 - v2.0.65_388064980

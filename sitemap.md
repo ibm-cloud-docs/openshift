@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift
@@ -583,17 +583,35 @@ subcollection: openshift
 
 * [December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec26)
 
-    * [15 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1526)
+    * [28 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec2826)
 
-        * Openshift AI cluster add-on patch updates.
+        * Add-on ACM version `2.16.0` is available.
+
+        * Add-on ACM version `2.17.0` is available.
+
+        * Add-on Image Key Synchronizer version `1.0.0` is available.
+
+        * Add-on OpenShift AI add-on updates are available.
+
+    * [22 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec2226)
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
+
+        * ACM cluster add-on patch updates.
+
+    * [21 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec2126)
+
+        * VPC Block CSI Driver cluster add-on patch updates.
 
     * [14 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1426)
 
         * Cluster autoscaler cluster add-on patch updates.
 
-        * Openshift AI cluster add-on patch updates.
+        * Istio cluster add-on patch updates.
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [12 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1226)
 
@@ -603,15 +621,15 @@ subcollection: openshift
 
     * [11 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1126)
 
+        * Istio cluster add-on patch updates.
+
         * IBM Object CSI Driver cluster add-on patch updates.
 
         * CLI version 1.0.907 is available.
 
-        * OpenShift Virtualization cluster add-on patch updates.
-
     * [10 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1026)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} master fix packs are available.
 
     * [9 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0926)
 
@@ -619,15 +637,9 @@ subcollection: openshift
 
     * [3 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0326)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-    * [2 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0226)
-
-        * Red Hat OpenShift clusters in Chennai Satellite locations
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [1 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0126)
-
-        * ACM cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
@@ -637,11 +649,11 @@ subcollection: openshift
 
     * [30 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov3026)
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
-    * [10 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1026)
+    * [13 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1326)
 
-        * Openshift AI cluster add-on patch updates.
+        * Istio cluster add-on patch updates.
 
     * [9 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0926)
 
@@ -663,11 +675,19 @@ subcollection: openshift
 
         * IBM Storage Operator cluster add-on patch updates.
 
+        * Istio cluster add-on patch updates.
+
+    * [3 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0326)
+
+        * New! {{site.data.keyword.containerlong_notm}} version 1.37.
+
+        * {{site.data.keyword.containerlong_notm}} master fix packs are available.
+
     * [2 November 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0226)
 
         * New! Migrate Classic clusters to VPC by using the migration wizard.
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
 * [October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct26)
 
@@ -679,23 +699,17 @@ subcollection: openshift
 
         * CLI version 1.0.901 is available.
 
+        * New! VPC bare metal worker node flavors are available for {{site.data.keyword.containerlong_notm}} version 1.35 with Ubuntu 24.
+
         * IBM Object CSI Driver cluster add-on patch updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
-
-    * [28 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2826)
-
-        * Openshift AI cluster add-on patch updates.
+        * {{site.data.keyword.containerlong_notm}} master fix packs are available.
 
     * [27 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2726)
 
-        * OpenShift Virtualization cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
-        * ACM cluster add-on patch updates.
-
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [26 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2626)
 
@@ -703,11 +717,7 @@ subcollection: openshift
 
     * [23 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2326)
 
-        * {{site.data.keyword.openshiftlong_notm}} version 4.17 is no longer supported.
-
         * New CLI version `1.0.899` available.
-
-        * Add-on OpenShift AI version `421` is available.
 
     * [22 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2226)
 
@@ -715,15 +725,11 @@ subcollection: openshift
 
         * IBM Storage Operator cluster add-on patch updates.
 
-        * OpenShift Virtualization cluster add-on patch updates.
-
-        * OpenShift Data Foundation cluster add-on patch updates.
-
     * [20 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2026)
 
         * New CLI version `1.0.896` available.
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [16 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1626)
 
@@ -735,15 +741,17 @@ subcollection: openshift
 
         * IBM Storage Operator cluster add-on patch updates.
 
-    * [13 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1326)
+    * [14 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1426)
 
-        * ACM cluster add-on patch updates.
+        * Kubernetes version 1.33 is no longer supported.
 
     * [12 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1226)
 
         * IBM Storage Operator cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
+
+        * Istio cluster add-on patch updates.
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
@@ -757,15 +765,13 @@ subcollection: openshift
 
     * [6 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0626)
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [5 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0526)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
-    * [2 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0226)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * {{site.data.keyword.containerlong_notm}} master fix packs are available.
 
     * [1 October 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0126)
 
@@ -789,17 +795,11 @@ subcollection: openshift
 
     * [28 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2826)
 
-        * Red Hat OpenShift on IBM Cloud version 4.22 is now available
-
-        * Cluster control plane reachable over port 443 (4.22+)
-
-        * OpenShift web console plug-ins from add-ons require updates for version 4.22
-
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
-
-        * OpenShift Virtualization cluster add-on patch updates.
-
         * VPC Block CSI Driver cluster add-on patch updates.
+
+        * Self-managed NVIDIA GPU driver documentation updates for Kubernetes version 1.36 and later
+
+        * Istio cluster add-on patch updates.
 
     * [25 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2526)
 
@@ -807,17 +807,11 @@ subcollection: openshift
 
     * [21 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2126)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
-
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [18 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1826)
 
-        * OpenShift Data Foundation cluster add-on patch updates.
-
-    * [17 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1726)
-
-        * Openshift AI cluster add-on patch updates.
+        * {{site.data.keyword.containerlong_notm}} version 1.34 is deprecated.
 
     * [16 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1626)
 
@@ -831,15 +825,23 @@ subcollection: openshift
 
     * [14 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1426)
 
-        * OpenShift Virtualization cluster add-on patch updates.
-
         * CLI version 1.0.864 is available.
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
+
+    * [11 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1126)
+
+        * New! VPC bare metal worker node flavors are available for {{site.data.keyword.containerlong_notm}} version 1.36 with Ubuntu 24.
+
+    * [10 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1026)
+
+        * Istio cluster add-on patch updates.
 
     * [8 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0826)
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Kubernetes version 1.36 is now the default version for {{site.data.keyword.containerlong_notm}}.
+
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [2 September 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0226)
 
@@ -857,15 +859,7 @@ subcollection: openshift
 
     * [31 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug3126)
 
-        * {{site.data.keyword.openshiftlong_notm}} version 4.17 is deprecated.
-
-        * OpenShift Virtualization cluster add-on patch updates.
-
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-    * [30 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug3026)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [27 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2726)
 
@@ -873,15 +867,17 @@ subcollection: openshift
 
     * [26 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2626)
 
-        * {{site.data.keyword.openshiftlong_notm}} version 4.16 is no longer supported.
-
         * VPC File CSI Driver cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
     * [25 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2526)
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
+
+    * [24 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2426)
+
+        * Headlamp cluster add-on patch updates.
 
     * [20 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2026)
 
@@ -893,17 +889,17 @@ subcollection: openshift
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
-        * OpenShift Data Foundation cluster add-on patch updates.
-
     * [18 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1826)
 
         * VPC File CSI Driver cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
+        * Istio cluster add-on patch updates.
+
     * [17 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1726)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [12 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1226)
 
@@ -911,29 +907,11 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * RHEL worker node kernel updates to RHEL 9.8.
-
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [10 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1026)
 
-        * OpenShift Virtualization cluster add-on patch updates.
-
         * IBM Object CSI Driver cluster add-on patch updates.
-
-        * Openshift AI cluster add-on patch updates.
-
-    * [7 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0726)
-
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
-
-    * [6 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0626)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
-
-        * OpenShift Virtualization cluster add-on patch updates.
-
-        * RHEL worker node support extended to version 4.22.
 
     * [5 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0526)
 
@@ -941,15 +919,9 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs are available.
-
-    * [4 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0426)
-
-        * ACM cluster add-on patch updates.
-
     * [3 August 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0326)
 
-        * Openshift AI cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
         * CLI version 1.0.815 is available.
 
@@ -961,9 +933,9 @@ subcollection: openshift
 
     * [28 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul2826)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
         * IBM Object CSI Driver cluster add-on patch updates.
 
@@ -971,13 +943,13 @@ subcollection: openshift
 
         * CLI version 1.0.804 is available.
 
+    * [23 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul2326)
+
+        * Headlamp cluster add-on patch updates.
+
     * [22 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul2226)
 
         * CLI version 1.0.796 is available.
-
-    * [20 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul2026)
-
-        * New! NVIDIA B300 GPU worker node flavor is available for RHCOS worker nodes on {{site.data.keyword.openshiftlong_notm}} version 4.21.
 
     * [14 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul1426)
 
@@ -985,13 +957,17 @@ subcollection: openshift
 
     * [13 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul1326)
 
-        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
         * Cluster autoscaler cluster add-on patch updates.
 
     * [10 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul1026)
 
-        * Version 4.21 is now the default version for {{site.data.keyword.openshiftlong_notm}}.
+        * New! Traefik Ingress for {{site.data.keyword.containerlong_notm}}.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.33 is deprecated.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.36 Kubernetes certification
 
     * [09 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul0926)
 
@@ -999,29 +975,23 @@ subcollection: openshift
 
     * [01 July 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul0126)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
 * [June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun26)
 
     * [26 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun2626)
 
-        * OpenShift Virtualization Service is now generally available.
+        * New! {{site.data.keyword.containerlong_notm}} version 1.36.
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [25 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun2526)
 
-        * OpenShift Virtualization cluster add-on patch updates.
-
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
-
-    * [23 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun2326)
-
-        * Openshift AI cluster add-on patch updates.
 
     * [22 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun2226)
 
@@ -1033,15 +1003,15 @@ subcollection: openshift
 
     * [19 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun1926)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
-    * [16 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun1626)
+    * [17 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun1726)
 
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Istio cluster add-on patch updates.
 
     * [15 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun1526)
 
-        * OpenShift Virtualization cluster add-on patch updates.
+        * Ingress ALB patch updates.
 
     * [10 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun1026)
 
@@ -1049,17 +1019,13 @@ subcollection: openshift
 
     * [09 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun0926)
 
-        * {{site.data.keyword.openshiftlong_notm}} version 4.16 is deprecated.
-
-        * Openshift AI cluster add-on patch updates.
-
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
         * VPC File CSI Driver cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
         * IBM Object CSI Driver cluster add-on patch updates.
+
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [03 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun0326)
 
@@ -1067,9 +1033,11 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [01 June 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun0126)
+
+        * Ingress ALB patch updates.
 
         * **New**: HPCS to Key Protect migration steps
 
@@ -1079,6 +1047,8 @@ subcollection: openshift
 
         * CLI version 1.0.775 is available
 
+        * ALB OAuth Proxy cluster add-on patch updates.
+
         * VPC Block CSI Driver cluster add-on patch updates.
 
     * [29 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2926)
@@ -1087,15 +1057,15 @@ subcollection: openshift
 
     * [27 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2726)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * Kubernetes version 1.32 is no longer supported.
+
+        * Version 1.35 is now the default version for {{site.data.keyword.containerlong_notm}}.
 
     * [25 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2526)
 
         * IBM Object CSI Driver cluster add-on patch updates.
 
         * {{site.data.keyword.cos_full_notm}} plug-in version 2.2.53 is available.
-
-        * Openshift AI cluster add-on patch updates.
 
     * [23 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2326)
 
@@ -1105,15 +1075,17 @@ subcollection: openshift
 
     * [22 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2226)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [21 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2126)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
-        * Extended Update Support (EUS) repositories enabled for RHEL 9 worker nodes.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [20 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2026)
+
+        * Headlamp cluster add-on patch updates.
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
@@ -1123,15 +1095,7 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-    * [18 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1826)
-
-        * Openshift AI cluster add-on patch updates.
-
     * [13 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1326)
-
-        * Red Hat OpenShift on IBM Cloud version 4.21 is now available
-
-        * New VPC bare metal worker node flavors available
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
@@ -1139,29 +1103,29 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-    * [11 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1126)
+    * [12 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1226)
 
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Istio cluster add-on patch updates.
+
+    * [11 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1126)
 
         * CLI version 1.0.770 is available
 
     * [06 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0626)
 
-        * Virtual Network Interface (VNI) management commands are now generally available
-
         * CLI version 1.0.768 is available
 
     * [05 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0526)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [04 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0426)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [01 May 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0126)
 
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Ingress ALB patch updates.
 
 * [April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr26)
 
@@ -1169,19 +1133,21 @@ subcollection: openshift
 
         * CLI version 1.0.765 is available
 
+        * Istio add-on patch updates.
+
         * Cluster autoscaler cluster add-on patch updates.
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
     * [28 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2826)
 
-        * RHEL 9 worker node support extended to version 4.21
-
         * CLI version 1.0.763 is available
+
+        * Istio add-on patch updates.
 
     * [27 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2726)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
         * IBM Storage Operator cluster add-on patch updates.
 
@@ -1189,13 +1155,19 @@ subcollection: openshift
 
     * [26 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2626)
 
-        * Openshift AI cluster add-on patch updates.
-
         * IBM Object CSI Driver cluster add-on patch updates.
 
     * [23 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2326)
 
         * CLI version 1.0.762 is available
+
+        * Headlamp add-on beta is now available
+
+    * [22 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2226)
+
+        * Kubernetes version 1.31 is unsupported
+
+        * Ingress ALB patch updates.
 
     * [21 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2126)
 
@@ -1205,7 +1177,7 @@ subcollection: openshift
 
         * CLI version 1.0.759 is available
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [17 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr1726)
 
@@ -1215,9 +1187,7 @@ subcollection: openshift
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
-    * [08 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0826)
-
-        * Version 4.20 is now the default version for {{site.data.keyword.openshiftlong_notm}}.
+        * Istio add-on version 1.25.5 reaches end of support on 15 May 2026
 
     * [07 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0726)
 
@@ -1225,13 +1195,13 @@ subcollection: openshift
 
     * [06 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0626)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
         * CLI version 1.0.756 is available
 
     * [02 April 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0226)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
         * IBM Object CSI Driver cluster add-on patch updates.
 
@@ -1245,7 +1215,13 @@ subcollection: openshift
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+        * NodeLocal DNS enabled by default in version 1.35
+
+    * [26 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar2626)
+
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [25 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar2526)
 
@@ -1255,39 +1231,39 @@ subcollection: openshift
 
         * New! Mumbai multizone region for VPC
 
+        * Istio add-on patch updates.
+
         * IBM Object CSI Driver cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
         * Cluster autoscaler cluster add-on patch updates.
 
     * [17 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1726)
 
+        * {{site.data.keyword.containerlong_notm}} version 1.32 is deprecated.
+
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-    * [16 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1626)
+    * [12 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1226)
 
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Ingress ALB patch updates.
 
     * [11 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1126)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [05 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0526)
 
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * New! {{site.data.keyword.containerlong_notm}} version 1.35.
 
     * [03 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0326)
 
-        * Openshift AI cluster add-on patch updates.
-
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [02 March 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0226)
 
@@ -1295,13 +1271,15 @@ subcollection: openshift
 
         * IBM Storage Operator cluster add-on patch updates.
 
+        * Ingress ALB patch updates.
+
         * VPC Block CSI Driver cluster add-on patch updates.
 
 * [February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb26)
 
     * [27 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2726)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [26 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2626)
 
@@ -1317,21 +1295,23 @@ subcollection: openshift
 
     * [23 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2326)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [18 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1826)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
         * Cluster autoscaler cluster add-on patch updates.
 
     * [16 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1626)
 
+        * Ingress ALB patch updates.
+
         * Cluster autoscaler cluster add-on patch updates.
 
     * [10 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1026)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
 
@@ -1341,29 +1321,29 @@ subcollection: openshift
 
     * [09 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb0926)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [06 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb0626)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-    * [04 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb0426)
-
-        * New! {{site.data.keyword.openshiftlong_notm}} 4.20 is available.
-
-        * New! Container network interface (CNI) selection in version 4.20 and later.
-
     * [02 February 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb0226)
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
+* [January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan26)
+
+    * [30 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan3026)
+
+        * Version 1.34 is now the default version for {{site.data.keyword.containerlong_notm}}.
+
     * [27 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2726)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [21 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2126)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
         * VPC File CSI Driver cluster add-on patch updates.
 
@@ -1373,7 +1353,7 @@ subcollection: openshift
 
     * [17 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan1726)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [14 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan1426)
 
@@ -1385,25 +1365,33 @@ subcollection: openshift
 
     * [12 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan1226)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
-    * [08 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan0826)
+    * [06 January 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan0626)
 
-        * {{site.data.keyword.openshiftlong_notm}} version 4.14 and 4.15 are no longer supported.
+        * Ingress ALB patch updates.
 
 * [December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec25)
 
     * [29 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec2925)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [16 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1625)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [12 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1225)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
+
+    * [10 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1025)
+
+        * New! {{site.data.keyword.containerlong_notm}} version 1.34.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.34 Kubernetes certification
+
+        * CoreDNS and NodeLocal DNS cache configuration changes in version 1.34 and later
 
     * [08 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0825)
 
@@ -1411,37 +1399,39 @@ subcollection: openshift
 
     * [04 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0425)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [03 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0325)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [02 December 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0225)
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
         * {{site.data.keyword.cos_full_notm}} add-on patch updates.
 
-        * Cluster autoscaler cluster add-on patch updates.
+        * Ingress ALB cluster add-on patch updates.
 
 * [November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov25)
 
-    * [27 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov2725)
-
-        * OpenShift AI cluster add-on patch updates.
-
     * [18 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1825)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [17 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1725)
 
         * {{site.data.keyword.cos_full_notm}} add-on patch updates.
 
+        * Ingress ALB cluster add-on patch updates.
+
+    * [16 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1625)
+
+        * {{site.data.keyword.containerlong_notm}} version 1.30 is unsupported.
+
     * [15 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1525)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [12 November 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1225)
 
@@ -1455,19 +1445,17 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * OpenShift AI cluster add-on patch updates.
-
 * [October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct25)
-
-    * [31 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct3125)
-
-        * {{site.data.keyword.openshiftlong_notm}} version 4.14 and 4.15 are deprecated.
-
-        * Version 4.19 is now the default version for {{site.data.keyword.openshiftlong_notm}}.
 
     * [28 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2825)
 
         * The strongSwan IPSec VPN Service is deprecated
+
+    * [27 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2725)
+
+        * {{site.data.keyword.containerlong_notm}} version 1.31 is deprecated.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.30 is deprecated.
 
     * [23 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2325)
 
@@ -1479,7 +1467,11 @@ subcollection: openshift
 
     * [21 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2125)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+    * [14 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1425)
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [13 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1325)
 
@@ -1487,19 +1479,29 @@ subcollection: openshift
 
     * [08 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0825)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
-
-        * OpenShift AI cluster add-on patch updates.
-
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [07 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0725)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+    * [06 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0625)
+
+        * Version 1.33 is now the default version for {{site.data.keyword.containerlong_notm}}.
+
+    * [03 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0325)
+
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [02 October 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0225)
 
         * CLI version `1.0.724` is available.
+
+* [September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep25)
+
+    * [30 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep3025)
+
+        * Security Bulletin: {{site.data.keyword.containerlong_notm}} is affected by Kubernetes API server security vulnerabilities
 
     * [25 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2525)
 
@@ -1507,33 +1509,25 @@ subcollection: openshift
 
     * [23 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2325)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [22 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2225)
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
         * VPC File CSI Driver cluster add-on patch updates.
 
         * IBM Storage Operator cluster add-on patch updates.
 
-    * [15 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1525)
+    * [16 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1625)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
-
-    * [12 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1225)
-
-        * OpenShift AI cluster add-on patch updates.
+        * Ingress ALB cluster add-on patch updates.
 
     * [09 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0925)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [08 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0825)
-
-        * New! {{site.data.keyword.openshiftlong_notm}} 4.19 is available.
-
-        * {{site.data.keyword.openshiftlong_notm}} 4.19 is Kubernetes certified
 
         * New! Version support timelines
 
@@ -1541,15 +1535,11 @@ subcollection: openshift
 
         * CLI version `1.0.717` is available.
 
-    * [02 September 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep0225)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
-
 * [August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug25)
 
     * [26 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2625)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [22 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2225)
 
@@ -1557,7 +1547,7 @@ subcollection: openshift
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [20 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2025)
 
@@ -1565,21 +1555,23 @@ subcollection: openshift
 
     * [19 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1925)
 
-        * OpenShift AI add-on version 417.
+        * ALB OAuth Proxy cluster add-on patch updates.
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [14 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1425)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
         * CLI version `1.0.715` is available.
+
+    * [12 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug1225)
+
+        * {{site.data.keyword.containerlong_notm}} version 1.33 Kubernetes certification
 
     * [08 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0825)
 
         * Trusted profiles
-
-    * [07 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug0725)
-
-        * Version 4.18 is now the default version for {{site.data.keyword.openshiftlong_notm}}.
 
     * [05 August 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-05aug25)
 
@@ -1591,37 +1583,45 @@ subcollection: openshift
 
     * [31 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-31july25)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
+
+        * New! {{site.data.keyword.containerlong_notm}} version 1.33.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.30 is deprecated.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.29 is unsupported.
 
     * [30 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30july25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [25 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-25july25)
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
     * [22 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-22july25)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
+
+    * [21 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-21july25)
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [18 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-18july25)
-
-        * Baremetal worker nodes for VPC are now available.
 
         * IBM Storage Operator cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
     * [17 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-17july25)
 
-        * OpenShift AI cluster add-on patch updates.
+        * Ingress ALB cluster add-on patch updates.
 
     * [15 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-15july25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [14 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-14july25)
 
@@ -1629,37 +1629,27 @@ subcollection: openshift
 
     * [01 July 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-01july25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
 * [June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jun25)
 
-    * [30 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30june25)
-
-        * New! Worker node flavors with AMD MI300x GPU support are available on an allowlist basis for VPC clusters at version 4.18 and later.
-
-    * [25 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-25june25)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
-
-    * [24 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june2425)
-
-        * {{site.data.keyword.satelliteshort}} storage template patch updates are available.
-
     * [23 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june2325)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-        * OpenShift AI cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [18 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1825)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
+
+    * [17 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1725)
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [16 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-16june25)
 
         * CLI version `1.0.706` is available.
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
         * IBM Storage Operator cluster add-on patch updates.
 
@@ -1667,43 +1657,29 @@ subcollection: openshift
 
     * [04 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-04jun25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [02 June 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-02jun25)
 
         * VPC Block CSI Driver cluster add-on patch updates.
 
+        * Ingress ALB cluster add-on patch updates.
+
 * [May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may25)
 
     * [30 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30may25)
 
-        * {{site.data.keyword.openshiftlong_notm}} 4.18 is Kubernetes certified
+        * {{site.data.keyword.containerlong_notm}} version 1.28 is unsupported.
 
-        * Versions 4.12 and 4.13 are unsupported.
+        * Ubuntu 20 is unsupported.
 
     * [28 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-28may25)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
-
-    * [27 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-27may25)
-
-        * New! {{site.data.keyword.openshiftlong_notm}} 4.18 is available.
-
-        * New! There are new default security group rules in version 4.18 and later.
-
-        * New! Intel AI Accelerators (Gaudi 3).
-
-        * New! RHEL 9 support for Satellite clusters.
-
-        * Default OS change for version 4.16.
-
-        * RHEL operating system deprecation for VPC clusters version 4.18 and later.
-
-        * {{site.data.keyword.openshiftlong_notm}} version 4.14 and 4.15 are now deprecated.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [20 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2025)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [15 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1525)
 
@@ -1715,21 +1691,23 @@ subcollection: openshift
 
     * [07 May 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-07may25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+        * Ingress ALB cluster add-on patch updates.
 
 * [April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr25)
 
     * [30 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-30april25)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
+
+    * [29 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2925)
+
+        * Istio add-on patch updates.
 
     * [27 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-27april25)
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-    * [25 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-25april25)
-
-        * OpenShift AI cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [24 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-24april25)
 
@@ -1737,75 +1715,91 @@ subcollection: openshift
 
     * [22 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-22april25)
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
-    * [16 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-16april25)
+    * [21 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-21april25)
 
-        * OpenShift AI cluster add-on patch updates.
-
-    * [14 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-14april25)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Ingress ALB cluster add-on patch updates.
 
     * [08 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-08april25)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
+    * [07 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-07april25)
+
+        * Ingress ConfigMap change log updates
+
+    * [02 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-02april25)
+
+        * Ingress ALB cluster add-on patch updates.
+
+    * [01 April 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-01april25)
+
+        * Creating Ubuntu 20 clusters or worker pools in cluster versions 1.29 - 1.31 is no longer supported.
+
 * [March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar25)
 
     * [27 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-27march25)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
-        * OpenShift AI cluster add-on patch updates.
+    * [25 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-25march25)
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [24 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-24march25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+    * [17 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-17march25)
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [13 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-13march25)
 
         * CLI version `1.0.687` is available.
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
     * [11 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-11march25)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [10 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-10mar25)
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
     * [05 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-05march25)
 
+        * Version 1.32 is now the default version for {{site.data.keyword.containerlong_notm}}.
+
         * Migrating from the Observability plug-in to {{site.data.keyword.logs_full_notm}}
 
-        * OpenShift AI cluster add-on patch updates.
+    * [04 March 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0425)
+
+        * Istio add-on patch updates.
 
 * [February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb25)
 
-    * [28 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-28february25)
+    * [26 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-26february25)
 
-        * New! OpenShift Data Foundation Regional Disaster Recovery on {{site.data.keyword.openshiftlong_notm}} clusters
-
-    * [27 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2725)
-
-        * OpenShift AI deployment during cluster creation
+        * Ingress ALB cluster add-on patch updates.
 
     * [24 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2425)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [19 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1925)
 
         * {{site.data.keyword.filestorage_vpc_full_notm}} cluster add-on patch updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [17 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1725)
 
@@ -1815,7 +1809,7 @@ subcollection: openshift
 
     * [12 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1225)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [11 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1125)
 
@@ -1829,19 +1823,19 @@ subcollection: openshift
 
         * Static Route cluster add-on patch updates.
 
-    * [04 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb0425)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
-
-    * [03 February 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb0325)
-
-        * Version 4.17 is now the default version for {{site.data.keyword.openshiftlong_notm}}.
-
 * [January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan25)
 
     * [30 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan3025)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+    * [29 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2925)
+
+        * New! {{site.data.keyword.containerlong_notm}} version 1.32.
+
+    * [28 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2825)
+
+        * Istio add-on patch updates.
 
     * [24 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2425)
 
@@ -1849,29 +1843,25 @@ subcollection: openshift
 
     * [23 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2325)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
-
-    * [21 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan2125)
-
-        * New! Red Hat OpenShift AI add-on
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [13 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan1325)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
-    * [07 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan0725)
+    * [08 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan0825)
 
-        * Portworx now supports {{site.data.keyword.openshiftlong_notm}} version 4.16 and 4.17 clusters.
+        * Ingress ALB cluster add-on patch updates.
 
     * [06 January 2025](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jan0625)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
 * [December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec24)
 
     * [16 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1624)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [11 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec1124)
 
@@ -1883,17 +1873,19 @@ subcollection: openshift
 
     * [05 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0524)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [04 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0424)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
+
+    * [03 December 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec0324)
+
+        * Istio add-on patch updates.
+
+        * Ingress ALB cluster add-on patch updates.
 
 * [November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov24)
-
-    * [22 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov2224)
-
-        * {{site.data.keyword.openshiftlong_notm}} is Kubernetes certified
 
     * [21 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov2124)
 
@@ -1901,9 +1893,9 @@ subcollection: openshift
 
     * [20 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov2024)
 
-        * {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
+        * Ubuntu 24 is now the default operating system for {{site.data.keyword.containerlong_notm}} versions 1.29 and 1.30.
 
-        * {{site.data.keyword.openshiftlong_notm}} 4.17 is available.
+        * {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
 
     * [19 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1924)
 
@@ -1911,51 +1903,63 @@ subcollection: openshift
 
     * [18 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1824)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [14 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1424)
 
-        * Secure by default networking can now be enabled on VPC clusters that were created before 4.15.
+        * Secure by default networking can now be enabled on VPC clusters that were created before 1.30.
 
         * CLI version `1.0.673` is available.
 
     * [13 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov1324)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [07 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0724)
 
-        * New! A new tutorial is available for {{site.data.keyword.openshiftlong_notm}} that covers how to migrate from a private service endpoint allowlist (PSE) to context based restrictions (CBR).
+        * New! A new tutorial is available for {{site.data.keyword.containerlong_notm}} that covers how to migrate from a private service endpoint allowlist (PSE) to context based restrictions (CBR).
 
     * [05 November 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-nov0524)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
+
+* [October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct24)
+
+    * [31 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct3124)
+
+        * ALB OAuth Proxy cluster add-on patch updates.
+
+        * Version 1.31 is now the default version for {{site.data.keyword.containerlong_notm}}.
 
     * [30 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct3024)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
-        * IBM Cloud Image Key Synchronizer cluster add-on patch updates.
-
-    * [28 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2824)
-
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Ingress ALB updates.
 
     * [21 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct2124)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs are available.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
     * [17 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1724)
 
-        * Red Hat Enterprise Linux 9 is now available for {{site.data.keyword.openshiftlong_notm}} clusters version 4.16 and later
+        * Ingress ALB cluster add-on patch updates.
+
+    * [11 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1124)
+
+        * Istio add-on patch update `1.22.5` has been reverted.
+
+    * [10 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct1024)
+
+        * Istio add-on patch updates.
 
     * [09 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0924)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * Ubuntu 20 for {{site.data.keyword.containerlong_notm}} clusters is deprecated and support ends on 31 May 2025.
+
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [07 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0724)
-
-        * Version 4.16 is now the default version for {{site.data.keyword.openshiftlong_notm}}.
 
         * New! The `gx3d.160x1792.8h100` worker node flavor with H100 GPU support is available for VPC clusters.
 
@@ -1969,6 +1973,10 @@ subcollection: openshift
 
         * Static route add-on version patch update.
 
+    * [01 October 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-oct0124)
+
+        * New! The {{site.data.keyword.cos_full_notm}} cluster add-on is available in Beta for allowlisted accounts.
+
 * [September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep24)
 
     * [26 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2624)
@@ -1977,19 +1985,37 @@ subcollection: openshift
 
     * [25 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2524)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [24 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2424)
+
+        * Ubuntu 24 is now available for {{site.data.keyword.containerlong_notm}} clusters.
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
     * [23 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-23september24)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * Ingress ALB cluster add-on patch updates.
+
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
+
+    * [20 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep2024)
+
+        * {{site.data.keyword.containerlong_notm}} version 1.31 Kubernetes certification
+
+        * Istio add-on version `1.23.1` is available.
 
     * [18 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1824)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI plug-in version `1.0.665` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI plug-in version `1.0.665` is available.
+
+        * New! {{site.data.keyword.containerlong_notm}} version 1.31.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.28 is deprecated.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.27 is unsupported.
+
+        * Istio add-on version `1.22.4` is available.
 
     * [16 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1624)
 
@@ -1997,25 +2023,15 @@ subcollection: openshift
 
     * [12 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1224)
 
-        * New! NVIDIA H100 GPU support. You can now create VPC clusters with worker nodes that have NVIDIA H100 GPUs.
+        * Ingress ALB patch updates.
 
     * [10 September 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-sep1024)
 
         * CLI version `1.0.657` is available.
 
-        * {{site.data.keyword.openshiftlong_notm}} is Kubernetes certified
-
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
 * [August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug24)
-
-    * [30 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug3024)
-
-        * {{site.data.keyword.openshiftlong_notm}} 4.16 is available.
-
-        * New! Upgrade status command.
-
-        * {{site.data.keyword.openshiftlong_notm}} version 4.12 and 4.13 are deprecated.
 
     * [29 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2924)
 
@@ -2023,7 +2039,11 @@ subcollection: openshift
 
     * [28 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2824)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
+
+    * [27 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-27august24)
+
+        * Ingress ALB cluster add-on patch updates.
 
     * [26 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2624)
 
@@ -2031,7 +2051,7 @@ subcollection: openshift
 
         * Storage Operator cluster add-on patch update.
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [23 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2324)
 
@@ -2041,29 +2061,31 @@ subcollection: openshift
 
         * New audit events for cluster operations
 
+    * [20 August 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-aug2024)
+
+        * Istio add-on versions `1.22.3`, `1.21.5`, and `1.20.8` are available.
+
 * [July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-jul24)
 
     * [31 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july3124)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
     * [29 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july2924)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [17 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1724)
 
         * {{site.data.keyword.cos_full_notm}} plug-in updates.
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.640` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.640` is available.
 
     * [15 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1524)
 
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
-
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
         * {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
 
@@ -2071,23 +2093,25 @@ subcollection: openshift
 
         * Storage Operator cluster add-on patch update.
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
-
-        * OpenShift Data Foundation cluster add-on patch updates.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
     * [12 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1224)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.638` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.638` is available.
+
+    * [11 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1124)
+
+        * Ingress ALB updates are available for {{site.data.keyword.containerlong_notm}}.
 
     * [10 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july1024)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.635` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.635` is available.
 
     * [9 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july924)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.632` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.632` is available.
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [3 July 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-july324)
 
@@ -2097,13 +2121,17 @@ subcollection: openshift
 
     * [24 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june2424)
 
-        * Storage optimized flavors for {{site.data.keyword.openshiftlong_notm}} VPC clusters
+        * Version 1.30 is the default version for {{site.data.keyword.containerlong_notm}}.
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.630` is available.
+        * Ubuntu 24 in Beta
+
+        * Storage optimized flavors for {{site.data.keyword.containerlong_notm}} VPC clusters
+
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.630` is available.
 
     * [21 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june2124)
 
-        * Cluster autoscaler add-on patch updates for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_notm}}.
 
         * {{site.data.keyword.block_storage_is_short}} add-on patch updates.
 
@@ -2111,19 +2139,21 @@ subcollection: openshift
 
     * [20 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june2024)
 
-        * Cluster autoscaler add-on patch update for {{site.data.keyword.openshiftlong_notm}}.
+        * Cluster autoscaler add-on patch update for {{site.data.keyword.containerlong_notm}}.
+
+        * Ingress ALB updates are available for {{site.data.keyword.containerlong_notm}}.
+
+        * Istio add-on versions `1.22.1` is available.
 
     * [19 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1924)
 
-        * {{site.data.keyword.openshiftlong_notm}} master and worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} master and worker node fix packs.
+
+        * Istio add-on versions `1.21.3` and `1.20.7` are available.
 
     * [17 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1724)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.628` is available.
-
-    * [12 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june1224)
-
-        * Version 4.15 is the default version for {{site.data.keyword.openshiftlong_notm}}.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.628` is available.
 
     * [5 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june0524)
 
@@ -2131,19 +2161,39 @@ subcollection: openshift
 
     * [4 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june0424)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
-        * Image Key Synchronizer add-on patch update.
+        * ALB OAuth Proxy add-on patch updates.
+
+    * [3 June 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-june0324)
+
+        * {{site.data.keyword.containerlong_notm}} version 1.26 is no longer supported.
+
+* [May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may24)
+
+    * [30 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may3024)
+
+        * Ingress ALB updates are available for {{site.data.keyword.containerlong_notm}}.
 
     * [29 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2924)
 
-        * GPU worker node flavors with Red Hat Enterprise Linux CoreOS (RHCOS).
+        * New! {{site.data.keyword.containerlong_notm}} version 1.30.
 
-        * {{site.data.keyword.openshiftlong_notm}} master packs.
+        * {{site.data.keyword.containerlong_notm}} version 1.30 Kubernetes certification
+
+        * Important networking changes for {{site.data.keyword.containerlong_notm}} VPC clusters created at version 1.30.
+
+        * Important changes to the default cluster provisioning behavior for new VPC clusters beginning with version 1.30.
+
+        * Managing outbound traffic protection in new version 1.30 VPC clusters.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.27 is deprecated.
+
+        * {{site.data.keyword.containerlong_notm}} master fix packs.
 
     * [23 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may2324)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [10 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may1024)
 
@@ -2151,79 +2201,83 @@ subcollection: openshift
 
         * {{site.data.keyword.filestorage_vpc_full_notm}} add-on patch update.
 
-        * OpenShift Data Foundation add-on version `4.15.0` is available.
-
-    * [09 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0924)
-
-        * {{site.data.keyword.openshiftlong_notm}} master fix packs.
+        * Istio add-on version `1.19` is no longer supported.
 
     * [08 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0824)
 
-        * Image Key Synchronizer add-on patch update.
+        * Istio add-on versions `1.21.2` and `1.20.6` are available.
+
+        * ALB OAuth Proxy add-on patch updates.
 
     * [07 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0724)
 
-        * {{site.data.keyword.openshiftlong_notm}} worker node fix packs.
+        * {{site.data.keyword.containerlong_notm}} worker node fix packs.
 
     * [05 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0524)
 
-        * {{site.data.keyword.openshiftlong_notm}} cluster autoscaler add-on patch updates.
+        * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch updates.
 
     * [02 May 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-may0224)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.618` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.618` is available.
+
+* [April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr24)
+
+    * [29 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2924)
+
+        * Ingress ConfigMap update
 
     * [24 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr2424)
 
-        * {{site.data.keyword.openshiftlong_notm}} 4.15 is available.
+        * {{site.data.keyword.containerlong_notm}} master and worker node fix packs.
 
-        * Important networking changes for {{site.data.keyword.openshiftlong_notm}} VPC clusters created with version 4.15.
-
-        * Important changes to the default cluster provisioning behavior for new VPC clusters beginning with version 4.15.
-
-        * Managing outbound traffic protection in new version 4.15 VPC clusters.
-
-        * Red Hat CoreOS worker nodes are available for new VPC clusters beginning with version 4.15.
-
-        * {{site.data.keyword.openshiftlong_notm}} master and worker node fix packs.
+        * Istio add-on versions `1.21.1`, `1.20.5`, and `1.19.9` are available.
 
         * {{site.data.keyword.cos_full_notm}} plug-in version `2.2.25`.
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.617` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.617` is available.
 
     * [18 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr1824)
 
-        * {{site.data.keyword.openshiftlong_notm}} CLI version `1.0.613` is available.
+        * {{site.data.keyword.containerlong_notm}} CLI version `1.0.613` is available.
 
     * [09 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0924)
 
-        * Worker node fix packs are available {{site.data.keyword.openshiftlong_notm}}.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [03 April 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-apr0324)
 
-        * {{site.data.keyword.openshiftlong_notm}} cluster autoscaler add-on patch updates.
+        * Istio add-on patch updates.
+
+        * ALB OAuth Proxy add-on patch updates.
+
+        * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch updates.
 
         * Version 1.0.9 of the cluster autoscaler add-on is deprecated with an end of support date of 30 April 2024.
 
-        * Image Key Synchronizer add-on patch update.
+        * ALB OAuth Proxy cluster add-on patch updates.
 
 * [March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar24)
 
     * [27 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar2724)
 
-        * Master patch updates for {{site.data.keyword.openshiftlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
+        * Master patch updates for {{site.data.keyword.containerlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
 
     * [25 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar2524)
 
-        * Worker node fix packs are available {{site.data.keyword.openshiftlong_notm}}.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
         * New! NVIDIA L40 GPU support. You can now create VPC clusters with worker nodes which have NVIDIA L40 GPUs.
 
+    * [18 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1824)
+
+        * Ingress ALB updates are available for {{site.data.keyword.containerlong_notm}}.
+
     * [15 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar1524)
 
-        * Worker node fix packs are available {{site.data.keyword.openshiftlong_notm}}.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
-        * Version 4.14 the default version for {{site.data.keyword.openshiftlong_notm}}.
+        * Version 1.29 is the default version for {{site.data.keyword.containerlong_notm}}.
 
     * [08 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0824)
 
@@ -2231,13 +2285,9 @@ subcollection: openshift
 
         * {{site.data.keyword.filestorage_vpc_full_notm}} add-on patch update.
 
-    * [07 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0724)
-
-        * Version 4.11 is no longer supported.
-
     * [06 March 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-mar0624)
 
-        * {{site.data.keyword.openshiftlong_notm}} version 4.10 is no longer supported.
+        * Istio add-on versions `1.20.3` and `1.19.7` are available.
 
         * CLI version `1.0.601` is available.
 
@@ -2245,23 +2295,21 @@ subcollection: openshift
 
     * [28 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2824)
 
-        * {{site.data.keyword.openshiftlong_notm}} cluster autoscaler version 1.2.1 is available.
+        * {{site.data.keyword.containerlong_notm}} cluster autoscaler version 1.2.1 is available.
 
-        * Operators FAQ
-
-        * Enable remote health monitoring with Telemetry
-
-        * Master patch updates for {{site.data.keyword.openshiftlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
+        * Master patch updates for {{site.data.keyword.containerlong_notm}} clusters. Master patches are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the change logs for your cluster version.
 
     * [27 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2724)
 
-        * Worker node fix packs are available {{site.data.keyword.openshiftlong_notm}}.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
         * CLI version `1.0.597` is available.
 
     * [26 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2624)
 
         * New! NVIDIA L4 GPU support. You can now create VPC clusters with worker nodes which have NVIDIA L4 GPUs.
+
+        * Ingress ALB patch updates `1.9.4_6376_iks`, `1.8.4_6375_iks`, and `1.6.4_6374_iks` for {{site.data.keyword.containerlong_notm}}.
 
         * New worker node flavors are available with L4 GPUs.
 
@@ -2271,15 +2319,33 @@ subcollection: openshift
 
     * [21 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb2124)
 
-        * {{site.data.keyword.openshiftlong_notm}} cluster autoscaler add-on patch updates `1.0.9_377` and `1.2.0_365`.
+        * Kubernetes version 1.29 certification
+
+        * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch updates `1.0.9_377` and `1.2.0_365`.
+
+    * [19 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1924)
+
+        * Ingress ALB versions `1.9.4_6359_iks` and `1.8.4_6363_iks` are available for {{site.data.keyword.containerlong_notm}}.
 
     * [16 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1624)
 
-        * {{site.data.keyword.openshiftlong_notm}} cluster autoscaler add-on patch update `1.1.0_362`.
+        * {{site.data.keyword.containerlong_notm}} cluster autoscaler add-on patch update `1.1.0_362`.
+
+    * [14 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1424)
+
+        * New! {{site.data.keyword.containerlong_notm}} version 1.29.
+
+        * Master fix pack `1.29.1_1524` and worker node fix pack `1.29.1_1525`.
+
+        * Starting with {{site.data.keyword.containerlong_notm}} version 1.29, Calico components run in the `calico-system` namespace and the Tigera operator components run in the `tigera-operator` namespace.
+
+        * {{site.data.keyword.containerlong_notm}} version 1.26 is deprecated.
 
     * [13 February 2024](/docs/openshift?topic=openshift-openshift-relnotes#openshift-feb1324)
 
-        * Worker node fix packs are available {{site.data.keyword.openshiftlong_notm}}.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
+
+        * Ingress ALB versions `1.9.4_6346_iks`, `1.8.4_6345_iks`, `1.6.4_6344_iks` are available for {{site.data.keyword.containerlong_notm}}.
 
 
 ## Container tutorials
@@ -8977,6 +9043,8 @@ subcollection: openshift
 
 * [Version 2.17.0](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2.17.0)
 
+    * [22 December 2026, Version 2.17.0 - 2.17.11](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21711)
+
     * [01 December 2026, Version 2.17.0 - 2.17.10](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21710)
 
     * [27 October 2026, Version 2.17.0 - 2.17.9](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2179)
@@ -8998,6 +9066,8 @@ subcollection: openshift
     * [04 August 2026, Version 2.17.0 - 2.17.2](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2172)
 
 * [Version 2.16.0](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-2.16.0)
+
+    * [22 December 2026, Version 2.16.0 - 2.16.22](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21622)
 
     * [01 December 2026, Version 2.16.0 - 2.16.21](/docs/openshift?topic=openshift-cl-add-ons-acm#cl-add-ons-acm-21621)
 
@@ -9380,6 +9450,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-supported-versions)
 
 * [Version 1.0](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
+
+    * [22 December 2026, Version 1.0 - v1.0.74_389901937](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1074_389901937)
 
     * [12 December 2026, Version 1.0 - v1.0.72_388064304](/docs/openshift?topic=openshift-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1072_388064304)
 
@@ -10003,6 +10075,8 @@ subcollection: openshift
 
 * [Version 5.2](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-5.2)
 
+    * [21 December 2026, Version 5.2 - v5.2.66_389482961](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5266_389482961)
+
     * [23 October 2026, Version 5.2 - v5.2.65_379715753](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5265_379715753)
 
     * [12 October 2026, Version 5.2 - v5.2.64_375350429](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5264_375350429)
@@ -10062,6 +10136,8 @@ subcollection: openshift
     * [17 February 2025, Version 5.2 - 5.2.31_687](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-5231_687)
 
 * [Version 5.1](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-5.1)
+
+    * [21 December 2026, Version 5.1 - v5.1.66_389509907](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5166_389509907)
 
     * [23 October 2026, Version 5.1 - v5.1.65_379715791](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5165_379715791)
 
@@ -10144,6 +10220,8 @@ subcollection: openshift
 * [Supported versions](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [22 December 2026, Version 2.0 - v2.0.66_389889489](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2066_389889489)
 
     * [12 December 2026, Version 2.0 - v2.0.65_388064980](/docs/openshift?topic=openshift-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2065_388064980)
 
@@ -10251,8 +10329,6 @@ subcollection: openshift
     * [Classic regions with multiple data centers](/docs/openshift?topic=openshift-regions-and-zones#zones-mz)
 
     * [Classic regions with one data center](/docs/openshift?topic=openshift-regions-and-zones#zones-sz)
-
-* [{{site.data.keyword.satelliteshort}} regions](/docs/openshift?topic=openshift-regions-and-zones#sat-regions-openshift)
 
 * [Where are the resources?](/docs/openshift?topic=openshift-regions-and-zones#regions_resources)
 

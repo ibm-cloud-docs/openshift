@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, IBM Object CSI Driver
@@ -43,6 +43,8 @@ ibmcloud oc cluster addon versions
 |---|---|
 | `1.0` | `>=4.18.0 <4.23.0` |
 {: caption="Supported IBM Object CSI Driver add-on versions" caption-side="bottom"}
+
+
 
 Review the version history for IBM Object CSI Driver.
 {: shortdesc}

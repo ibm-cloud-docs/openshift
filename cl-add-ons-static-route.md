@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, Static Route
@@ -43,6 +43,8 @@ ibmcloud oc cluster addon versions
 |---|---|
 | `1.0.0` | `>=4.11.0 <4.23.0` |
 {: caption="Supported Static Route add-on versions" caption-side="bottom"}
+
+
 
 Review the version history for Static Route.
 {: shortdesc}

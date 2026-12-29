@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-12-29"
 
 
-keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, node scaling, ca, autoscaler
+keywords: openshift, {{site.data.keyword.containerlong_notm}}, kubernetes, node scaling, ca, autoscaler
 
 subcollection: openshift
 
@@ -21,11 +21,11 @@ subcollection: openshift
 
 Review the classic worker node flavors by metro.
 
-The flavors listed here might differ from what is actually available for your cluster. You can find a list of available flavors specific to your clusters by running **`ibmcloud oc flavor ls`** [command](/docs/openshift?topic=openshift-kubernetes-service-cli#flavor-ls-cli) or review the list of flavors when creating a cluster in the console.
+The flavors listed here might differ from what is actually available for your cluster. You can find a list of available flavors specific to your clusters by running **`ibmcloud ks flavor ls`** [command](/docs/openshift?topic=openshift-kubernetes-service-cli#flavor-ls-cli) or review the list of flavors when creating a cluster in the console.
 
 These conditions might impact cluster flavor availability:
 - **Operating system specifications**: Some flavors have specific operating system requirements. When selecting a flavor in the console, make sure that you have the correct zone and operating system selections for your needs.
-- **Pricing**: For pricing information, see the [{{site.data.keyword.openshiftlong_notm}} console](https://cloud.ibm.com/containers/cluster-management/catalog/pricing?platformType=openshift){: external}.
+- **Pricing**: For pricing information, see the [{{site.data.keyword.containerlong_notm}} console](https://cloud.ibm.com/openshift/cluster-management/catalog/pricing?platformType=kubernetes){: external}.
 
 
 
