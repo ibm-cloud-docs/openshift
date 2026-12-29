@@ -33,18 +33,14 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 {: #openshift-dec2826}
 {: release-note}
 
-Add-on ACM version `2.16.0` is available.
-:   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
+A patch is available for ACM versions `2.16` and `2.17`.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-acm).
 
-Add-on ACM version `2.17.0` is available.
-:   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
+A patch is available for Image Key Synchronizer version `1.0`.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-ibm-cloud-image-key-synchronizer).
 
-Add-on Image Key Synchronizer version `1.0.0` is available.
-:   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
-
-Add-on OpenShift AI add-on updates are available.
-:   For more information, see the [add-on change log](/docs/openshift?topic=openshift-cl-add-ons).
-
+A patch is available for OpenShift AI versions `417` and `418`.
+:   For more information, see the [change log](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai).
 
 ### 22 December 2026
 {: #openshift-dec2226}
