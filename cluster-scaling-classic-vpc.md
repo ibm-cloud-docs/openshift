@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, node scaling, ca, autoscaler, openshift
@@ -99,8 +99,8 @@ When you [create a worker pool](/docs/openshift?topic=openshift-add-workers-vpc)
 Autoscaling GPU worker nodes is supported with cluster autoscaler version 1.2.4 and later and with NVIDIA GPU and Intel Gaudi worker node flavors. Scale up happens when a pod goes into pending state due to GPU resource crunch. The autoscaler then scales up the cluster by adding more nodes. Scale down happens when the utilization goes below the configured `scaleDownGPUUtilizationThreshold`. When this happens, the node is considered for scale down.
 
 Before you use GPU worker nodes with the cluster autoscaler, review the GPU worker node prerequisites:
-- **NVIDIA GPU**: Follow the [NVIDIA GPU prerequisites](/docs/containers?topic=containers-deploy_app#gpu-prereqs) to prepare your worker nodes.
-- **Intel Gaudi**: Follow the Intel Gaudi prerequisites for [{{site.data.keyword.containerlong_notm}}](/docs/containers?topic=containers-deploy_app#gpu-prereqs) or [{{site.data.keyword.openshiftlong_notm}}](/docs/openshift?topic=openshift-deploy_app) to prepare your worker nodes.
+- **NVIDIA GPU**: Follow the [NVIDIA GPU prerequisites](/docs/openshift?topic=openshift-deploy_app#gpu-prereqs) to prepare your worker nodes.
+- **Intel Gaudi**: Follow the Intel Gaudi prerequisites for [{{site.data.keyword.containerlong_notm}}](/docs/openshift?topic=openshift-deploy_app#gpu-prereqs) or [{{site.data.keyword.openshiftlong_notm}}](/docs/openshift?topic=openshift-deploy_app) to prepare your worker nodes.
 
 ### What are the limitations when using GPU flavors with the cluster autoscaler?
 {: #scaling-gpus-limitations}
@@ -177,7 +177,7 @@ Before you install the {{site.data.keyword.cloud_notm}} cluster autoscaler add-o
 The cluster autoscaler add-on is not supported for baremetal worker nodes.
 {: important}
 
-If you plan to autoscale worker pools that use GPU flavors (NVIDIA or Intel Gaudi), complete the GPU worker node prerequisites before you enable autoscaling. For NVIDIA GPUs, see [GPU prerequisites](/docs/containers?topic=containers-deploy_app#gpu-prereqs). For Intel Gaudi, see the prerequisites for [{{site.data.keyword.containerlong_notm}}](/docs/containers?topic=containers-deploy_app#gpu-prereqs) or [{{site.data.keyword.openshiftlong_notm}}](/docs/openshift?topic=openshift-deploy_app). Review the [known limitations for GPU autoscaling](#scaling-gpus) before you proceed.
+If you plan to autoscale worker pools that use GPU flavors (NVIDIA or Intel Gaudi), complete the GPU worker node prerequisites before you enable autoscaling. For NVIDIA GPUs, see [GPU prerequisites](/docs/openshift?topic=openshift-deploy_app#gpu-prereqs). For Intel Gaudi, see the prerequisites for [{{site.data.keyword.containerlong_notm}}](/docs/openshift?topic=openshift-deploy_app#gpu-prereqs) or [{{site.data.keyword.openshiftlong_notm}}](/docs/openshift?topic=openshift-deploy_app). Review the [known limitations for GPU autoscaling](#scaling-gpus) before you proceed.
 {: important}
 
 1. Before you begin, [Install the required CLI and plug-ins](/docs/cli?topic=cli-getting-started).

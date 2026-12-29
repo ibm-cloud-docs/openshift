@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 keywords: vpc, image pull, qps exceeded, bandwidth, worker nodes, secondary storage
 
@@ -90,13 +90,13 @@ This command shows how long each image pull took, helping you identify slow pull
 
 The recommended solution is to use worker pools with secondary storage attached. Secondary storage with `10iops-tier` provides dedicated I/O bandwidth that doesn't compete with the boot disk, resulting in much higher throughput for concurrent image pulls and faster pod startup times.
 
-1. [Create a new worker pool](/docs/containers?topic=containers-add-workers-vpc) with secondary storage.
+1. [Create a new worker pool](/docs/openshift?topic=openshift-add-workers-vpc) with secondary storage.
     - When you create a new worker pool, select a flavor with secondary storage.
     - Use one of the `10iops-tier` storage options for optimal performance.
 
-2. [Migrate your workloads](/docs/containers?topic=containers-update_app#app_rolling) to the new pool.
+2. [Migrate your workloads](/docs/openshift?topic=openshift-update_app#app_rolling) to the new pool.
 
-3. [Drain and remove the old worker pool](/docs/containers?topic=containers-kubernetes-service-cli#worker-pool-rm-cli) after migration is complete.
+3. [Drain and remove the old worker pool](/docs/openshift?topic=openshift-kubernetes-service-cli#worker-pool-rm-cli) after migration is complete.
 
 
 

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, openshift
@@ -311,7 +311,7 @@ Before you begin:
 You can remove storage from your worker node by using the `ibmcloud oc storage attachment rm` command.
 {: shortdesc}
 
-[Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+[Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. List your storage volumes and note the ID of the volume to remove.
     ```sh

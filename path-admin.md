@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, red hat, red hat openshift, admin
@@ -62,7 +62,7 @@ For virtualization workloads, consider [OpenShift Virtualization Service](/docs/
     2. Optionally set up [automated deployments with the API](/docs/openshift?topic=openshift-cs_api_install). As you work with your cluster, refer to the [IBM Cloud Kubernetes Service API reference](/docs/apis/kubernetes/containers-v1-v2) and [Community Kubernetes API reference](https://kubernetes.io/docs/reference/){: external}.
 3. **Cluster deployment**:
     1. [Create the cluster](/docs/openshift?topic=openshift-clusters). For virtualization workloads, see [Creating a Virtualization Service cluster](/docs/openshift?topic=openshift-rovs-getting-started).
-    2. After the cluster is ready, [access your cluster](/docs/containers?topic=containers-access_cluster).
+    2. After the cluster is ready, [access your cluster](/docs/openshift?topic=openshift-access_cluster).
     3. Spread your cluster across availability zones [adding worker nodes to Classic clusters](/docs/openshift?topic=openshift-add-workers-classic) or [adding worker nodes to VPC clusters](/docs/openshift?topic=openshift-add-workers-vpc). 
 4. **User access**:
     * Make sure that your authorized cluster users can now also access the cluster by planning your user access strategy.
@@ -151,7 +151,7 @@ Enhance cluster capabilities by integrating various external services and catalo
 {: shortdesc}
 
 1. **Review supported integrations**:
-    - [All supported integrations](/docs/containers?topic=containers-supported_integrations)
+    - [All supported integrations](/docs/openshift?topic=openshift-ibm-3rd-party-integrations)
     - [{{site.data.keyword.openshiftlong_notm}} partners](/docs/openshift?topic=openshift-ibm-3rd-party-integrations)
 
     - [{{site.data.keyword.cloud_notm}} services and third-party integrations](/docs/openshift?topic=openshift-ibm-3rd-party-integrations)

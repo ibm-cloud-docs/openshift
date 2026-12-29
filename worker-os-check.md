@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, allowlist, operating system, rhel, ubuntu
@@ -38,7 +38,7 @@ Review the following steps to check your {{site.data.keyword.openshiftlong_notm}
 
 Log in to your cluster to check your cluster version.
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 1. List your clusters and review the output.
     ```sh
     ibmcloud oc cluster ls
@@ -57,7 +57,7 @@ Log in to your cluster to check your cluster version.
 
 Log in to your cluster to check your cluster version.
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 1. Get your cluster ID.
     ```sh
     ibmcloud oc cluster ls
@@ -106,7 +106,7 @@ Kubernetes Version: v1.35.2
 When you create a worker pool, you choose the flavor, which describes the operating system along with the compute resources of the worker nodes.
 
 You can also log in to your cluster to check the operating system of the worker nodes.
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 2. List your worker nodes.
     ```sh
     oc get nodes

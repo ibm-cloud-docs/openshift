@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, containers, openshift
@@ -95,7 +95,7 @@ To review the results of the CIS Kubernetes benchmark for Section 4: Worker node
 These steps apply to clusters that run {{site.data.keyword.redhat_openshift_notm}} version 4.5 or later only.
 {: note}
 
-Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Create a project for the resources to run the benchmark.
     ```sh

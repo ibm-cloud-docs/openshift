@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, {{site.data.keyword.openshiftlong_notm}}, kubernetes, infrastructure, rbac, policy, role-based access control
@@ -85,7 +85,7 @@ To prevent breaking changes, don't change the predefined `view`, `edit`, `admin`
     - Create a cluster role, and apply it with a role binding. This option is useful for controlling access to general resources in one namespace, like pods.
 - **Cluster-wide access**: To allow a user or an access group to access cluster-wide resources or resources in all namespaces, create a cluster role, and apply it with a cluster role binding. This option is useful for controlling access to resources that are not scoped to namespaces, like worker nodes, or resources in all namespaces in your cluster, like pods in each namespace.
 
-- [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+- [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 - Ensure that you have the [**Manager** IAM service access role for all namespaces](/docs/openshift?topic=openshift-iam-platform-access-roles) or the **Administrator** platform role.
 - To assign access to individual users or users in an access group, ensure that the user or group has been assigned at least one IAM platform access role at the {{site.data.keyword.openshiftlong_notm}} service level.
 
@@ -269,7 +269,7 @@ Before you begin: [Access your {{site.data.keyword.redhat_openshift_notm}} clust
     ```
     {: pre}
 
-3. Follow up with users that have the `admin` cluster role. Ask them to [refresh their cluster configuration](/docs/containers?topic=containers-access_cluster) and test the action, such as `oc top pods`.
+3. Follow up with users that have the `admin` cluster role. Ask them to [refresh their cluster configuration](/docs/openshift?topic=openshift-access_cluster) and test the action, such as `oc top pods`.
 
 
 ## Checking RBAC roles

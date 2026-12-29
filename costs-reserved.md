@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-29"
 
 keywords: openshift, reservations, worker node, unsupported, end of support
 
@@ -35,7 +35,7 @@ Before you begin
    2. Click each reservation to view the contracts and their expiration dates in the **Contracts** section.
 
 2. Create a new worker pool that does not use a reservation. For more information, see the documentation for your service.
-   - [Adding worker nodes to classic clusters in {{site.data.keyword.containerlong_notm}}](/docs/containers?topic=containers-add-workers-classic#add_pool)
+   - [Adding worker nodes to classic clusters in {{site.data.keyword.containerlong_notm}}](/docs/openshift?topic=openshift-add-workers-classic#add_pool)
    - [Adding worker nodes to classic clusters in {{site.data.keyword.openshiftlong_notm}}](/docs/openshift?topic=openshift-add-workers-classic#add_pool)
 
 3. Migrate your workloads from the reserved worker pool to the new worker pool. Use labels or node selectors to reschedule your existing workloads to the new worker pool.
@@ -66,6 +66,6 @@ Before you begin, make sure that you have the following roles in {{site.data.key
 ## Next steps
 {: #reservations-next}
 
-- [Add worker nodes to classic clusters in {{site.data.keyword.containerlong_notm}}](/docs/containers?topic=containers-add-workers-classic)
+- [Add worker nodes to classic clusters in {{site.data.keyword.containerlong_notm}}](/docs/openshift?topic=openshift-add-workers-classic)
 - [Add worker nodes to classic clusters in {{site.data.keyword.openshiftlong_notm}}](/docs/openshift?topic=openshift-add-workers-classic)
 - [Plan your cluster for high availability](/docs/openshift?topic=openshift-iks-ha-dr)

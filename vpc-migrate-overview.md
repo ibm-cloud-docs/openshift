@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-29"
 
 keywords: openshift, classic, vpc, migrate, migration, overview, replatform, limitations, add-ons, version support, eligible clusters
 
@@ -111,27 +111,10 @@ The migration service migrates a subset of managed add-ons. You must re-enable t
 | `cluster-autoscaler` | Yes | No action required. |
 | `image-key-synchronizer` | Yes | No action required. |
 | `static-route` | Yes | No action required. |
-| `alb-oauth-proxy` | No | Re-enable the add-on after migration and reconfigure your App ID credentials. Workloads that use the ALB OAuth Proxy do not function until you re-enable it. See [Enabling the ALB OAuth Proxy add-on](/docs/openshift?topic=openshift-cl-add-ons-alb-oauth-proxy). |
-| `istio` | No | Re-enable the add-on after migration. Pods in Istio-managed namespaces might fail to start until you re-enable Istio and reapply the namespace label. See [Setting up Istio](/docs/openshift?topic=openshift-cl-add-ons-istio). |
-{: caption="Add-on migration behavior for Kubernetes clusters" caption-side="bottom"}
-{: class="simple-tab-table"}
-{: tab-title="Kubernetes"}
-{: tab-group="vpc-migrate-addons"}
-{: #vpc-migrate-addons-k8s}
-
-| Add-on | Migrated automatically? | What you need to do |
-|--------|-------------------------|---------------------|
-| `cluster-autoscaler` | Yes | No action required. |
-| `image-key-synchronizer` | Yes | No action required. |
-| `static-route` | Yes | No action required. |
 | `openshift-data-foundation` | No | Install ODF on the VPC cluster before you start the workload migration step. See [VPC: Installing ODF](/docs/openshift?topic=openshift-deploy-odf-vpc). |
 | `openshift-ai` | No | Reinstall the add-on after migration. OpenShift AI workloads that use cluster-local services are unavailable until you reinstall it. See [Setting up OpenShift AI](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai). |
 | `hpcs-router` | No | Re-enable the add-on by running the [`ibmcloud oc cluster addon enable hpcs-router`](/docs/openshift?topic=openshift-kubernetes-service-cli#cluster-addon-enable-hpcs-router-cli) command, and update the instance bindings after migration. Workloads that rely on HPCS-managed secrets cannot retrieve keys until you do. |
 {: caption="Add-on migration behavior for OpenShift clusters" caption-side="bottom"}
-{: class="simple-tab-table"}
-{: tab-title="OpenShift"}
-{: tab-group="vpc-migrate-addons"}
-{: #vpc-migrate-addons-openshift}
 
 The `vpc-file-csi-driver` add-on is not present on Classic clusters. The migration tool enables it by default on the VPC cluster.
 {: note}

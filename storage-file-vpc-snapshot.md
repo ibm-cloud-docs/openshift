@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, containers, file storage for vpc, snapshots, create snapshot
@@ -43,7 +43,7 @@ If the PVC (file share) is deleted, then all the corresponding snapshots owned b
 Create an example Persistent Volume Claim (PVC) and deploy a pod that references that claim. 
 {: shortdesc}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Verify that the add-on state is `normal` and the status is `Ready`.
     
@@ -327,7 +327,7 @@ After you deploy the volume snapshot, you can restore data to a new volume by us
 
 Complete the following steps to restore a static snapshot.
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Get snapshot CRN using
     ```sh

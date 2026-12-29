@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift
@@ -50,7 +50,7 @@ You can [delete your existing worker pool](/docs/openshift?topic=openshift-kuber
 
 Alternatively, you can keep your existing worker pool by ordering new VLANs and using them to create new worker nodes in the pool.
 
-Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Get the zones that you need new VLAN IDs for by noting the **Location** in the following command output.
 

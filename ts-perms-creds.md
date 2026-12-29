@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, openshift, user permissions, infrastructure credentials
@@ -88,7 +88,7 @@ There are multiple reasons why this can occur.
 The account owner must set up the infrastructure account credentials properly. The credentials depend on what type of infrastructure account you are using.
 {: tsResolve}
 
-Before you begin, [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster).
+Before you begin, [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster).
 
 1. Identify what user credentials are used for the region and resource group's infrastructure permissions.
     1. Check the API key for a region and resource group of the cluster.

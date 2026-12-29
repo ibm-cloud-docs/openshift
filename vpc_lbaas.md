@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-23"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, openshift, app protocol, application protocol
@@ -84,7 +84,7 @@ The following diagram illustrates how a user accesses an app from the internet t
 Set up a layer-7, multizone [Application Load Balancer for VPC](/docs/vpc?topic=vpc-load-balancers) (VPC ALB) to serve as the external entry point for incoming requests to an app in your cluster.
 {: shortdesc}
 
-Do not confuse the Application Load Balancer for VPC with {{site.data.keyword.openshiftlong_notm}} Ingress applications load balancers. Application Load Balancers for VPC (VPC ALBs) run outside your cluster in your VPC and are configured by Kubernetes `LoadBalancer` services that you create. [Ingress applications load balancers (ALBs)](/docs/containers?topic=containers-comm-ingress-annotations) are Ingress controllers that run on worker nodes in your cluster.
+Do not confuse the Application Load Balancer for VPC with the {{site.data.keyword.openshiftlong_notm}} [Ingress controller](/docs/openshift?topic=openshift-ingress-about-roks4). Application Load Balancers for VPC (VPC ALBs) run outside your cluster in your VPC and are configured by Kubernetes `LoadBalancer` services that you create. The Ingress controller runs on worker nodes in your cluster.
 {: note}
 
 * VPC ALB names has a format `kube-<cluster_ID>-<kubernetes_lb_service_UID>`. To see your cluster ID, run `ibmcloud oc cluster get --cluster <cluster_name>`. To see the Kubernetes `LoadBalancer` service UID, run `oc get svc myloadbalancer -o yaml` and look for the **metadata.uid** field in the output. The hyphens (-) are removed from the Kubernetes `LoadBalancer` service UID in the VPC ALB name.
@@ -125,7 +125,7 @@ Expose your app to public network traffic by setting up a Kubernetes `LoadBalanc
     {: pre}
 
 
-1. [Deploy your app to the cluster](/docs/containers?topic=containers-deploy_app#app_cli). Ensure that you add a label in the metadata section of your deployment configuration file. This custom label identifies all pods where your app runs to include them in the load balancing.
+1. [Deploy your app to the cluster](/docs/openshift?topic=openshift-deploy_app#deploy_apps_cli). Ensure that you add a label in the metadata section of your deployment configuration file. This custom label identifies all pods where your app runs to include them in the load balancing.
 
 2. Create a configuration YAML file for your Kubernetes `LoadBalancer` service. Consider naming the service in the format `<app_name>-vpc-nlb-<VPC_zone>`.
     
@@ -442,7 +442,7 @@ To enable your app to receive private network requests,
         * Another VPC or classic infrastructure: **Transit gateway**
         * Another zone within the same VPC:    **VPC zone**
 
-3. [Deploy your app to the cluster](/docs/containers?topic=containers-deploy_app#app_cli). Ensure that you add a label in the metadata section of your deployment configuration file. This custom label identifies all pods where your app runs to include them in the load balancing.
+3. [Deploy your app to the cluster](/docs/openshift?topic=openshift-deploy_app#deploy_apps_cli). Ensure that you add a label in the metadata section of your deployment configuration file. This custom label identifies all pods where your app runs to include them in the load balancing.
 
 4. Create a configuration YAML file for your Kubernetes `LoadBalancer` service. Consider naming the service in the format `<app_name>-vpc-nlb-<VPC_zone>`.
 
@@ -694,7 +694,7 @@ To use the SSL certificate to access your app via HTTPS, ensure that you defined
 Expose your app to the public or to the private network by setting up a Kubernetes `LoadBalancer` service in your cluster. When you expose your app, an Application Load Balancer for VPC (VPC ALB) that routes requests to your app is automatically created for you in your VPC outside of your cluster. VPC ALBs support the TCP protocol only. 
 {: shortdesc}
 
-Do not confuse the Application Load Balancer for VPC with {{site.data.keyword.openshiftlong_notm}} Ingress applications load balancers. Application Load Balancers for VPC (VPC ALBs) run outside your cluster in your VPC and are configured by Kubernetes `LoadBalancer` services that you create. [Ingress applications load balancers (ALBs)](/docs/containers?topic=containers-comm-ingress-annotations) are Ingress controllers that run on worker nodes in your cluster.
+Do not confuse the Application Load Balancer for VPC with the {{site.data.keyword.openshiftlong_notm}} [Ingress controller](/docs/openshift?topic=openshift-ingress-about-roks4). Application Load Balancers for VPC (VPC ALBs) run outside your cluster in your VPC and are configured by Kubernetes `LoadBalancer` services that you create. The Ingress controller runs on worker nodes in your cluster.
 {: note}
 
 ### Setting up a public or private VPC ALB
@@ -1143,7 +1143,7 @@ Want to avoid the complexity of specifying additional TCP ports for health check
 After you have created a VPC NLB, you can not reconfigure the listening subnet it was created with. If you want to change the listening subnet of an existing VPC NLB, you must delete, update, and reapply the corresponding Kubernetes `LoadBalancer` service.
 {: shortdesc}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. List your Kubernetes services and find the name of the `LoadBalancer` service you want to change.
 

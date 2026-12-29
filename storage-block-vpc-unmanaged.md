@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, block storage
@@ -47,7 +47,7 @@ Before you can deploy the {{site.data.keyword.block_storage_is_short}} driver, y
 {: shortdesc}
 
 
-Before you begin, [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+Before you begin, [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Retrieve the following details of your VPC instance. These parameters are used to apply labels to your worker nodes.
 

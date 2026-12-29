@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-30"
+lastupdated: "2026-12-29"
 
 keywords: kubernetes, worker nodes, state
 
@@ -54,7 +54,7 @@ A `Deploy_failed` state means that your worker node could not be deployed. List 
 
 A `Normal` state means that your worker node is fully provisioned and ready to be used in the cluster. This state is considered healthy and does not require an action from the user.
 
-Although the worker nodes might be normal, other infrastructure resources, such as [networking](/docs/containers?topic=containers-coredns_lameduck) and [storage](/docs/openshift?topic=openshift-debug_storage_file), might still need attention.
+Although the worker nodes might be normal, other infrastructure resources, such as networking and [storage](/docs/openshift?topic=openshift-debug_storage_file), might still need attention.
 {: note}
 
 ## `NotReady` state

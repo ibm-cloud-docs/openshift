@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-15"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift, block storage, deploy apps
@@ -982,7 +982,7 @@ In versions `5.2` and later of the {{site.data.keyword.block_storage_is_short}} 
 Your account must be approved to use this feature.
 {: important}
 
-1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 
 1. Edit the configmap. Replace `VALUE` with the volume attachment limit that you want to set.
     ```sh
@@ -1148,7 +1148,7 @@ To provision volumes that support expansion, you must use storage class that has
 You can only expand volumes that are mounted by an app pod.
 {: note}
 
-[Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
+[Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/openshift?topic=openshift-access_cluster)
 1. If you are not using version `4.2` or later of the add-on, [update the {{site.data.keyword.block_storage_is_short}} cluster add-on in your cluster](#vpc-addon-update).
 
 1. [Create a PVC](#vpc_block_qs) that uses a storage class that supports volume expansion.
@@ -1372,4 +1372,4 @@ Sometimes, the capacity of the volume that is created is less than the requested
 Due to a known issue, updates to user tags on VPC Block Storage volumes might not be displayed when a trusted profile is implemented. This issue is not present in clusters that do not use trusted profiles. 
 {: important}
 
-You can use trusted profiles to grant different IBM Cloud identities access to resources in your account, including your storage solutions. Trusted profiles centralize access control, eliminate the need for long-lived API keys, and allow you to scope permissions to the exact minimum required for a specific task. For more information, see [Configuring a trusted profile for storage components](/docs/containers?topic=containers-configure-trusted-profile&interface=ui).
+You can use trusted profiles to grant different IBM Cloud identities access to resources in your account, including your storage solutions. Trusted profiles centralize access control, eliminate the need for long-lived API keys, and allow you to scope permissions to the exact minimum required for a specific task. For more information, see [Configuring a trusted profile for storage components](/docs/openshift?topic=openshift-configure-trusted-profile&interface=ui).

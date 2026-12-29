@@ -1,8 +1,8 @@
 ---
 
 copyright: 
-  years: 2014, 2025
-lastupdated: "2025-09-27"
+  years: 2014, 2026
+lastupdated: "2026-12-29"
 
 
 keywords: openshift
@@ -59,7 +59,7 @@ Before you begin, make sure that you have the **Manager** service access role in
     ```
     {: pre}
 
-6. If you configured [log forwarding](/docs/containers?topic=containers-health), review the node-related logs from the following paths.
+6. If you configured [log forwarding](/docs/openshift?topic=openshift-health), review the node-related logs from the following paths.
     ```txt
     /var/log/kubelet.log
     /var/log/syslog

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-30"
+lastupdated: "2026-12-29"
 
 
 keywords: openshift
@@ -231,7 +231,7 @@ Check the availability of the public IP addresses of the Ingress controller and 
 
 1. Verify that your Ingress controller load balancer is reachable by the ingress health check.
 
-    * **Classic**: If you use Calico pre-DNAT network policies or another custom firewall to block traffic to or from your cluster, including the [create a Calico pre-DNAT policy tutorial](/docs/containers?topic=containers-policy_tutorial#lesson3), then:
+    * **Classic**: If you use Calico pre-DNAT network policies or another custom firewall to block traffic to or from your cluster, including the [create a Calico pre-DNAT policy tutorial](/docs/openshift?topic=openshift-policy_tutorial#lesson3), then:
         * You must allow inbound access to the IP addresses of your ALBs on port 443, from the cluster workers (since that is where the health check comes from)
         * You must also allow outbound access from your cluster workers to the ALB IP addresses to port 443
 
