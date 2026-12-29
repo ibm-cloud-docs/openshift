@@ -46,7 +46,7 @@ Review the supported OpenShift AI add-on versions and the corresponding [OpenShi
 | 420 | 3.4.0 | 4.20, 4.21 | |
 | [419](/docs/openshift?topic=openshift-ai-addon-about) | 3.4.0 | 4.19, 4.20, 4.21 | |
 | 418 | 2.25.15 | 4.18, 4.19 | |
-| 417 | 2.25.15 | 4.17, 4.18 | This version will be unsupported from 20 January 2027 |
+| 417 | 2.25.15 | 4.17, 4.18 | Support for this version ends on 20 January 2027 |
 {: caption="Supported AI add-on versions and corresponding versions for Red Hat OpenShift AI and Red Hat OpenShift on IBM Cloud" caption-side="bottom"}
 
 Upgrading from version 418 to 419 is not supported. Only new installations of version 419 are allowed. For more information, see [About the OpenShift AI add-on](/docs/openshift?topic=openshift-ai-addon-about).
