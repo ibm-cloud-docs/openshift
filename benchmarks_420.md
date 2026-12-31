@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2026, 2026
-lastupdated: "2026-02-12"
+lastupdated: "2026-12-29"
 
 keywords: openshift, benchmarks, 4.20, openshift benchmarks, openshift 4.20
 
@@ -193,7 +193,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: #4-worker-node-security-configuration-rhcos-420}
 
 ### 4.1 Worker node configuration files
-{: #41-worker-node-configuration-files-420}
+{: #41-worker-node-configuration-files-420-rhcos}
 
 | Section | Recommendation | Scored? | Level | Result | Responsibility |
 | --- | --- | --- | --- | --- | --- |
@@ -210,7 +210,7 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 {: caption="Section 4.1 Worker node configuration files benchmark results" caption-side="bottom"}
 
 ### 4.2 Kubelet
-{: #42-kubelet-420}
+{: #42-kubelet-420-rhcos}
 
 | Section | Recommendation | Scored? | Level | Result | Responsibility |
 | --- | --- | --- | --- | --- | --- |
@@ -340,5 +340,3 @@ The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](
 | 5.7.2 | {{site.data.keyword.openshiftlong_notm}} does not annotate all pods with [`seccomp` profiles](https://kubernetes.io/docs/concepts/security/pod-security-policy/#seccomp){: external}. |
 | 5.7.3 | {{site.data.keyword.openshiftlong_notm}} deploys some system components that do not set a [pod or container `securityContext`](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/){: external}. |
 {: caption="Section {{site.data.keyword.IBM_notm}} remediations and explanations benchmark results" caption-side="bottom"}
-
-

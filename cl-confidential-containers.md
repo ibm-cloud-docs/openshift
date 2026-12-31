@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, Confidential containers
@@ -30,7 +30,7 @@ Review the version history for Confidential containers.
 
 
 ### 04 December 2026, Version 20261123-19-rhel10-hardened
-{: #cl-confidential-containers-20261123-19-rhel10-hardened}
+{: #cl-confidential-containers-20261123-19-rhel10-hardened-release-notes}
 
 - Public file name for the hardened image published in build 20261123-19. The RHEL 10 based image is now available as rhel10-podvm-hardened-20261123-19.qcow2, with the same SHA256 as rhel9-podvm-hardened-20261123-19.qcow2, which was published earlier with a rhel9 prefix although the image is RHEL 10 based. No changes were made to the image contents. latest-hardened.txt now contains rhel10-podvm-hardened-20261123-19.qcow2. Use rhel10-podvm-hardened-20261123-19.qcow2; rhel9-podvm-hardened-20261123-19.qcow2 remains in the podvm-image bucket unchanged. RHEL 10 based images use the rhel10 prefix.
 - `rhel10-podvm-hardened-20261123-19.qcow2`
@@ -62,7 +62,7 @@ Review the version history for Confidential containers.
 
 
 ### 03 November 2026, Version 20261102-02-hardened
-{: #cl-confidential-containers-20261102-02-hardened}
+{: #cl-confidential-containers-20261102-02-hardened-release-notes}
 
 - Fixes scratch-space (ENOSPC) bug that limited the size of containers that can run on the PodVM. The previous latest images (20261021-03 standard and hardened) have this limit; this image removes it and permits much larger container pulls (over 6 GB uncompressed). Hardened image: SSH masked and disabled; all 7 hardened tests passed
 - `rhel9-podvm-hardened-20261102-02.qcow2`
@@ -80,7 +80,7 @@ Review the version history for Confidential containers.
 
 
 ### 22 October 2026, Version 20261021-03-hardened
-{: #cl-confidential-containers-20261021-03-hardened}
+{: #cl-confidential-containers-20261021-03-hardened-release-notes}
 
 - All 7 hardened tests passed
 - `rhel9-podvm-hardened-20261021-03.qcow2`
@@ -98,7 +98,7 @@ Review the version history for Confidential containers.
 
 
 ### 23 August 2026, Version 20260822-01-hardened
-{: #cl-confidential-containers-20260822-01-hardened}
+{: #cl-confidential-containers-20260822-01-hardened-release-notes}
 
 - Uptycs 5.19.0.21 ca.crt fix — All 7 hardened tests passed
 - `rhel9-podvm-hardened-20260822-01.qcow2`
@@ -116,7 +116,7 @@ Review the version history for Confidential containers.
 
 
 ### 04 June 2026, Version 20260604-05-hardened
-{: #cl-confidential-containers-20260604-05-hardened}
+{: #cl-confidential-containers-20260604-05-hardened-release-notes}
 
 - Resolved configuration issues affecting the attestation workflow
 - Enhanced compatibility with Intel Trust Authority attestation service
@@ -139,7 +139,7 @@ Review the version history for Confidential containers.
 
 
 ### 19 March 2026, Version 20260319-02
-{: #cl-confidential-containers-20260319-02}
+{: #cl-confidential-containers-20260319-02-release-notes}
 
 - Fixing systemd startup error in the image provided as feedback.
 - `rhel9-podvm-hardened-20260319-02.qcow2`
@@ -150,7 +150,7 @@ Review the version history for Confidential containers.
 
 
 ### 18 March 2026, Version 20260318-10
-{: #cl-confidential-containers-20260318-10}
+{: #cl-confidential-containers-20260318-10-release-notes}
 
 - Correcting image with ssh disabled. Previous still had SSH.
 - `rhel9-podvm-hardened-20260318-10.qcow2`
@@ -161,7 +161,7 @@ Review the version history for Confidential containers.
 
 
 ### 12 March 2026, Version 20260312-07-hardened
-{: #cl-confidential-containers-20260312-07-hardened}
+{: #cl-confidential-containers-20260312-07-hardened-release-notes}
 
 [Default version]{: tag-green}
 
@@ -179,7 +179,7 @@ Review the version history for Confidential containers.
 
 
 ### 03 March 2026, Version 20260303-01
-{: #cl-confidential-containers-20260303-01}
+{: #cl-confidential-containers-20260303-01-release-notes}
 
 [Default version]{: tag-green}
 
