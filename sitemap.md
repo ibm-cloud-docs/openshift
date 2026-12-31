@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-29"
+lastupdated: "2026-12-31"
 
 
 keywords: openshift
@@ -6196,7 +6196,7 @@ subcollection: openshift
 
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_422#changelog_overview_422)
 
-* [14 December 2026, Worker node fix pack 4.22.25_1532_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42225_1532_openshift_W)
+* [28 December 2026, Worker node fix pack 4.22.25_1532_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42225_1532_openshift_W)
 
 * [10 December 2026, Master fix pack 4.22.20_1530_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms_master-42220_1530_openshift_M)
 
@@ -6329,7 +6329,7 @@ subcollection: openshift
 
 * [Version 4.21](/docs/openshift?topic=openshift-openshift_changelog_421#421_components)
 
-* [14 December 2026, Worker node fix pack 4.21.45_1543_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42145_1543_openshift_W)
+* [28 December 2026, Worker node fix pack 4.21.45_1543_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42145_1543_openshift_W)
 
 * [10 December 2026, Master fix pack 4.21.40_1541_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms_master-42140_1541_openshift_M)
 
@@ -6490,7 +6490,7 @@ subcollection: openshift
 
 * [Version 4.20](/docs/openshift?topic=openshift-openshift_changelog_420#420_components)
 
-* [14 December 2026, Worker node fix pack 4.20.49_1574_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42049_1574_openshift_W)
+* [28 December 2026, Worker node fix pack 4.20.49_1574_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42049_1574_openshift_W)
 
 * [10 December 2026, Master fix pack 4.20.44_1572_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms_master-42044_1572_openshift_M)
 
@@ -6659,7 +6659,7 @@ subcollection: openshift
 
 * [Version 4.19](/docs/openshift?topic=openshift-openshift_changelog_419#419_components)
 
-* [14 December 2026, Worker node fix pack 4.19.58_1605_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41958_1605_openshift_W)
+* [28 December 2026, Worker node fix pack 4.19.58_1605_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41958_1605_openshift_W)
 
 * [10 December 2026, Master fix pack 4.19.53_1603_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms_master-41953_1603_openshift_M)
 
@@ -6862,7 +6862,7 @@ subcollection: openshift
 
 * [Version 4.18](/docs/openshift?topic=openshift-openshift_changelog_418#418_components)
 
-* [14 December 2026, Worker node fix pack 4.18.62_1619_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41862_1619_openshift_W)
+* [28 December 2026, Worker node fix pack 4.18.62_1619_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41862_1619_openshift_W)
 
 * [10 December 2026, Master fix pack 4.18.59_1617_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms_master-41859_1617_openshift_M)
 
@@ -8445,7 +8445,7 @@ subcollection: openshift
 
 * [Version 20261123-19-rhel10-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10-hardened)
 
-    * [04 December 2026, Version 20261123-19-rhel10-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10-hardened-release-notes)
+    * [04 December 2026, Version 20261123-19-rhel10-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10-hardened)
 
     * [04 December 2026, Version 20261123-19-rhel10](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261123-19-rhel10)
 
@@ -8455,43 +8455,43 @@ subcollection: openshift
 
 * [Version 20261102-02-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261102-02-hardened)
 
-    * [03 November 2026, Version 20261102-02-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261102-02-hardened-release-notes)
+    * [03 November 2026, Version 20261102-02-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261102-02-hardened)
 
     * [03 November 2026, Version 20261102-02](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261102-02)
 
 * [Version 20261021-03-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261021-03-hardened)
 
-    * [22 October 2026, Version 20261021-03-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261021-03-hardened-release-notes)
+    * [22 October 2026, Version 20261021-03-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261021-03-hardened)
 
     * [22 October 2026, Version 20261021-03](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20261021-03)
 
 * [Version 20260822-01-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260822-01-hardened)
 
-    * [23 August 2026, Version 20260822-01-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260822-01-hardened-release-notes)
+    * [23 August 2026, Version 20260822-01-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260822-01-hardened)
 
     * [23 August 2026, Version 20260822-01](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260822-01)
 
 * [Version 20260604-05-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260604-05-hardened)
 
-    * [04 June 2026, Version 20260604-05-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260604-05-hardened-release-notes)
+    * [04 June 2026, Version 20260604-05-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260604-05-hardened)
 
     * [04 June 2026, Version 20260604-05](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260604-05)
 
 * [Version 20260319-02](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260319-02)
 
-    * [19 March 2026, Version 20260319-02](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260319-02-release-notes)
+    * [19 March 2026, Version 20260319-02](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260319-02)
 
 * [Version 20260318-10](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260318-10)
 
-    * [18 March 2026, Version 20260318-10](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260318-10-release-notes)
+    * [18 March 2026, Version 20260318-10](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260318-10)
 
 * [Version 20260312-07-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260312-07-hardened)
 
-    * [12 March 2026, Version 20260312-07-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260312-07-hardened-release-notes)
+    * [12 March 2026, Version 20260312-07-hardened](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260312-07-hardened)
 
 * [Version 20260303-01](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260303-01)
 
-    * [03 March 2026, Version 20260303-01](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260303-01-release-notes)
+    * [03 March 2026, Version 20260303-01](/docs/openshift?topic=openshift-cl-confidential-containers#cl-confidential-containers-20260303-01)
 
 [{{site.data.keyword.cloud_notm}} HPCS Router add-on change log](/docs/openshift?topic=openshift-hpcs-router-changelog#hpcs-router-changelog)
 
@@ -9049,7 +9049,7 @@ subcollection: openshift
 
     * [25 April 2025, Version 4.16.0 - 4.16.10](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41610)
 
-    * [14 April 2025, Version 4.16.0 - 4.16.10](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41610-2)
+    * [14 April 2025, Version 4.16.0 - 4.16.10](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-41610)
 
     * [04 February 2025, Version 4.16.0 - 4.16.6](/docs/openshift?topic=openshift-cl-add-ons-openshift-data-foundation#cl-add-ons-openshift-data-foundation-4166)
 
@@ -9257,7 +9257,7 @@ subcollection: openshift
 
     * [28 September 2026, Version 5.2 - v5.2.62_371105267](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267)
 
-    * [23 September 2026, Version 5.2 - v5.2.62_371105267](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267-2)
+    * [23 September 2026, Version 5.2 - v5.2.62_371105267](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267)
 
     * [16 September 2026, Version 5.2 - v5.2.61_369265005](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5261_369265005)
 
@@ -9319,7 +9319,7 @@ subcollection: openshift
 
     * [28 September 2026, Version 5.1 - v5.1.62_371311380](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380)
 
-    * [23 September 2026, Version 5.1 - v5.1.62_371311380](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380-2)
+    * [23 September 2026, Version 5.1 - v5.1.62_371311380](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380)
 
     * [16 September 2026, Version 5.1 - v5.1.61_369264966](/docs/openshift?topic=openshift-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5161_369264966)
 
