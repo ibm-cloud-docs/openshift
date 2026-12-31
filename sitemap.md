@@ -589,6 +589,8 @@ subcollection: openshift
 
         * A patch is available for OpenShift AI versions `417` and `418`.
 
+        * Worker node fix packs are available for {{site.data.keyword.openshiftlong_notm}} and OpenShift Virtualization Service.
+
     * [22 December 2026](/docs/openshift?topic=openshift-openshift-relnotes#openshift-dec2226)
 
         * IBM Storage Operator cluster add-on patch updates.
@@ -6196,7 +6198,9 @@ subcollection: openshift
 
 * [Overview](/docs/openshift?topic=openshift-openshift_changelog_422#changelog_overview_422)
 
-* [28 December 2026, Worker node fix pack 4.22.25_1532_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42225_1532_openshift_W)
+* [28 December 2026, Worker node fix pack 4.22.27_1534_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42227_1534_openshift_W)
+
+* [14 December 2026, Worker node fix pack 4.22.25_1532_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms-42225_1532_openshift_W)
 
 * [10 December 2026, Master fix pack 4.22.20_1530_openshift](/docs/openshift?topic=openshift-openshift_changelog_422#cl-boms_master-42220_1530_openshift_M)
 
@@ -6329,7 +6333,9 @@ subcollection: openshift
 
 * [Version 4.21](/docs/openshift?topic=openshift-openshift_changelog_421#421_components)
 
-* [28 December 2026, Worker node fix pack 4.21.45_1543_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42145_1543_openshift_W)
+* [28 December 2026, Worker node fix pack 4.21.47_1545_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42147_1545_openshift_W)
+
+* [14 December 2026, Worker node fix pack 4.21.45_1543_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms-42145_1543_openshift_W)
 
 * [10 December 2026, Master fix pack 4.21.40_1541_openshift](/docs/openshift?topic=openshift-openshift_changelog_421#cl-boms_master-42140_1541_openshift_M)
 
@@ -6490,7 +6496,9 @@ subcollection: openshift
 
 * [Version 4.20](/docs/openshift?topic=openshift-openshift_changelog_420#420_components)
 
-* [28 December 2026, Worker node fix pack 4.20.49_1574_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42049_1574_openshift_W)
+* [28 December 2026, Worker node fix pack 4.20.51_1576_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42051_1576_openshift_W)
+
+* [14 December 2026, Worker node fix pack 4.20.49_1574_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms-42049_1574_openshift_W)
 
 * [10 December 2026, Master fix pack 4.20.44_1572_openshift](/docs/openshift?topic=openshift-openshift_changelog_420#cl-boms_master-42044_1572_openshift_M)
 
@@ -6659,7 +6667,9 @@ subcollection: openshift
 
 * [Version 4.19](/docs/openshift?topic=openshift-openshift_changelog_419#419_components)
 
-* [28 December 2026, Worker node fix pack 4.19.58_1605_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41958_1605_openshift_W)
+* [28 December 2026, Worker node fix pack 4.19.60_1607_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41960_1607_openshift_W)
+
+* [14 December 2026, Worker node fix pack 4.19.58_1605_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms-41958_1605_openshift_W)
 
 * [10 December 2026, Master fix pack 4.19.53_1603_openshift](/docs/openshift?topic=openshift-openshift_changelog_419#cl-boms_master-41953_1603_openshift_M)
 
@@ -6862,7 +6872,9 @@ subcollection: openshift
 
 * [Version 4.18](/docs/openshift?topic=openshift-openshift_changelog_418#418_components)
 
-* [28 December 2026, Worker node fix pack 4.18.62_1619_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41862_1619_openshift_W)
+* [28 December 2026, Worker node fix pack 4.18.64_1624_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41864_1624_openshift_W)
+
+* [14 December 2026, Worker node fix pack 4.18.62_1619_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms-41862_1619_openshift_W)
 
 * [10 December 2026, Master fix pack 4.18.59_1617_openshift](/docs/openshift?topic=openshift-openshift_changelog_418#cl-boms_master-41859_1617_openshift_M)
 
